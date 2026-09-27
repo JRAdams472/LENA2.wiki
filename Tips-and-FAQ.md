@@ -3,7 +3,7 @@
 ## Getting the most out of LENA
 
 - **Rate what you cook.** Ratings power your Dashboard recommendations — the more you rate, the better "Due for a revisit" and "Recommended for you" get.
-- **Set pantry minimums on staples.** That's what makes "Depleted Stock" show up on generated grocery lists without you thinking about it.
+- **Keep pantry counts honest.** Generated grocery lists subtract what you already have — accurate stock means shorter, more accurate lists.
 - **Put real durations on recipe steps** for anything you'd cook at an event — the timeline gets dramatically more accurate.
 - **Scan barcodes when you unpack groceries** — it's ten seconds per bag and keeps pantry counts honest.
 - **Serve dishes a little early** in event timelines; holding food warm beats waiting on it.
@@ -26,7 +26,10 @@ Two steps want the same appliance at the same time. Adjust serve times or step t
 That step has no duration, so LENA estimated one time slot. Give the step a real duration (in the event's step editor, or on the recipe for future events) for a sharper schedule.
 
 **A generated grocery list includes things I already have.**
-It lists recipe ingredients regardless of pantry stock — the pantry contributes its own "Depleted Stock" section. Check the item off anyway if your cupboard covers it.
+The generator subtracts your pantry stock from what the plan needs — if a line still appears, the recorded stock didn't fully cover it. Update your pantry count (or check the unit — incompatible units can't be subtracted), then regenerate the list.
+
+**I tapped Generate Grocery List twice — did I make two lists?**
+No. Generating for the same meal plan refreshes the existing list in place: it recomputes the "From Menu" lines against the current plan and pantry, and keeps anything you added manually. Same goes for double-taps and retries anywhere in the app — mutations are idempotent, so a repeat applies once.
 
 **I scanned a barcode and nothing was found.**
 That item isn't in the catalog yet — fill in its details and submit it. Once an admin approves it, the barcode will resolve for everyone.

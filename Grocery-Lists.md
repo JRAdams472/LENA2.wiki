@@ -9,6 +9,8 @@ Two ways:
 - From a **weekly meal plan** page — **Generate Grocery List** (web)
 - From the **Grocery Lists** page — **Generate Grocery List** and pick the plan and date (web), or the generate dialog on mobile
 
+Generating for a plan that already has a list **updates that list in place** — "From Menu" lines are recomputed against the current plan and pantry stock, and anything you added manually stays. You won't end up with two lists for the same week.
+
 ![The Grocery Lists index](images/grocery-lists.png)
 
 The generated list has one section, plus anything you add by hand:
