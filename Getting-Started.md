@@ -1,0 +1,59 @@
+# Getting Started
+
+## Signing in
+
+LENA uses **Sign in with Google** — there's no separate password to remember.
+
+- **Web:** open the app URL and click the Google sign-in button.
+- **Mobile:** tap **Sign in with Google** on the login screen.
+
+The first time you sign in, LENA creates your account automatically.
+
+## Set up your profile
+
+Go to **Profile** (web) and fill in:
+
+- **First name / Last name** — shown to your household members.
+- **Backup email** — only used if your sign-in email ever fails.
+- **"Let other users find me by name or email"** — turn this **on** if you want family members to be able to search for you and send you a household invite. If it's off, nobody can invite you.
+
+> **Tip:** everyone who will share a household needs this toggle on to be found — at least until they've been invited.
+
+## Your household
+
+Everything in LENA — recipes, meal plans, grocery lists, pantry stock, wine — belongs to a **household**. When you create your account you're placed in a household of your own.
+
+Two paths from here:
+
+- **You're starting fresh:** keep your own household and invite your family. See [Households & Members](Households).
+- **You're joining someone else's household:** ask them to invite you (make sure your discoverability toggle is on). The invite appears on your **Dashboard** and on the **Household** page — accept it there, and your meal plans, grocery lists, and events move with you into the shared household.
+
+## Where things live
+
+The web app's left sidebar groups everything:
+
+| Section | What you'll find |
+|---|---|
+| **Dashboard** | Today's meals, recipe recommendations, incoming invites |
+| **Inventory** | The item catalog: items, brands, categories, nutrition, flavor profiles |
+| **Wine** | Bottles plus the wine reference catalogs |
+| **Recipes** | Your recipe collection, uploads, and (admins) pending reviews |
+| **Meal Planning** | Weekly Plan, Events, Grocery Lists |
+| **Household** | Members, invites, roles |
+| **Profile** | Your name, backup email, discoverability |
+
+Items marked *(admin)* — Users, Pending Items, Pending Reviews — only appear for household admins.
+
+## Notifications
+
+The **bell icon** in the web header shows an unread count. You'll be notified when someone in your household changes shared things — a meal plan update, a new grocery list, an event change, or an invite. Click a notification to jump straight to the thing that changed.
+
+On mobile, the unread count rides on the **Household** tab badge.
+
+## First five things to do
+
+1. Fill in your profile and turn on discoverability.
+2. Invite your household (or accept their invite).
+3. Add a few recipes — or snap a photo of a recipe card and let the importer do the typing.
+4. Create this week's meal plan and generate a grocery list.
+5. Open the mobile app on your phone and try scanning a barcode in your pantry.

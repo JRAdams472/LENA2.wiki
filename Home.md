@@ -1,1 +1,37 @@
-Welcome to the LENA2 wiki!
+# Welcome to LENA
+
+**LENA** (List, Eat, Navigate, Automate) is a household food assistant: it keeps your recipes, pantry, meal plans, grocery lists, food events, and wine cellar in one place — shared with everyone in your household.
+
+This wiki is written for **people using LENA**, not for developers. It explains how the web and mobile apps work and how to get the most out of them.
+
+## Two apps, one household
+
+| | **Web app** | **Mobile app** |
+|---|---|---|
+| Best for | Planning, organizing, editing, events | In the kitchen and at the store |
+| Sign in | Google account | Google account |
+| Highlights | Full catalog management, recipe editor, event timelines | Barcode scanning, pantry adjustments, grocery check-off |
+
+Everything you do syncs to your household instantly — check an item off a grocery list on your phone while someone else watches it update on the web.
+
+## What's inside
+
+- **[Getting Started](Getting-Started)** — sign in, set up your profile, join or create a household
+- **[Your Dashboard](Dashboard-and-Notifications)** — today's meals, recommendations, and the notification bell
+- **[Households & Members](Households)** — inviting family, roles, sharing, and accepting invites
+- **[Recipes](Recipes)** — browsing, favorites, ratings, the recipe editor, and importing recipe photos
+- **[Meal Planning](Meal-Planning)** — building a weekly menu
+- **[Grocery Lists](Grocery-Lists)** — generating a list from a meal plan and shopping with it
+- **[Food Events](Food-Events)** — planning a dinner party or holiday meal with a cooking timeline
+- **[Inventory & Pantry](Inventory-and-Pantry)** — the item catalog, brands, and tracking what's on your shelves
+- **[Wine Cellar](Wine-Cellar)** — tracking bottles and cellar details
+- **[Using the Mobile App](Mobile-App)** — scanning barcodes, pantry counts, and cooking on the go
+- **[Tips & FAQ](Tips-and-FAQ)** — answers to common questions
+
+## A typical week with LENA
+
+1. **Plan** — on Sunday, open the web app and fill in a weekly meal plan (Breakfast / Lunch / Dinner for each day).
+2. **Shop** — generate a grocery list from that plan. It pulls ingredients from your menu *and* pantry items that have run low.
+3. **Cook** — follow the dashboard each day to see what's for dinner; rate recipes you've tried.
+4. **Restock** — scan grocery barcodes with your phone to add purchases to the pantry, or scan them again when you use them up.
+5. **Celebrate** — hosting guests? Create a food event, pick your recipes, and let LENA build a backwards-scheduled cooking timeline.
