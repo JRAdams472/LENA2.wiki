@@ -1,6 +1,6 @@
 # Welcome to LENA
 
-**LENA** (List, Eat, Navigate, Automate) is a household food assistant: it keeps your recipes, pantry, meal plans, grocery lists, food events, and wine cellar in one place — shared with everyone in your household.
+**LENA** is a household food assistant: it keeps your recipes, pantry, meal plans, grocery lists, food events, and wine cellar in one place — shared with everyone in your household.
 
 This wiki is written for **people using LENA**, not for developers. It explains how the web and mobile apps work and how to get the most out of them.
 
