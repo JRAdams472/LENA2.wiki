@@ -10,7 +10,7 @@ This wiki is written for **people using LENA**, not for developers. It explains 
 |---|---|---|
 | Best for | Planning, organizing, editing, events | In the kitchen and at the store |
 | Sign in | Google account | Google account |
-| Highlights | Full catalog management, recipe editor, event timelines | Barcode scanning, pantry adjustments, grocery check-off |
+| Highlights | Full catalog management, recipe editor, event timelines | Barcode scanning, pantry adjustments, grocery check-off, cook-from timelines |
 
 Everything you do syncs to your household instantly — check an item off a grocery list on your phone while someone else watches it update on the web.
 

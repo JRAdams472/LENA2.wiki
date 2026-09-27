@@ -2,12 +2,13 @@
 
 The mobile app is built for the moments you're *not* at a desk: cooking, shopping, and standing in front of the pantry. Sign in with the same Google account and you're in the same household — everything syncs.
 
-## The five tabs
+## The six tabs
 
 | Tab | What it's for |
 |---|---|
 | **Dashboard** | Your day at a glance — today's meals and what's going on in the household |
 | **Grocery** | Your grocery lists — open one and check items off as you shop |
+| **Events** | Food events and their cooking timelines — see below |
 | **Scan** | The barcode scanner — add to / remove from pantry stock by UPC |
 | **Pantry** | What's in stock: quantities, minimums, notes |
 | **Household** | Members and invites — carries the **unread notification badge** |
@@ -27,16 +28,22 @@ Use it when you unpack groceries, when you finish a product, or to check whether
 
 The Pantry tab lists your stock with current quantity and the minimum you've set (items below minimum land on grocery lists automatically). Pull down to refresh; tap an item to edit.
 
+## Events on mobile
+
+The **Events** tab lists your household's food events — tap one to see its dishes (recipe or free-form, meal type, servings with the scale badge, serve time), add or remove dishes, and open the **cooking timeline**: a step-by-step checklist of start-by times with hands-off and appliance tags, so you can prop the phone in the kitchen and cook from it.
+
+Deeper editing — renaming event steps, tweaking the copied ingredient list, syncing a slot from its recipe — stays on the web; mobile covers planning, viewing, and cooking. See [Food Events](Food-Events) for how timelines and snapshots work.
+
 ## Cooking and planning
 
-Mobile covers the daily loop: browse and edit **recipes**, view and adjust **meal plans**, generate and shop **grocery lists**, and manage **wine** bottles (including adjusting counts when you pull a bottle).
+Mobile covers the daily loop: browse and edit **recipes**, view and adjust **meal plans**, generate and shop **grocery lists**, manage **wine** bottles (including adjusting counts when you pull a bottle), and work **events** end-to-end.
 
 ## What mobile doesn't do (yet)
 
 A few surfaces stay web-first:
 
-- **Food events** — creating events, editing dishes, and viewing the cooking timeline is currently a web experience. Mobile events support is planned.
 - **Admin reviews** — pending items and recipe-import reviews are on the web.
 - **Catalog editing at scale** — brands, categories, and the wine reference catalogs are easiest on the web's table pages.
+- **Event snapshot editing** — per-step and per-ingredient edits to event copies are on the web event page.
 
 > The plan is to keep mobile focused on fast, in-the-moment tasks while the web stays the home for planning and organization — with the gaps filled in over time.

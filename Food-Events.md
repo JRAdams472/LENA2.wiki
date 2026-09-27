@@ -41,6 +41,8 @@ Deletions are safe too — removing a dish's slot doesn't touch the recipe.
 
 When dishes have steps with durations, hit **Generate Timeline**. For every scheduled dish you get a step-by-step table: **what to do and when to start it**, working backwards from the serve time so everything lands together.
 
+On mobile, open the event and tap **View cooking timeline** — the same schedule rendered as a cook-from checklist you can keep on the counter.
+
 Watch for:
 
 - **Est.** — the step had no duration, so LENA estimated one time slot. Fill in real durations on the steps for a tighter schedule

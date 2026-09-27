@@ -38,6 +38,5 @@ Those pages are admin-only. If you think you should have them, check with whoeve
 
 Roadmap items that aren't in the app yet (don't go looking for them!):
 
-- **Mobile events UI** — viewing timelines on your phone
 - **AI-assisted scheduling** — advice for resolving appliance conflicts in event timelines
 - **Sommelier pairing suggestions**, recipe categories, social-video recipe imports, nutrition tracking, grocery-store aisle routing, and more — see the project's feature notes for the full list
