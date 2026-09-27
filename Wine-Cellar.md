@@ -12,6 +12,8 @@ The **Wine** section tracks your cellar: what bottles you have, how many of each
 
 Adding a bottle ties it to the reference catalogs below — so pick (or create) the region, vintage, and grape varieties it belongs to.
 
+![The Bottles page with catalog filters](images/wine-bottles.png)
+
 ## Reference catalogs
 
 The other Wine pages are the shared vocabulary bottles are described with:

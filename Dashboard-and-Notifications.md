@@ -6,6 +6,8 @@ The Dashboard is the first thing you see when you open the web app — it's your
 
 If you have an active weekly meal plan (one whose week contains today), the Dashboard shows today's **Breakfast, Lunch, and Dinner** slots with the recipe you've assigned to each. It's the quickest way to answer "what's for dinner?"
 
+![The Dashboard — today's meal slots and suggestions](images/dashboard.png)
+
 If nothing is planned for today, that's your cue to open **Meal Planning → Weekly Plan** and fill in the week.
 
 ## Household invitations

@@ -14,6 +14,8 @@ This wiki is written for **people using LENA**, not for developers. It explains 
 
 Everything you do syncs to your household instantly — check an item off a grocery list on your phone while someone else watches it update on the web.
 
+![The web Dashboard — today's meals and recipe suggestions](images/dashboard.png)
+
 ## What's inside
 
 - **[Getting Started](Getting-Started)** — sign in, set up your profile, join or create a household
@@ -31,7 +33,7 @@ Everything you do syncs to your household instantly — check an item off a groc
 ## A typical week with LENA
 
 1. **Plan** — on Sunday, open the web app and fill in a weekly meal plan (Breakfast / Lunch / Dinner for each day).
-2. **Shop** — generate a grocery list from that plan. It pulls ingredients from your menu *and* pantry items that have run low.
+2. **Shop** — generate a grocery list from that plan. It pulls the ingredients your menu needs *minus* what the pantry already has.
 3. **Cook** — follow the dashboard each day to see what's for dinner; rate recipes you've tried.
 4. **Restock** — scan grocery barcodes with your phone to add purchases to the pantry, or scan them again when you use them up.
 5. **Celebrate** — hosting guests? Create a food event, pick your recipes, and let LENA build a backwards-scheduled cooking timeline.

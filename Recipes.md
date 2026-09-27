@@ -10,6 +10,8 @@ Open **Recipes → Recipes** to see the household's collection. You can:
 - **Filter to favorites** with the Favorite toggle
 - Open any recipe to see its full ingredients, steps, and ratings
 
+![The recipe collection](images/recipes.png)
+
 ## Rating recipes
 
 On a recipe's page, tap the stars under **Your rating**. LENA shows the household's average rating and how many people rated — ratings feed the "Due for a revisit" and "Recommended for you" suggestions on your Dashboard, so it's worth the two seconds.
@@ -17,6 +19,8 @@ On a recipe's page, tap the stars under **Your rating**. LENA shows the househol
 ## Creating and editing a recipe
 
 Open a recipe to edit it, or create a new one. A recipe has:
+
+![A recipe page — servings, rating, and the ingredient table](images/recipe-detail.png)
 
 - **Name**, description, and **servings**
 - **Ingredients** — each with an item, optional brand, quantity, and unit of measure

@@ -17,17 +17,19 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 | **Food Nutrients / Nutrient Types** | Nutrition info attached to items |
 | **Food Flavors / Flavor Profiles** | Taste descriptors used for pairing and recommendations |
 
+![The item catalog — searchable, filterable by brand, stock, and favorites](images/inventory-items.png)
+
 Recipes reference catalog items as ingredients, which is why the catalog matters — the richer it is, the better your grocery lists and recommendations get.
 
 ## Your pantry stock
 
 The pantry (mobile **Pantry** tab, `userItems` in the data model) tracks what you actually have:
 
-- **Current quantity**
-- **Minimum quantity** — when stock dips below this, the item shows up as **Depleted Stock** on your next generated grocery list
+- **Current quantity** — the number your grocery lists subtract from recipe needs
+- **Minimum quantity** — your own "don't run out" threshold on staples (flour, oil, coffee); it's a note-to-self for now — automatic restock flagging is planned
 - **Notes**
 
-Set minimums on staples (flour, oil, coffee) and restocking takes care of itself.
+Keeping counts honest matters more than the exact numbers: a grocery list generated tomorrow subtracts whatever the pantry says you have, so stale counts mean buying duplicates — or missing something entirely.
 
 ## Scanning: the fast way to keep counts honest
 
@@ -44,6 +46,5 @@ Submitted items land on **Pending Items** where an admin approves or rejects the
 
 ## Why it matters
 
-- Grocery lists fold in **depleted stock** automatically
-- Accurate pantry counts mean fewer duplicate purchases
+- Grocery lists subtract what you already have — accurate counts mean fewer duplicate purchases
 - Item records power recipe ingredients, barcode lookups, and nutrition tracking

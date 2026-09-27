@@ -10,6 +10,8 @@ Go to **Meal Planning → Events** (web) and create an event with:
 - **Date**
 - **Time granularity** — **15 or 30 minutes**. This controls how finely the timeline schedules steps: 15-minute events get precise start-by times, 30-minute events stay coarser and easier to read. You can change it later.
 
+![The Food Events list](images/events.png)
+
 ## Adding dishes
 
 On the event's page, each dish is a **slot**. A slot can be:
@@ -23,6 +25,8 @@ Each slot gets:
 - **Servings** — how many people this dish must feed; ingredient quantities **scale automatically** (the slot shows a badge like `×2 of 4` when you're cooking double the recipe's base servings)
 - **Serve time** — when the dish should be done. The time picker snaps to the event's granularity, so a 30-minute event offers 6:00, 6:30, 7:00…
 - **Notes** — anything worth remembering ("use the good casserole dish")
+
+![An event's dish list — serve times, scale badges, and a free-form slot](images/event-detail.png)
 
 ## Making a dish your own — without touching the recipe
 
@@ -40,6 +44,8 @@ Deletions are safe too — removing a dish's slot doesn't touch the recipe.
 ## Generating the timeline
 
 When dishes have steps with durations, hit **Generate Timeline**. For every scheduled dish you get a step-by-step table: **what to do and when to start it**, working backwards from the serve time so everything lands together.
+
+![The generated timeline — start-by times, appliance tags, and hands-off steps](images/event-timeline.png)
 
 On mobile, open the event and tap **View cooking timeline** — the same schedule rendered as a cook-from checklist you can keep on the counter.
 

@@ -10,6 +10,8 @@ Open **Household** in the sidebar (web) or tap the **Household** tab (mobile) to
 - Pending invites you've sent and received
 - The user search box for inviting new members
 
+![The Household page — members and invites](images/household.png)
+
 ## Inviting someone
 
 1. Ask them to sign in to LENA once and turn on **"Let other users find me by name or email"** on their Profile page.
