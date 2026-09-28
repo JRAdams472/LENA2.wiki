@@ -33,8 +33,32 @@ The bell in the top-right of the web app shows how many household notifications 
 - An event is created, updated, or its dishes change
 - A household invite is sent or accepted
 
-Click the bell to see recent notifications, click one to **jump directly to the item** (opening the meal plan, event, or list in question), and use **mark all read** to clear the count.
+Click the bell to see recent notifications, click one to **jump directly to the item** (opening the recipe, event, or pantry in question), and use **mark all read** to clear the count. The menu's footer links to **Notification settings**.
+
+![The notification bell menu, including an expiring-item reminder](images/notification-bell.png)
 
 > The bell quietly checks for new notifications about every 30 seconds, so updates from your family appear without refreshing the page.
 
-On **mobile**, the unread count appears as a badge on the Household tab.
+On **mobile**, the unread count appears as a badge on the Household tab, and the feed there shows the same reminders — tapping one opens the recipe, pantry, or event it refers to.
+
+## Scheduled reminders
+
+Beyond household activity, LENA checks about once an hour and sends reminders to **every member of the household**:
+
+- **Protein defrost** — if a meal plan slot calls for a recipe with protein ingredients, LENA reminds you to start defrosting. Up to 8 lbs means 48 hours ahead; heavier items add 24 hours per extra 4 lbs (10 lbs → 3 days, 20 lbs → 5 days). Which inventory categories count as protein is set by an admin under **Inventory → Categories** (the *Protein* column).
+- **Multi-day prep** — recipes with a step that takes 24 hours or longer (marinades, ferments, slow cures) get a reminder early enough to start that step.
+- **Expiring pantry items** — items whose expiry date is within a few days get a reminder. Its **Add to list** action drops the item onto your current grocery list as a replacement so you remember to restock.
+
+> Expiry reminders need an expiry date on the pantry item — set *Expiry Date* when editing an item on the Inventory Items page.
+
+## Notification settings
+
+Open **Notification settings** from the bell menu (web) or the gear icon on the mobile feed to control what reaches you:
+
+![Per-category notification preferences with mutes](images/notification-settings.png)
+
+- Each **category** — Household activity, Food events, Meal reminders, Expiring pantry items — can be turned off entirely with its switch, or **muted** for a preset window (1 hour, 8 hours, 1 day, 1 week).
+- **All notifications (global mute)** pauses *everything* for a chosen window — muting is the only option here, so muting can never be permanent by accident.
+- An active mute shows *Muted until …* and can be cleared early.
+
+Opting out affects only you — other household members keep receiving their own reminders.

@@ -11,7 +11,7 @@ The mobile app is built for the moments you're *not* at a desk: cooking, shoppin
 | **Events** | Food events and their cooking timelines — see below |
 | **Scan** | The barcode scanner — add to / remove from pantry stock by UPC |
 | **Pantry** | What's in stock: quantities, minimums, notes |
-| **Household** | Members and invites — carries the **unread notification badge** |
+| **Household** | Members and invites — carries the **unread notification badge**; the gear icon on the feed opens **Notification settings** (per-category switches, mutes, global mute) |
 
 ## Barcode scanning
 

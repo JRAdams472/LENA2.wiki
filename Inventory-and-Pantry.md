@@ -13,7 +13,7 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 |---|---|
 | **Items** | The products/ingredients themselves — name, brand, category, expiry info |
 | **Brands** | The brands items come in |
-| **Categories** | How items are grouped (produce, dairy, spices…) |
+| **Categories** | How items are grouped (produce, dairy, spices…) — the *Protein* flag drives defrost reminders |
 | **Food Nutrients / Nutrient Types** | Nutrition info attached to items |
 | **Food Flavors / Flavor Profiles** | Taste descriptors used for pairing and recommendations |
 
@@ -27,6 +27,7 @@ The pantry (mobile **Pantry** tab, `userItems` in the data model) tracks what yo
 
 - **Current quantity** — the number your grocery lists subtract from recipe needs
 - **Minimum quantity** — your own "don't run out" threshold on staples (flour, oil, coffee); it's a note-to-self for now — automatic restock flagging is planned
+- **Expiry date** — set it on the web Items page and LENA sends an *expiring soon* reminder a few days ahead, with an **Add to list** action to restock (see [Notifications](Dashboard-and-Notifications))
 - **Notes**
 
 Keeping counts honest matters more than the exact numbers: a grocery list generated tomorrow subtracts whatever the pantry says you have, so stale counts mean buying duplicates — or missing something entirely.
