@@ -38,6 +38,16 @@ Deeper editing — renaming event steps, tweaking the copied ingredient list, sy
 
 Mobile covers the daily loop: browse and edit **recipes**, view and adjust **meal plans**, generate and shop **grocery lists**, manage **wine** bottles (including adjusting counts when you pull a bottle), and work **events** end-to-end.
 
+### Finding recipes on mobile
+
+The Recipes screen has the same search + filter powers as the web:
+
+- **Search** by name in the field at the top — results narrow as you type (pausing records the search, which helps rank future results)
+- **Star toggle** in the top bar limits the list to favorites
+- **Filter icon** (with a count badge) opens a category sheet — tap chips to filter; exclusive groups like Course and Cuisine pick one, Dish Type and Dietary can pick several
+
+On a recipe page, scroll to **Categories** to assign them with the same tap-to-apply chips. When adding a recipe to a meal-plan slot, the **Filter recipes by category** dropdown narrows the list before you pick.
+
 ## What mobile doesn't do (yet)
 
 A few surfaces stay web-first:

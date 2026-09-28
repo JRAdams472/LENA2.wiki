@@ -7,6 +7,8 @@
 - **Put real durations on recipe steps** for anything you'd cook at an event — the timeline gets dramatically more accurate.
 - **Scan barcodes when you unpack groceries** — it's ten seconds per bag and keeps pantry counts honest.
 - **Serve dishes a little early** in event timelines; holding food warm beats waiting on it.
+- **Categorize recipes as you add them.** A few taps on the recipe page and every future search — yours and your household's — gets easier. Filters combine, so "Dinner + Italian + Easy" is one short list.
+- **The recipe list learns you.** Favorites first, then dishes your household has cooked, then ones you've viewed — so opening a recipe today nudges it up tomorrow's list.
 
 ## Common questions
 
@@ -42,4 +44,4 @@ Those pages are admin-only. If you think you should have them, check with whoeve
 Roadmap items that aren't in the app yet (don't go looking for them!):
 
 - **AI-assisted scheduling** — advice for resolving appliance conflicts in event timelines
-- **Sommelier pairing suggestions**, recipe categories, social-video recipe imports, nutrition tracking, grocery-store aisle routing, and more — see the project's feature notes for the full list
+- **Sommelier pairing suggestions**, allergy tracking, social-video recipe imports, nutrition tracking, grocery-store aisle routing, and more — see the project's feature notes for the full list

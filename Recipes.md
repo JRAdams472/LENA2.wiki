@@ -6,11 +6,35 @@ Recipes are the heart of LENA — they feed meal plans, grocery lists, events, a
 
 Open **Recipes → Recipes** to see the household's collection. You can:
 
-- **Search** by name (the list filters as you type)
+- **Search** by name (the list narrows as you type)
+- **Filter by category** — one dropdown per group (Course, Dish Type, Dietary, Difficulty, Main Ingredient, Cuisine). Picks combine across groups, so "Italian" + "Easy" finds easy Italian recipes; picking two options in one group matches either
 - **Filter to favorites** with the Favorite toggle
 - Open any recipe to see its full ingredients, steps, and ratings
 
-![The recipe collection](images/recipes.png)
+![The recipe collection, with category filters](images/recipe-category-filter.png)
+
+> **Results are ranked for you.** Favorites come first, then recipes your household has actually cooked (from meal plans and events), then ones you've opened before, then ones matching things you've searched for. The more you use LENA, the closer the top of the list gets to "what you were probably going to pick anyway".
+
+## Categories
+
+Categories are how you organize the collection. They come in **groups**, each with its own rules:
+
+| Group | Pick | Examples |
+|---|---|---|
+| Course | one | Breakfast, Lunch, Dinner, Dessert, Snack, Side |
+| Dish Type | many | Soup, Bread, Casserole, Single Pan, Cocktail |
+| Dietary | many | Low Calorie (admins can add more — gluten-free, etc.) |
+| Difficulty | one | Easy, Medium, Skilled |
+| Main Ingredient | one | Chicken, Beef, Fish, Pork, Vegetarian |
+| Cuisine | one | Italian, Mexican, French, American, Asian… |
+
+Groups marked *pick one* are exclusive — a recipe can't be both Mexican and Italian, for example. Groups marked *many* allow several categories at once.
+
+**Assigning categories:** open a recipe and scroll to **Categories**. Radio buttons appear under exclusive groups, checkboxes under the rest — just tap to apply; there's no separate save step. Any household member can categorize recipes.
+
+![Assigning categories on a recipe](images/recipe-detail.png)
+
+**Curating the taxonomy (admins):** **Recipes → Categories** lists every group with its exclusivity and display order, and lets you add, rename, reorder, or delete groups and categories.
 
 ## Rating recipes
 
