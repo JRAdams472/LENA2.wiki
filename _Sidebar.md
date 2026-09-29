@@ -12,6 +12,7 @@
 - [[Food Events|Food-Events]]
 - [[Inventory & Pantry|Inventory-and-Pantry]]
 - [[Wine Cellar|Wine-Cellar]]
+- [[Analytics & Recommendations|Analytics-and-Recommendations]]
 
 **People & devices**
 - [[Households & Members|Households]]

@@ -22,7 +22,17 @@ The Dashboard suggests recipes you might want to cook, each with a reason:
 |---|---|
 | **Similar to your menu** | Shares ingredients with things you're already planning to cook — a good way to use up what you buy |
 | **Due for a revisit** | A recipe you rated well that you haven't cooked in a while |
+| **Matches your household's tastes** | Belongs to the categories (cuisine, dish type, course…) your household reaches for most |
+| **Trending in your household** | Been on your menus a lot recently compared to its overall history |
 | **Recommended for you** | A suggestion based on what your household tends to enjoy |
+
+Suggestions get better the more you use LENA — ratings, meal plans, and recipe picks all feed them (see [Analytics & Recommendations](Analytics-and-Recommendations)).
+
+## Running low
+
+Below the suggestions, the **Running low** card lists pantry items that are at or under the [minimum quantity](Inventory-and-Pantry) you set — ranked by how often your household actually uses them, so the staples you reach for daily surface first. It links straight to your grocery lists, where the same items appear under **Suggested Restock** with one-tap **Add** buttons.
+
+Items already on your latest list don't get suggested again — LENA knows you're already planning to buy them.
 
 ## The notification bell
 

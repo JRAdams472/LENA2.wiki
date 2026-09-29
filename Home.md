@@ -19,7 +19,7 @@ Everything you do syncs to your household instantly — check an item off a groc
 ## What's inside
 
 - **[Getting Started](Getting-Started)** — sign in, set up your profile, join or create a household
-- **[Your Dashboard](Dashboard-and-Notifications)** — today's meals, recommendations, and the notification bell
+- **[Your Dashboard](Dashboard-and-Notifications)** — today's meals, recommendations, running-low stock, and the notification bell
 - **[Households & Members](Households)** — inviting family, roles, sharing, and accepting invites
 - **[Recipes](Recipes)** — browsing, favorites, ratings, the recipe editor, and importing recipe photos
 - **[Meal Planning](Meal-Planning)** — building a weekly menu

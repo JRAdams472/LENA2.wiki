@@ -26,7 +26,7 @@ Recipes reference catalog items as ingredients, which is why the catalog matters
 The pantry (mobile **Pantry** tab, `userItems` in the data model) tracks what you actually have:
 
 - **Current quantity** — the number your grocery lists subtract from recipe needs
-- **Minimum quantity** — your own "don't run out" threshold on staples (flour, oil, coffee); it's a note-to-self for now — automatic restock flagging is planned
+- **Minimum quantity** — your "don't run out" threshold on staples (flour, oil, coffee). Set it on the web Items page; when stock falls to or below it, the item surfaces under **Running low** on the Dashboard and **Suggested Restock** on your grocery list (see [Analytics & Recommendations](Analytics-and-Recommendations))
 - **Expiry date** — set it on the web Items page and LENA sends an *expiring soon* reminder a few days ahead, with an **Add to list** action to restock (see [Notifications](Dashboard-and-Notifications))
 - **Notes**
 
