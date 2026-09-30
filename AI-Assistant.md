@@ -1,0 +1,32 @@
+# AI Assistant (Ask LENA)
+
+LENA can run a **local LLM** (Ollama by default) as an optional assistant that answers questions about your household's data and makes reviewable suggestions. When no AI provider is configured, every AI surface stays hidden — the app works exactly the same without it.
+
+## Enabling the assistant
+
+Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL`, `LENA_AI_MODEL`), or start the bundled service with `docker compose --profile ai up`. For tests and demos, `LENA_AI_PROVIDER=mock` returns a canned deterministic answer.
+
+## Ask LENA
+
+The **Assistant** page in the web sidebar (and the **Assistant** tab on mobile) is a free-form chat. Ask about your pantry, meal plan, recipes, or cellar — the assistant looks up real data through a set of read-only, household-scoped tools and shows you which lookups it used under each reply ("looked up: get_expiring_items").
+
+The model can only read — it cannot change anything directly. Anything actionable is suggested, never applied silently.
+
+## Built-in suggestions
+
+| Feature | Where | What it does |
+|---|---|---|
+| **Suggest Meals** | Meal plan page | Proposes recipes for open slots, informed by what's in stock, what's expiring soon, and your household's taste analytics. Each suggestion is a reviewable card you add via the normal slot controls. |
+| **Suggest Fixes** | Event timeline | When the cooking timeline flags appliance conflicts, the assistant proposes fixes — shift a serve time, reassign an appliance, adjust a duration or dependency. Each fix applies through the existing event controls after you review it. |
+| **Wine pairing** | Recipe detail | Suggests bottles from your cellar (marked "In your cellar") plus general style picks for the recipe. |
+| **Cocktail ideas** | Recipes list | Picks cocktail recipes; the "Only what I can make" toggle drops anything your pantry can't cover and lists missing ingredients. |
+
+## Age gate for alcohol features
+
+Wine pairing and cocktail suggestions require a **birthdate on your profile** showing you're of legal drinking age. The check runs server-side — it can't be bypassed from a client. If your birthdate isn't set, the buttons stay hidden and the API returns an error asking you to set it.
+
+## Privacy & safety
+
+- Tools only ever see **your household's** data — the assistant cannot read or expose another household's inventory, plans, or cellar.
+- All suggestions are **advisory**: the AI proposes, the existing forms and mutations apply — with the same permissions as if you did it by hand.
+- The provider is **pluggable**: Ollama today, a commercial API tomorrow with a small adapter.
