@@ -9,6 +9,8 @@ LENA uses **Sign in with Google** — there's no separate password to remember.
 
 The first time you sign in, LENA creates your account automatically.
 
+Once signed in, you stay signed in — LENA keeps your session alive for up to 30 days and refreshes it in the background, so you don't have to re-authenticate with Google every hour. Signing out ends the session on that device.
+
 ## Set up your profile
 
 Go to **Profile** (web) and fill in:
