@@ -2,14 +2,18 @@
 
 ## Signing in
 
-LENA uses **Sign in with Google** — there's no separate password to remember.
+LENA offers **Sign in with Google** and **Sign in with Discord** — there's no separate password to remember.
 
-- **Web:** open the app URL and click the Google sign-in button.
-- **Mobile:** tap **Sign in with Google** on the login screen.
+- **Web:** open the app URL and click the Google or Discord sign-in button (the Discord button appears when the instance admin has configured a Discord app).
+- **Mobile:** tap **Sign in with Google** on the login screen (Discord sign-in on mobile is planned).
 
 The first time you sign in, LENA creates your account automatically.
 
-Once signed in, you stay signed in — LENA keeps your session alive for up to 30 days and refreshes it in the background, so you don't have to re-authenticate with Google every hour. Signing out ends the session on that device.
+Once signed in, you stay signed in — LENA keeps your session alive for up to 30 days and refreshes it in the background, so you don't have to re-authenticate every hour. Signing out ends the session on that device.
+
+### Multiple sign-ins, one account
+
+A LENA account can link more than one login — for example both a Google account and a Discord account. The account-linking API is in place and a settings UI for it is planned. LENA never merges accounts by matching email addresses: linking is always something you do deliberately while signed in, so a lookalike email can never take over your household.
 
 ## Set up your profile
 
