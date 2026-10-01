@@ -43,7 +43,6 @@ The web app's left sidebar is split into two zones. The top zone is your day-to-
 | Section | What you'll find |
 |---|---|
 | **Dashboard** | Today's meals, recipe recommendations, incoming invites |
-| **Assistant** | Free-form chat that can look up your pantry, plans, recipes, and cellar |
 | **Meal Planning** | Weekly Plan, Events, Grocery Lists |
 | **Recipes** | Your recipe collection and (admins) categories + pending reviews |
 | **Inventory** | The item catalog: items, brands, categories, nutrition, flavor profiles |
@@ -57,6 +56,8 @@ Pinned to the bottom of the sidebar are two captioned groups:
 | **Account** | Household (members, invites, roles), Profile (name, backup email, discoverability) |
 
 Items marked *(admin)* — the whole Administration group plus Recipes' Categories and Pending Reviews children — only appear for household admins.
+
+**Ask Dot**, the free-form assistant that can look up your pantry, plans, recipes, and cellar, isn't in the sidebar — it's the ✨ link on the second row of the header (see [AI Assistant](AI-Assistant)).
 
 ## Notifications
 

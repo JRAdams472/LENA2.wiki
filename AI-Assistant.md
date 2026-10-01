@@ -1,4 +1,4 @@
-# AI Assistant (Ask LENA)
+# AI Assistant (Dot)
 
 LENA can run a **local LLM** (Ollama by default) as an optional assistant that answers questions about your household's data and makes reviewable suggestions. When no AI provider is configured, every AI surface stays hidden — the app works exactly the same without it.
 
@@ -6,11 +6,11 @@ LENA can run a **local LLM** (Ollama by default) as an optional assistant that a
 
 Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL`, `LENA_AI_MODEL`), or start the bundled service with `docker compose --profile ai up`. For tests and demos, `LENA_AI_PROVIDER=mock` returns a canned deterministic answer.
 
-## Ask LENA
+## Ask Dot
 
-The **Assistant** page in the web sidebar (and the **Assistant** tab on mobile) is a free-form chat. Ask about your pantry, meal plan, recipes, or cellar — the assistant looks up real data through a set of read-only, household-scoped tools and shows you which lookups it used under each reply ("looked up: get_expiring_items").
+**Ask Dot** lives in the web header (the ✨ link on the second row) and as the **Assistant** tab on mobile — a free-form chat. Ask about your pantry, meal plan, recipes, or cellar — Dot looks up real data through a set of read-only, household-scoped tools and shows you which lookups it used under each reply ("looked up: get_expiring_items").
 
-![Ask LENA](images/assistant.png)
+![Ask Dot](images/assistant.png)
 
 ![Assistant answer with tool attribution](images/assistant-answer.png)
 

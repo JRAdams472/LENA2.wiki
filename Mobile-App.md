@@ -14,7 +14,7 @@ The mobile app is built for the moments you're *not* at a desk: cooking, shoppin
 | **Scan** | The barcode scanner — add to / remove from pantry stock by UPC |
 | **Pantry** | What's in stock: quantities, minimums, notes |
 | **Household** | Members and invites — carries the **unread notification badge**; the gear icon on the feed opens **Notification settings** (per-category switches, mutes, global mute) |
-| **Assistant** | The same "Ask LENA" chat as the web — free-form questions about your household's data |
+| **Assistant** | The same "Ask Dot" chat as the web — free-form questions about your household's data |
 
 ## Barcode scanning
 
@@ -53,11 +53,11 @@ The Recipes screen has the same search + filter powers as the web:
 
 On a recipe page, scroll to **Categories** to assign them with the same tap-to-apply chips. When adding a recipe to a meal-plan slot, the **Filter recipes by category** dropdown narrows the list before you pick.
 
-## Ask LENA on mobile
+## Ask Dot on mobile
 
-The **Assistant** tab is the same household-scoped chat as the web page — questions are answered from your pantry, plans, and events, and each reply shows the lookups it used.
+The **Assistant** tab is the same household-scoped chat as the web's Ask Dot — questions are answered from your pantry, plans, and events, and each reply shows the lookups it used.
 
-![Ask LENA on mobile](images/mobile-assistant.png)
+![Ask Dot on mobile](images/mobile-assistant.png)
 
 ## What mobile doesn't do (yet)
 
