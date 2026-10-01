@@ -10,6 +10,10 @@ Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL
 
 The **Assistant** page in the web sidebar (and the **Assistant** tab on mobile) is a free-form chat. Ask about your pantry, meal plan, recipes, or cellar — the assistant looks up real data through a set of read-only, household-scoped tools and shows you which lookups it used under each reply ("looked up: get_expiring_items").
 
+![Ask LENA](images/assistant.png)
+
+![Assistant answer with tool attribution](images/assistant-answer.png)
+
 The model can only read — it cannot change anything directly. Anything actionable is suggested, never applied silently.
 
 ## Built-in suggestions

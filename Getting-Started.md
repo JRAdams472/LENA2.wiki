@@ -4,6 +4,8 @@
 
 LENA offers **Sign in with Google** and **Sign in with Discord** — there's no separate password to remember.
 
+![Web sign-in](images/login.png)
+
 - **Web:** open the app URL and click the Google or Discord sign-in button (the Discord button appears when the instance admin has configured a Discord app).
 - **Mobile:** tap **Sign in with Google** on the login screen (Discord sign-in on mobile is planned).
 

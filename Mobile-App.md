@@ -2,7 +2,9 @@
 
 The mobile app is built for the moments you're *not* at a desk: cooking, shopping, and standing in front of the pantry. Sign in with the same Google account and you're in the same household — everything syncs.
 
-## The six tabs
+![Mobile dashboard](images/mobile-dashboard.png)
+
+## The seven tabs
 
 | Tab | What it's for |
 |---|---|
@@ -12,6 +14,7 @@ The mobile app is built for the moments you're *not* at a desk: cooking, shoppin
 | **Scan** | The barcode scanner — add to / remove from pantry stock by UPC |
 | **Pantry** | What's in stock: quantities, minimums, notes |
 | **Household** | Members and invites — carries the **unread notification badge**; the gear icon on the feed opens **Notification settings** (per-category switches, mutes, global mute) |
+| **Assistant** | The same "Ask LENA" chat as the web — free-form questions about your household's data |
 
 ## Barcode scanning
 
@@ -27,6 +30,8 @@ Use it when you unpack groceries, when you finish a product, or to check whether
 ## Pantry on the go
 
 The Pantry tab lists your stock with current quantity and the minimum you've set (items below minimum land on grocery lists automatically). Pull down to refresh; tap an item to edit.
+
+![Pantry list](images/mobile-pantry.png)
 
 ## Events on mobile
 
@@ -47,6 +52,12 @@ The Recipes screen has the same search + filter powers as the web:
 - **Filter icon** (with a count badge) opens a category sheet — tap chips to filter; exclusive groups like Course and Cuisine pick one, Dish Type and Dietary can pick several
 
 On a recipe page, scroll to **Categories** to assign them with the same tap-to-apply chips. When adding a recipe to a meal-plan slot, the **Filter recipes by category** dropdown narrows the list before you pick.
+
+## Ask LENA on mobile
+
+The **Assistant** tab is the same household-scoped chat as the web page — questions are answered from your pantry, plans, and events, and each reply shows the lookups it used.
+
+![Ask LENA on mobile](images/mobile-assistant.png)
 
 ## What mobile doesn't do (yet)
 
