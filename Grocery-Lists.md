@@ -9,23 +9,27 @@ Two ways:
 - From a **weekly meal plan** page — **Generate Grocery List** (web)
 - From the **Grocery Lists** page — **Generate Grocery List** and pick the plan and date (web), or the generate dialog on mobile
 
-Generating for a plan that already has a list **updates that list in place** — "From Menu" lines are recomputed against the current plan and pantry stock, and anything you added manually stays. You won't end up with two lists for the same week.
+Generating for a plan that already has a list **updates that list in place** — the generated lines are recomputed against the current plan and pantry stock, and anything you added manually stays. You won't end up with two lists for the same week. Your store layout and manual ordering also survive regeneration — they live outside the list's rows.
 
 ![The Grocery Lists index](images/grocery-lists.png)
 
-The generated list has one section, plus anything you add by hand:
+Each line keeps a *source* note — whether it came from the meal plan, a restock suggestion you tapped **Add** on, or something you typed in yourself — but the list's grouping comes from store routing (below), not the source.
 
-| Source label | Where it came from |
-|---|---|
-| **From Menu** | Ingredients needed by the recipes on the meal plan — quantities scaled by each slot's servings, **minus what your pantry already has**. Needs your stock fully covers don't appear at all. |
-| **Depleted Stock** | Restock suggestions you tapped **Add** on — pantry items that hit their minimum (below) |
-| **Manual** | Items you typed in yourself |
+![A grocery list routed through a store — aisle groups with the store picker and Edit Aisles button](images/grocery-list.png)
 
-![A generated grocery list — Suggested Restock above the From Menu items](images/grocery-list.png)
+## Store routing
+
+Pick a **store** in the header and the list groups itself into that store's aisles, in walk order — the route you'd naturally take through the store. Items with no aisle land in **Other items** at the bottom.
+
+- **Edit aisles** (web) — name and order the store's aisles to match how you actually walk it.
+- **Rearrange** — web: drag the handle on the left of a row; mobile: drag within an aisle, or use the row's menu to move between aisles. Dropping an item into a different aisle's group assigns it there. Your arrangement is saved on the server and survives list regeneration — the phone shows the same order as the web.
+- **Learning** — the order you check items off is remembered per store, so over time the generated order converges on your real route. Items the system has only *guessed* an aisle for show a "suggested aisle" hint; dragging or assigning them makes it permanent.
+
+New lists inherit the store your household used most recently — set it once and routing just applies.
 
 ## Suggested Restock
 
-Above the list proper, the **Suggested Restock** card proposes pantry items that are at or under their [minimum quantity](Inventory-and-Pantry), ranked by how often your household uses them. Tap **Add** to drop one onto the list — it lands in the **Depleted Stock** group, and since it's now on the list it stops being suggested.
+Above the list proper, the **Suggested Restock** card proposes pantry items that are at or under their [minimum quantity](Inventory-and-Pantry), ranked by how often your household uses them. Tap **Add** to drop one onto the list — it lands in the unassigned group, and since it's now on the list it stops being suggested.
 
 Items you never engage with don't clutter the section: a suggestion needs both low stock *and* household usage signals.
 
@@ -35,7 +39,7 @@ Open the list and check items off as you go — each check saves immediately, so
 
 - **Check/uncheck** — tap the checkbox
 - **Delete a line** — trash icon, for things you decided not to buy
-- **Add a manual item** — name, quantity, and unit; gets its own **Manual** group
+- **Add a manual item** — name, quantity, and unit; lands in the unassigned group until you give it an aisle
 
 If you're both shopping at once, keep the list open — checks sync in real time.
 
