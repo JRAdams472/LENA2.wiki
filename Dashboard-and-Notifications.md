@@ -8,7 +8,7 @@ If you have an active weekly meal plan (one whose week contains today), the Dash
 
 ![The Dashboard — today's meal slots and suggestions](images/dashboard.png)
 
-If nothing is planned for today, that's your cue to open **Meal Planning → Weekly Plan** and fill in the week.
+If nothing is planned for today, each empty slot says so and offers a **Plan it →** shortcut — or open **Meal Planning → Weekly Plan** and fill in the week.
 
 ## Household invitations
 
@@ -16,7 +16,7 @@ If someone has invited you to join their household, the invite appears at the to
 
 ## Recipe recommendations
 
-The Dashboard suggests recipes you might want to cook, each with a reason:
+The **Delicious ideas for tonight** card suggests recipes you might want to cook, each with a reason chip:
 
 | Reason shown | What it means |
 |---|---|
@@ -28,9 +28,9 @@ The Dashboard suggests recipes you might want to cook, each with a reason:
 
 Suggestions get better the more you use LENA — ratings, meal plans, and recipe picks all feed them (see [Analytics & Recommendations](Analytics-and-Recommendations)).
 
-## Running low
+## Time to restock
 
-Below the suggestions, the **Running low** card lists pantry items that are at or under the [minimum quantity](Inventory-and-Pantry) you set — ranked by how often your household actually uses them, so the staples you reach for daily surface first. It links straight to your grocery lists, where the same items appear under **Suggested Restock** with one-tap **Add** buttons.
+Next to the suggestions, the **Time to restock** card lists pantry items that are at or under the [minimum quantity](Inventory-and-Pantry) you set — ranked by how often your household actually uses them, so the staples you reach for daily surface first. It links straight to your grocery lists, where the same items appear under a **Time to restock** section with one-tap **Add** buttons.
 
 Items already on your latest list don't get suggested again — LENA knows you're already planning to buy them.
 

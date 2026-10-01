@@ -18,7 +18,7 @@ Every search you run and every pick you make records a small event, so the ranki
 
 ## Recipe suggestions
 
-The Dashboard's **Suggested for You** list merges several recommendation sources and shows why each recipe appeared:
+The Dashboard's **Delicious ideas for tonight** card merges several recommendation sources and shows why each recipe appeared:
 
 | Reason | Where it comes from |
 |---|---|
@@ -35,8 +35,8 @@ When you fill a meal-plan slot, the recipe list boosts recipes tagged with that 
 
 Set a **minimum quantity** on any pantry item (web **Items** page, *Min Quantity* field). When stock falls to or below it:
 
-- the item appears under **Running low** on the Dashboard, and
-- under **Suggested Restock** on your grocery list page, where **Add** drops it straight onto the list in the **Depleted Stock** group.
+- the item appears under **Time to restock** on the Dashboard, and
+- under **Time to restock** on your grocery list page, where **Add** drops it straight onto the list in the unassigned **Other items** group.
 
 Suggestions need both low stock *and* signs your household actually uses the item — a one-off pantry entry you never touch won't pester you. Anything already on your latest list is filtered out, and rejected or still-pending catalog items never appear.
 

@@ -38,19 +38,25 @@ Two paths from here:
 
 ## Where things live
 
-The web app's left sidebar groups everything:
+The web app's left sidebar is split into two zones. The top zone is your day-to-day kitchen work:
 
 | Section | What you'll find |
 |---|---|
 | **Dashboard** | Today's meals, recipe recommendations, incoming invites |
+| **Assistant** | Free-form chat that can look up your pantry, plans, recipes, and cellar |
+| **Meal Planning** | Weekly Plan, Events, Grocery Lists |
+| **Recipes** | Your recipe collection and (admins) categories + pending reviews |
 | **Inventory** | The item catalog: items, brands, categories, nutrition, flavor profiles |
 | **Wine** | Bottles plus the wine reference catalogs |
-| **Recipes** | Your recipe collection, uploads, and (admins) pending reviews |
-| **Meal Planning** | Weekly Plan, Events, Grocery Lists |
-| **Household** | Members, invites, roles |
-| **Profile** | Your name, backup email, discoverability |
 
-Items marked *(admin)* — Users, Pending Items, Pending Reviews — only appear for household admins.
+Pinned to the bottom of the sidebar are two captioned groups:
+
+| Section | What you'll find |
+|---|---|
+| **Administration** *(admin)* | Users, Pending Items |
+| **Account** | Household (members, invites, roles), Profile (name, backup email, discoverability) |
+
+Items marked *(admin)* — the whole Administration group plus Recipes' Categories and Pending Reviews children — only appear for household admins.
 
 ## Notifications
 

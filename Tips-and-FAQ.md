@@ -37,7 +37,7 @@ No. Generating for the same meal plan refreshes the existing list in place: it r
 That item isn't in the catalog yet — fill in its details and submit it. Once an admin approves it, the barcode will resolve for everyone.
 
 **Why don't I see Users / Pending Items / Pending Reviews?**
-Those pages are admin-only. If you think you should have them, check with whoever manages your LENA instance.
+Those pages are admin-only — on the web they live under the **Administration** caption at the bottom of the sidebar (and nested under **Recipes** for review pages). If you think you should have them, check with whoever manages your LENA instance.
 
 ## What's planned
 

@@ -27,9 +27,9 @@ Pick a **store** in the header and the list groups itself into that store's aisl
 
 New lists inherit the store your household used most recently — set it once and routing just applies.
 
-## Suggested Restock
+## Time to restock
 
-Above the list proper, the **Suggested Restock** card proposes pantry items that are at or under their [minimum quantity](Inventory-and-Pantry), ranked by how often your household uses them. Tap **Add** to drop one onto the list — it lands in the unassigned group, and since it's now on the list it stops being suggested.
+Below the list proper, the **Time to restock** card proposes pantry items that are at or under their [minimum quantity](Inventory-and-Pantry), ranked by how often your household uses them. Tap **Add** to drop one onto the list — it lands in the unassigned group, and since it's now on the list it stops being suggested.
 
 Items you never engage with don't clutter the section: a suggestion needs both low stock *and* household usage signals.
 
