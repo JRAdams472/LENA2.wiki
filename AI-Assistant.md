@@ -6,6 +6,8 @@ LENA can run a **local LLM** (Ollama by default) as an optional assistant that a
 
 Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL`, `LENA_AI_MODEL`), or start the bundled service with `docker compose --profile ai up`. For tests and demos, `LENA_AI_PROVIDER=mock` returns a canned deterministic answer.
 
+Whenever `LENA_OLLAMA_URL` is set, LENA also enables **semantic recipe search**: a small embedding model (`LENA_AI_EMBED_MODEL`, default `nomic-embed-text`) turns each recipe's name, description, ingredients, and categories into a vector, and a background sweep keeps embeddings fresh as recipes change. The `ai` compose profile pulls the embedding model alongside the chat model.
+
 ## Ask Dot
 
 **Ask Dot** lives in the web header (the ✨ link on the second row) and as the **Assistant** tab on mobile — a free-form chat. Ask about your pantry, meal plan, recipes, or cellar — Dot looks up real data through a set of read-only, household-scoped tools and shows you which lookups it used under each reply ("looked up: get_expiring_items").
@@ -15,6 +17,8 @@ Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL
 ![Assistant answer with tool attribution](images/assistant-answer.png)
 
 The model can only read — it cannot change anything directly. Anything actionable is suggested, never applied silently.
+
+Dot's recipe tools include **semantic search** (`search_recipes_semantic`): ask "something cozy for a rainy night" and it searches by meaning, not just names. Because embeddings can't express exclusions, Dot verifies "no eggs"-style requests by reading each candidate's ingredient list before recommending.
 
 ## Built-in suggestions
 

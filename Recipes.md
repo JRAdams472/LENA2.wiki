@@ -7,13 +7,18 @@ Recipes are the heart of LENA — they feed meal plans, grocery lists, events, a
 Open **Recipes → Recipes** to see the household's collection. You can:
 
 - **Search** by name (the list narrows as you type)
+- **Semantic search** (✨ **Semantic** switch, shown when the server has embeddings configured) — describe what you're in the mood for instead of matching names: "cozy comfort dinner", "something fresh with citrus", "quick weeknight pasta"
 - **Filter by category** — one dropdown per group (Course, Dish Type, Dietary, Difficulty, Main Ingredient, Cuisine). Picks combine across groups, so "Italian" + "Easy" finds easy Italian recipes; picking two options in one group matches either
 - **Filter to favorites** with the Favorite toggle
 - Open any recipe to see its full ingredients, steps, and ratings
 
 ![The recipe collection, with category filters](images/recipe-category-filter.png)
 
-> **Results are ranked for you.** Favorites come first, then recipes your household has actually cooked (from meal plans and events), then ones you've opened before, then ones matching things you've searched for. The more you use LENA, the closer the top of the list gets to "what you were probably going to pick anyway".
+![Semantic search in action](images/recipes-semantic.png)
+
+> **Results are ranked for you.** Keyword mode puts favorites first, then recipes your household has actually cooked (from meal plans and events), then ones you've opened before, then ones matching things you've searched for. Semantic mode ranks by how close each recipe's *meaning* is to your description — name, description, ingredients, and categories all count — with a small nudge for favorites and household staples. The more you use LENA, the closer the top of the list gets to "what you were probably going to pick anyway".
+>
+> Semantic mode runs on a small local embedding model (Ollama's `nomic-embed-text` by default). If your server doesn't have it configured, the switch simply doesn't appear and everything else works the same. One honest limitation: embeddings don't understand *negation* — "pasta with no cheese" may still surface cheesy recipes, so double-check the ingredients.
 
 ## Categories
 
