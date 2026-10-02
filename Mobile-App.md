@@ -6,7 +6,7 @@ The app shares the web client's look: a sage header and navigation bar over a wa
 
 ![Mobile dashboard](images/mobile-dashboard.png)
 
-## The seven tabs
+## The eight tabs
 
 | Tab | What it's for |
 |---|---|
@@ -17,8 +17,7 @@ The app shares the web client's look: a sage header and navigation bar over a wa
 | **Pantry** | What's in stock: quantities, minimums, notes → [details](Mobile-Pantry) |
 | **Household** | Members, invites, and the notification feed → [details](Mobile-Household) |
 | **Ask Dot** | The same "Ask Dot" chat as the web — free-form questions about your household's data → [details](Mobile-Ask-Dot) |
-
-Beyond the tabs, mobile also covers **recipes** (search, filters, categories) and **meal plans** — reached from dashboard links and recipe pages. See [Mobile Recipes & Meal Plans](Mobile-Recipes-and-Meal-Plans).
+| **More** | The planning-and-browsing surfaces: recipes, meal plans, wine cellar, and the item catalog → [details](Mobile-Recipes-and-Meal-Plans) |
 
 ## What mobile doesn't do (yet)
 

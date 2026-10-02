@@ -1,6 +1,6 @@
 # Recipes & Meal Plans on Mobile
 
-Recipes and meal plans don't have their own tab — you reach them from the **Dashboard** (suggestion cards, "Plan it →") and from recipe links throughout the app.
+Recipes, meal plans, the wine cellar, and the item catalog live under the **More** tab — the planning-and-browsing surfaces that don't fit the quick-action tabs. You can also reach them from the **Dashboard** (suggestion cards, "Plan it →") and from links throughout the app.
 
 ## Finding recipes
 
