@@ -18,6 +18,14 @@
 **People & devices**
 - [[Households & Members|Households]]
 - [[Mobile App|Mobile-App]]
+  - [[Dashboard|Mobile-Dashboard]]
+  - [[Grocery Lists|Mobile-Grocery-Lists]]
+  - [[Barcode Scanning|Mobile-Scanning]]
+  - [[Pantry|Mobile-Pantry]]
+  - [[Events|Mobile-Events]]
+  - [[Household & Notifications|Mobile-Household]]
+  - [[Recipes & Meal Plans|Mobile-Recipes-and-Meal-Plans]]
+  - [[Ask Dot|Mobile-Ask-Dot]]
 
 **Help**
 - [[Tips & FAQ|Tips-and-FAQ]]
