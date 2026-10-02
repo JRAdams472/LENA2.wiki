@@ -20,6 +20,15 @@ The model can only read — it cannot change anything directly. Anything actiona
 
 Dot's recipe tools include **semantic search** (`search_recipes_semantic`): ask "something cozy for a rainy night" and it searches by meaning, not just names. Because embeddings can't express exclusions, Dot verifies "no eggs"-style requests by reading each candidate's ingredient list before recommending.
 
+## On-device inference
+
+Both clients can run the model **on your own device** — keeping prompts local and taking the compute load off the server entirely:
+
+- **Web** tries Chrome's built-in AI model first, then a downloadable WebLLM model (fetched once, cached by the browser), then falls back to the server.
+- **Mobile** runs a small Gemma model on the phone via `flutter_gemma`.
+
+It's **opt-in**: the assistant page shows an "On this device" card with download progress, and an engine badge on each reply tells you where the answer came from. You can switch to server-only mode any time. Whether Dot runs on your device or on the server, it uses the exact same tools, prompts, and household scope — the server stays the authority and suggestions still apply through the normal controls.
+
 ## Built-in suggestions
 
 | Feature | Where | What it does |
