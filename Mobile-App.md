@@ -2,19 +2,28 @@
 
 The mobile app is built for the moments you're *not* at a desk: cooking, shopping, and standing in front of the pantry. Sign in with the same Google account and you're in the same household — everything syncs.
 
+The app shares the web client's look: a sage header and navigation bar over a warm cream background, rounded white cards, and the same friendly Nunito typeface.
+
 ![Mobile dashboard](images/mobile-dashboard.png)
 
 ## The seven tabs
 
 | Tab | What it's for |
 |---|---|
-| **Dashboard** | Your day at a glance — today's meals and what's going on in the household |
+| **Dashboard** | Your day at a glance — a greeting header, **Today's meals**, and **Delicious ideas for tonight** (see below) |
 | **Grocery** | Your grocery lists — open one and check items off as you shop |
 | **Events** | Food events and their cooking timelines — see below |
 | **Scan** | The barcode scanner — add to / remove from pantry stock by UPC |
 | **Pantry** | What's in stock: quantities, minimums, notes |
 | **Household** | Members and invites — carries the **unread notification badge**; the gear icon on the feed opens **Notification settings** (per-category switches, mutes, global mute) |
-| **Assistant** | The same "Ask Dot" chat as the web — free-form questions about your household's data |
+| **Ask Dot** | The same "Ask Dot" chat as the web — free-form questions about your household's data |
+
+## The dashboard
+
+The dashboard greets you by name and shows two zones:
+
+- **Today's meals** — each planned slot shows a meal-type icon (breakfast/lunch/dinner), servings and cook time, and a chevron that taps through to the recipe. Nothing planned? The card links straight to meal planning with "Plan it →".
+- **Delicious ideas for tonight** — the household's recommendations, leading with a featured card (why-it's-suggested chip, category-colored icon, cook time, "View recipe →") followed by compact suggestion rows with icon badges, cook times, and friendly reasons like *"Matches your household's tastes"* — never raw backend codes.
 
 ## Barcode scanning
 
@@ -55,7 +64,7 @@ On a recipe page, scroll to **Categories** to assign them with the same tap-to-a
 
 ## Ask Dot on mobile
 
-The **Assistant** tab is the same household-scoped chat as the web's Ask Dot — questions are answered from your pantry, plans, and events, and each reply shows the lookups it used.
+The **Ask Dot** tab is the same household-scoped chat as the web — questions are answered from your pantry, plans, and events, and each reply shows the lookups it used.
 
 ![Ask Dot on mobile](images/mobile-assistant.png)
 
