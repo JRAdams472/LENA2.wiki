@@ -1,0 +1,51 @@
+# Ingredients
+
+LENA draws a line between the *food* and the *product*:
+
+- An **ingredient** is the generic thing a recipe calls for — *garlic*, *olive oil*, *corn*.
+- An **item** is a branded product you can actually buy — *Ahold Garlic Salt*, *Green Giant Corn Niblets*.
+
+Recipes, meal plans, and grocery lists can reference either, so a recipe can say "corn" without committing you to a brand — and your pantry stays item-precise.
+
+## Recipes: ingredient first, brand optional
+
+When you add a line to a recipe, the **Ingredient** picker comes first. Type a name to search the catalog of generic ingredients, or pick **Create "…"** to mint a new one on the spot. The **Preferred brand** picker underneath is optional — use it when the recipe genuinely wants a specific product ("Heinz ketchup"), and the row still displays ingredient-first.
+
+![The recipe editor — ingredient picker, optional preferred brand, and a mixed item table](images/recipe-detail-ingredients.png)
+
+A line can be:
+
+| Form | Example | What it means |
+|---|---|---|
+| Ingredient only | `garlic` | Any garlic product counts |
+| Ingredient + preferred brand | `salt — Ahold Garlic Salt` | Prefer this product, but it's still "salt" |
+| Item only (classic) | `Ahold Angel Hair Pasta` | Exactly this product |
+
+Existing branded recipe lines keep working unchanged — ingredients are additive, not a migration you have to do.
+
+## Usual brands
+
+When a grocery line is ingredient-only, the first time you check it off LENA asks **"Which \<ingredient\> did you buy?"** Pick the product you grabbed and two things happen: the line is checked and the pantry is credited with *that item*, and LENA remembers it as your household's **usual brand** for that ingredient.
+
+![The brand picker on first check-off](images/grocery-brand-picker.png)
+
+From then on, that ingredient's grocery lines show a `usual:` caption and check straight off against the remembered product — no picker. You can also tap **Check off without a brand** to credit the ingredient generically instead.
+
+![A checked ingredient line showing its remembered usual brand](images/grocery-list.png)
+
+## Household overrides
+
+A catalog item can carry a *canonical* ingredient (admins set it under **Inventory → Items → edit** — the **Catalog ingredient** field). If your household buys a product that's categorized differently — or isn't categorized at all — the **Household ingredient** field on the same dialog lets *your* household map it to a different ingredient without touching the shared catalog. Your override wins everywhere your household looks; other households keep the catalog mapping.
+
+## Managing ingredients (admins)
+
+**Inventory → Ingredients** lists every ingredient with search, create, edit, deactivate — and **Merge into…**, which repoints every recipe line, grocery line, usual-brand memory, and household override from a duplicate into the canonical ingredient. Use it when "carrot" and "carrots" both got created.
+
+![The ingredients admin page](images/ingredients-admin.png)
+
+## Where ingredients show up
+
+- **Grocery lists** — ingredient-primary labels with `usual:` brand captions; the [brand picker](Grocery-Lists) on first check-off
+- **Meal plans & events** — recipe lines display the ingredient name with the preferred brand after a dash
+- **Barcode scanning** — a scanned item shows its resolved ingredient, and unlinked items offer to map one
+- **Mobile** — the same pickers and flows as the web ([Grocery Lists](Mobile-Grocery-Lists), [Recipes](Mobile-Recipes-and-Meal-Plans))

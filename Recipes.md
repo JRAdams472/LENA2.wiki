@@ -51,8 +51,10 @@ Open a recipe to edit it, or create a new one. A recipe has:
 
 ![A recipe page — servings, rating, and the ingredient table](images/recipe-detail.png)
 
+![The ingredients section — ingredient picker, preferred brand, and mixed lines](images/recipe-detail-ingredients.png)
+
 - **Name**, description, and **servings**
-- **Ingredients** — each with an item, optional brand, quantity, and unit of measure
+- **Ingredients** — each with a generic [ingredient](Ingredients) (search or create inline), an optional **preferred brand**, quantity, and unit of measure. Classic item-only lines still work; ingredient-keyed lines let recipes say "corn" without pinning a brand
 - **Steps** — numbered instructions, plus optional **timing metadata** per step:
   - **Duration** (minutes)
   - **Step type** (e.g. prep, cook)

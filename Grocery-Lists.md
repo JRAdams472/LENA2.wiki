@@ -43,6 +43,14 @@ Open the list and check items off as you go — each check saves immediately, so
 
 If you're both shopping at once, keep the list open — checks sync in real time.
 
+## Ingredients and usual brands
+
+Lines that came from [ingredient-keyed recipe lines](Ingredients) display the ingredient name rather than a product — *garlic* instead of *Ahold Garlic Salt*. Lines with a remembered brand show a `usual:` caption so you know which product to grab.
+
+The first time you check off an ingredient-only line, LENA asks **which brand you bought** — pick it and the pantry is credited with that item, and it becomes your household's usual brand for that ingredient. After that, the line checks straight off. You can also check off without a brand to stay generic.
+
+![The brand picker on first check-off of an ingredient line](images/grocery-brand-picker.png)
+
 ## What's on the list vs. in the pantry
 
 The generator already subtracts your [pantry stock](Inventory-and-Pantry) from each recipe's needs — if the plan needs 2 lb of potatoes and you have 2 lb on hand, the line never appears. So the more honest your pantry counts are, the shorter and more accurate your list gets. Stock recorded in a different unit is converted when the units are compatible; when they aren't, the full amount stays on the list.

@@ -11,6 +11,14 @@ The **Grocery** tab lists your household's grocery lists — tap one to open it 
 - **Drag to reorder** within an aisle group; **move to aisle** from an item's menu when it landed in the wrong group.
 - Pull down to refresh; use the store picker on the detail screen if your household has more than one store layout.
 
+## Ingredients and usual brands
+
+Ingredient-keyed lines show the generic [ingredient](Ingredients) name, with a `usual:` caption once your household has a remembered brand. The first check-off of an ingredient-only line opens the **brand picker** — pick what you bought and it's credited to the pantry *and* remembered as the usual for next time.
+
+![The brand picker on first check-off](images/mobile-brand-picker.png)
+
+![Checked ingredient lines showing their usual brands](images/mobile-usual-brand.png)
+
 See [Grocery Lists](Grocery-Lists) for how lists are generated and how routing works.
 
 ← Back to [Using the Mobile App](Mobile-App)

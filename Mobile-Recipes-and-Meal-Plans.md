@@ -12,6 +12,10 @@ The Recipes screen has the same search + filter powers as the web:
 
 On a recipe page, scroll to **Categories** to assign them with the same tap-to-apply chips. You can edit a recipe in place — name, description, ingredients, steps, and times.
 
+The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient** picker searches generic ingredients (with inline create), and **Preferred brand** underneath is optional. Existing lines display the ingredient name with the brand after a dash.
+
+![The mobile recipe editor's ingredient picker](images/mobile-ingredient-picker.png)
+
 ## Meal plans
 
 The Meal Plans screen shows the household's plans; opening one lets you adjust slots — add, swap, or remove recipes per meal. The dashboard's **Today's meals** card and its **Plan it →** link land here.

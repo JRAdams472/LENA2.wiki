@@ -11,7 +11,8 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 
 | Page | What it holds |
 |---|---|
-| **Items** | The products/ingredients themselves — name, brand, category, expiry info |
+| **Items** | The products themselves — name, brand, category, expiry info, and their generic ingredient |
+| **Ingredients** | Generic foods recipes can name without a brand — *corn*, not *Green Giant corn* (see [Ingredients](Ingredients)) |
 | **Brands** | The brands items come in |
 | **Categories** | How items are grouped (produce, dairy, spices…) — the *Protein* flag drives defrost reminders |
 | **Food Nutrients / Nutrient Types** | Nutrition info attached to items |
@@ -20,6 +21,8 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 ![The item catalog — searchable, filterable by brand, stock, and favorites](images/inventory-items.png)
 
 Recipes reference catalog items as ingredients, which is why the catalog matters — the richer it is, the better your grocery lists and recommendations get.
+
+The **Items** grid shows each product's linked ingredient, and the item edit dialog carries two ingredient fields — **Catalog ingredient** (admin, shared) and **Household ingredient** (your household's private override). See [Ingredients](Ingredients) for how generic ingredients, usual brands, and overrides fit together.
 
 ## Your pantry stock
 
