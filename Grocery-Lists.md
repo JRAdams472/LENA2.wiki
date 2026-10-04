@@ -51,6 +51,8 @@ The first time you check off an ingredient-only line, LENA asks **which brand yo
 
 ![The brand picker on first check-off of an ingredient line](images/grocery-brand-picker.png)
 
+Lines that conflict with a household member's [allergy records](Allergy-Tracking) carry a warning chip too — check it before something risky ends up in the cart.
+
 ## What's on the list vs. in the pantry
 
 The generator already subtracts your [pantry stock](Inventory-and-Pantry) from each recipe's needs — if the plan needs 2 lb of potatoes and you have 2 lb on hand, the line never appears. So the more honest your pantry counts are, the shorter and more accurate your list gets. Stock recorded in a different unit is converted when the units are compatible; when they aren't, the full amount stays on the list.

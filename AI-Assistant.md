@@ -37,6 +37,9 @@ It's **opt-in**: the assistant page shows an "On this device" card with download
 | **Suggest Fixes** | Event timeline | When the cooking timeline flags appliance conflicts, the assistant proposes fixes — shift a serve time, reassign an appliance, adjust a duration or dependency. Each fix applies through the existing event controls after you review it. |
 | **Wine pairing** | Recipe detail | Suggests bottles from your cellar (marked "In your cellar") plus general style picks for the recipe. |
 | **Cocktail ideas** | Recipes list | Picks cocktail recipes; the "Only what I can make" toggle drops anything your pantry can't cover and lists missing ingredients. |
+| **Allergen flags** | Inventory → Allergen Suggestions (admins) | Reads a recipe's ingredients and proposes `contains`/`may_contain` flags with a rationale. Proposals land in a review queue — **Accept** writes the flag under your name, **Dismiss** keeps the audit trail. Nothing applies automatically. |
+
+See [Allergy Tracking](Allergy-Tracking) for how the flags feed cooking warnings.
 
 ## Age gate for alcohol features
 

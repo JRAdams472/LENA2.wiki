@@ -17,6 +17,8 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 | **Categories** | How items are grouped (produce, dairy, spices…) — the *Protein* flag drives defrost reminders |
 | **Food Nutrients / Nutrient Types** | Nutrition info attached to items |
 | **Food Flavors / Flavor Profiles** | Taste descriptors used for pairing and recommendations |
+| **Allergens** | The allergen taxonomy plus per-item/per-ingredient `contains` / `may contain` flags — drives cooking warnings (see [Allergy Tracking](Allergy-Tracking)) |
+| **Allergen Suggestions** | Admin review queue for assistant-proposed allergen flags — nothing applies until a human accepts (see [Allergy Tracking](Allergy-Tracking)) |
 
 ![The item catalog — searchable, filterable by brand, stock, and favorites](images/inventory-items.png)
 

@@ -27,6 +27,10 @@ Joining is a merge, not a wipe: the new member's meal plans, grocery lists, and 
 
 Members carry roles (shown as chips next to their names). Regular members can plan, cook, shop, and edit shared data. Some admin-only surfaces exist — managing users and reviewing pending items/recipe imports — for the accounts designated as admins.
 
+## Allergies are per member
+
+Each member records their own [allergies and dietary restrictions](Allergy-Tracking) on their Profile — warnings name the person they protect, so a flag on dinner is never anonymous. Household-wide surfaces (recipes, meal plans, grocery lists, events) check the whole household's records.
+
 ## Notifications between members
 
 When one member changes something shared, the *others* get a notification — so if you regenerate the grocery list, your partner sees it instead of being surprised by it at the store.

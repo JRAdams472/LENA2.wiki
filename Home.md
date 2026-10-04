@@ -27,6 +27,7 @@ Everything you do syncs to your household instantly — check an item off a groc
 - **[Food Events](Food-Events)** — planning a dinner party or holiday meal with a cooking timeline
 - **[Inventory & Pantry](Inventory-and-Pantry)** — the item catalog, brands, and tracking what's on your shelves
 - **[Ingredients](Ingredients)** — generic ingredients vs branded products, usual brands, and household overrides
+- **[Allergy Tracking](Allergy-Tracking)** — member allergy/dietary records, cooking warnings, and the AI flag-review queue
 - **[Wine Cellar](Wine-Cellar)** — tracking bottles and cellar details
 - **[Using the Mobile App](Mobile-App)** — scanning barcodes, pantry counts, and cooking on the go
 - **[Tips & FAQ](Tips-and-FAQ)** — answers to common questions

@@ -12,6 +12,7 @@
 - [[Food Events|Food-Events]]
 - [[Inventory & Pantry|Inventory-and-Pantry]]
 - [[Ingredients]]
+- [[Allergy Tracking|Allergy-Tracking]]
 - [[Wine Cellar|Wine-Cellar]]
 - [[Analytics & Recommendations|Analytics-and-Recommendations]]
 - [[AI Assistant|AI-Assistant]]

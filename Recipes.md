@@ -41,6 +41,14 @@ Groups marked *pick one* are exclusive — a recipe can't be both Mexican and It
 
 **Curating the taxonomy (admins):** **Recipes → Categories** lists every group with its exclusivity and display order, and lets you add, rename, reorder, or delete groups and categories.
 
+## Allergy warnings
+
+If a recipe's ingredients conflict with a household member's [allergy or dietary records](Allergy-Tracking), the recipe page shows an alert naming the member and the allergen — a red banner for a confirmed allergy against a `contains` flag, amber for dietary restrictions and `may contain`. The line's allergen tags are listed just underneath.
+
+![A recipe flagged for a member's milk allergy](images/recipe-allergy-warning.png)
+
+Warnings are advisory — they name the conflict so your household can decide, they don't block the recipe.
+
 ## Rating recipes
 
 On a recipe's page, tap the stars under **Your rating**. LENA shows the household's average rating and how many people rated — ratings feed the "Due for a revisit" and "Recommended for you" suggestions on your Dashboard, so it's worth the two seconds.

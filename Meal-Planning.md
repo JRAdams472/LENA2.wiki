@@ -21,6 +21,8 @@ Each day has slots for **Breakfast, Lunch, and Dinner**. For each slot you can:
 
 You don't have to fill every slot — plan just dinners, or the whole week, whatever suits you.
 
+> If a planned recipe conflicts with someone's [allergy records](Allergy-Tracking), the slot shows a warning chip — hover or tap for which member and which allergen.
+
 ## The plan and the Dashboard
 
 When today's date falls inside a plan's week, that plan becomes "active" and its meals show up on your [Dashboard](Dashboard-and-Notifications) under today's Breakfast / Lunch / Dinner.

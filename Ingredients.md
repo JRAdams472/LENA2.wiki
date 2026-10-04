@@ -43,9 +43,12 @@ A catalog item can carry a *canonical* ingredient (admins set it under **Invento
 
 ![The ingredients admin page](images/ingredients-admin.png)
 
+Ingredients also carry **allergen flags** (`contains` / `may contain`, set in the ingredient edit dialog) — flagging an ingredient protects every recipe that references it. See [Allergy Tracking](Allergy-Tracking).
+
 ## Where ingredients show up
 
 - **Grocery lists** — ingredient-primary labels with `usual:` brand captions; the [brand picker](Grocery-Lists) on first check-off
+- **Allergy warnings** — ingredient flags roll up into recipe, meal-plan, and grocery warnings ([Allergy Tracking](Allergy-Tracking))
 - **Meal plans & events** — recipe lines display the ingredient name with the preferred brand after a dash
 - **Barcode scanning** — a scanned item shows its resolved ingredient, and unlinked items offer to map one
 - **Mobile** — the same pickers and flows as the web ([Grocery Lists](Mobile-Grocery-Lists), [Recipes](Mobile-Recipes-and-Meal-Plans))

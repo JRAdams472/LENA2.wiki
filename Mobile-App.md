@@ -19,6 +19,8 @@ The app shares the web client's look: a sage header and navigation bar over a wa
 | **Ask Dot** | The same "Ask Dot" chat as the web — free-form questions about your household's data → [details](Mobile-Ask-Dot) |
 | **More** | The planning-and-browsing surfaces: recipes, meal plans, wine cellar, and the item catalog → [details](Mobile-Recipes-and-Meal-Plans) |
 
+Allergy warnings travel with you too — recipes, meal plans, grocery lines, and event dishes show the same member-named flags as the web, and you can edit your own records from the Household tab. See [Allergy Tracking](Allergy-Tracking).
+
 ## What mobile doesn't do (yet)
 
 A few surfaces stay web-first:

@@ -26,6 +26,8 @@ Each slot gets:
 - **Serve time** — when the dish should be done. The time picker snaps to the event's granularity, so a 30-minute event offers 6:00, 6:30, 7:00…
 - **Notes** — anything worth remembering ("use the good casserole dish")
 
+Dishes that conflict with a guest's [allergy records](Allergy-Tracking) surface a warning on the slot — worth checking before you lock the menu for a crowd.
+
 ![An event's dish list — serve times, scale badges, and a free-form slot](images/event-detail.png)
 
 ## Making a dish your own — without touching the recipe
