@@ -19,6 +19,8 @@ Ingredient-keyed lines show the generic [ingredient](Ingredients) name, with a `
 
 ![Checked ingredient lines showing their usual brands](images/mobile-usual-brand.png)
 
+Lines that conflict with a member's [allergy records](Allergy-Tracking) show a red warning triangle — tap it for which member and which allergen.
+
 See [Grocery Lists](Grocery-Lists) for how lists are generated and how routing works.
 
 ← Back to [Using the Mobile App](Mobile-App)

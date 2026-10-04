@@ -16,4 +16,10 @@ See [Dashboard & Notifications](Dashboard-and-Notifications) for the notificatio
 
 Below the feed: the household name (editable) and the member list with roles. Invites are managed from here — see [Households & Members](Households) for roles and invite flow.
 
+## Your allergy records
+
+The **Allergies & dietary restrictions** card on this tab holds your tri-state toggles — None / Dietary / Allergy per allergen. Warnings across recipes, meal plans, events, and grocery lists fire for every member's records. See [Allergy Tracking](Allergy-Tracking).
+
+![The mobile allergy editor](images/mobile-allergies.png)
+
 ← Back to [Using the Mobile App](Mobile-App)

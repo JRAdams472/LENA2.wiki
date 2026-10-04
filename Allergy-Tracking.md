@@ -50,6 +50,10 @@ Because every proposal needs a human accept, a wrong guess (and small local mode
 
 ## Mobile
 
-The same records and warnings live on the phone: edit your allergies from the **Household** tab, and warning icons ride along on recipes, meal-plan slots, grocery lines, and event dishes — so the person standing in the kitchen sees the flag before the pan is hot.
+The same records and warnings live on the phone: edit your allergies from the **Household** tab (the same tri-state toggles), and warning icons ride along on recipes, meal-plan slots, grocery lines, and event dishes — so the person standing in the kitchen sees the flag before the pan is hot.
+
+![The mobile allergy editor — milk set to Allergy](images/mobile-allergies.png)
+
+![A grocery line flagged for a member's milk allergy](images/mobile-allergy-warning.png)
 
 ← Back to [Home](Home)
