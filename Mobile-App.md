@@ -8,18 +8,22 @@ The app shares the web client's look: a sage header and navigation bar over a wa
 
 ## The eight tabs
 
+Eight tabs is a lot for a phone's bottom bar, so only the tab you're on shows its label — the rest sit there as icons until you need them.
+
 | Tab | What it's for |
 |---|---|
-| **Dashboard** | Your day at a glance — a greeting header, **Today's meals**, and **Delicious ideas for tonight** → [details](Mobile-Dashboard) |
+| **Home** | Your day at a glance — a greeting header, **Today's meals**, and **Delicious ideas for tonight** → [details](Mobile-Dashboard) |
 | **Grocery** | Your grocery lists — open one and check items off as you shop → [details](Mobile-Grocery-Lists) |
 | **Events** | Food events and their cooking timelines → [details](Mobile-Events) |
 | **Scan** | The barcode scanner — add to / remove from pantry stock by UPC → [details](Mobile-Scanning) |
 | **Pantry** | What's in stock: quantities, minimums, notes → [details](Mobile-Pantry) |
-| **Household** | Members, invites, and the notification feed → [details](Mobile-Household) |
+| **People** | Members, invites, and the notification feed → [details](Mobile-Household) |
 | **Ask Dot** | The same "Ask Dot" chat as the web — free-form questions about your household's data → [details](Mobile-Ask-Dot) |
 | **More** | The planning-and-browsing surfaces: recipes, meal plans, wine cellar, and the item catalog → [details](Mobile-Recipes-and-Meal-Plans) |
 
-Allergy warnings travel with you too — recipes, meal plans, grocery lines, and event dishes show the same member-named flags as the web, and you can edit your own records from the Household tab. See [Allergy Tracking](Allergy-Tracking).
+Two small kindnesses worth knowing about: the camera permission is only asked for when you first open **Scan**, never at launch, and forms you didn't type in (like an edit screen that loads a bottle's details) always float their labels above the values instead of drawing through them.
+
+Allergy warnings travel with you too — recipes, meal plans, grocery lines, and event dishes show the same member-named flags as the web, and you can edit your own records from the People tab. See [Allergy Tracking](Allergy-Tracking).
 
 ## What mobile doesn't do (yet)
 

@@ -49,7 +49,7 @@ Click the bell to see recent notifications, click one to **jump directly to the 
 
 > The bell quietly checks for new notifications about every 30 seconds, so updates from your family appear without refreshing the page.
 
-On **mobile**, the unread count appears as a badge on the Household tab, and the feed there shows the same reminders — tapping one opens the recipe, pantry, or event it refers to.
+On **mobile**, the unread count appears as a badge on the People tab, and the feed there shows the same reminders — tapping one opens the recipe, pantry, or event it refers to.
 
 ## Scheduled reminders
 
@@ -63,11 +63,11 @@ Beyond household activity, LENA checks about once an hour and sends reminders to
 
 ## Notification settings
 
-Open **Notification settings** from the bell menu (web) or the gear icon on the mobile feed to control what reaches you:
+Open **Notification settings** from the bell menu (web) or the gear icon in the mobile People tab's top bar to control what reaches you:
 
 ![Per-category notification preferences with mutes](images/notification-settings.png)
 
-- Each **category** — Household activity, Food events, Meal reminders, Expiring pantry items — can be turned off entirely with its switch, or **muted** for a preset window (1 hour, 8 hours, 1 day, 1 week).
+- Each **category** — Household activity, Food events, Meal reminders, Expiring pantry items — can be turned off entirely with its switch, or **muted** for a preset window (1 hour, 8 hours, 1 day, 1 week). The mute control is labeled — **Mute** on web, **Snooze** on mobile.
 - **All notifications (global mute)** pauses *everything* for a chosen window — muting is the only option here, so muting can never be permanent by accident.
 - An active mute shows *Muted until …* and can be cleared early.
 

@@ -13,13 +13,13 @@ The **Grocery** tab lists your household's grocery lists — tap one to open it 
 
 ## Ingredients and usual brands
 
-Ingredient-keyed lines show the generic [ingredient](Ingredients) name, with a `usual:` caption once your household has a remembered brand. The first check-off of an ingredient-only line opens the **brand picker** — pick what you bought and it's credited to the pantry *and* remembered as the usual for next time.
+Ingredient-keyed lines show the generic [ingredient](Ingredients) name, with a "usually buys …" caption once your household has a remembered brand. The first check-off of an ingredient-only line opens the **brand picker** — pick what you bought and it's credited to the pantry *and* remembered as the usual for next time.
 
 ![The brand picker on first check-off](images/mobile-brand-picker.png)
 
 ![Checked ingredient lines showing their usual brands](images/mobile-usual-brand.png)
 
-Lines that conflict with a member's [allergy records](Allergy-Tracking) show a red warning triangle — tap it for which member and which allergen.
+Lines that conflict with a member's [allergy records](Allergy-Tracking) show a labeled allergy badge — a warning icon plus a count. Tapping it opens a dialog naming the member and the allergen.
 
 See [Grocery Lists](Grocery-Lists) for how lists are generated and how routing works.
 

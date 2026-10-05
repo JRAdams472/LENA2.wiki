@@ -44,4 +44,4 @@ Those pages are admin-only — on the web they live under the **Administration**
 Roadmap items that aren't in the app yet (don't go looking for them!):
 
 - **AI-assisted scheduling** — advice for resolving appliance conflicts in event timelines
-- **Sommelier pairing suggestions**, allergy tracking, social-video recipe imports, nutrition tracking, grocery-store aisle routing, and more — see the project's feature notes for the full list
+- **Sommelier pairing suggestions**, social-video recipe imports, nutrition tracking, and more — see the project's feature notes for the full list

@@ -29,7 +29,7 @@ When a grocery line is ingredient-only, the first time you check it off LENA ask
 
 ![The brand picker on first check-off](images/grocery-brand-picker.png)
 
-From then on, that ingredient's grocery lines show a `usual:` caption and check straight off against the remembered product — no picker. You can also tap **Check off without a brand** to credit the ingredient generically instead.
+From then on, that ingredient's grocery lines show a "usually buys …" caption and check straight off against the remembered product — no picker. You can also tap **Check off without a brand** to credit the ingredient generically instead.
 
 ![A checked ingredient line showing its remembered usual brand](images/grocery-list.png)
 
@@ -47,7 +47,7 @@ Ingredients also carry **allergen flags** (`contains` / `may contain`, set in th
 
 ## Where ingredients show up
 
-- **Grocery lists** — ingredient-primary labels with `usual:` brand captions; the [brand picker](Grocery-Lists) on first check-off
+- **Grocery lists** — ingredient-primary labels with "usually buys …" brand captions; the [brand picker](Grocery-Lists) on first check-off
 - **Allergy warnings** — ingredient flags roll up into recipe, meal-plan, and grocery warnings ([Allergy Tracking](Allergy-Tracking))
 - **Meal plans & events** — recipe lines display the ingredient name with the preferred brand after a dash
 - **Barcode scanning** — a scanned item shows its resolved ingredient, and unlinked items offer to map one

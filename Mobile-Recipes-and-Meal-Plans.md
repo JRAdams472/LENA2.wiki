@@ -1,6 +1,6 @@
 # Recipes & Meal Plans on Mobile
 
-Recipes, meal plans, the wine cellar, and the item catalog live under the **More** tab — the planning-and-browsing surfaces that don't fit the quick-action tabs. You can also reach them from the **Dashboard** (suggestion cards, "Plan it →") and from links throughout the app.
+Recipes, meal plans, the wine cellar, and the item catalog live under the **More** tab — the planning-and-browsing surfaces that don't fit the quick-action tabs. You can also reach them from **Home** (suggestion cards, "Plan it →") and from links throughout the app.
 
 ## Finding recipes
 
@@ -12,16 +12,24 @@ The Recipes screen has the same search + filter powers as the web:
 
 On a recipe page, scroll to **Categories** to assign them with the same tap-to-apply chips. You can edit a recipe in place — name, description, ingredients, steps, and times.
 
-The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient** picker searches generic ingredients (with inline create), and **Preferred brand** underneath is optional. Existing lines display the ingredient name with the brand after a dash.
+The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient** picker searches generic ingredients (with inline create), and **Preferred brand** underneath is optional. Existing lines display the ingredient name with the brand after a dash. If the recipe conflicts with a member's allergy records, a warning banner and allergen chips sit at the top of the editor.
+
+![The mobile recipe editor — floating labels, allergen banner, and ingredient rows](images/mobile-recipe-editor.png)
 
 ![The mobile recipe editor's ingredient picker](images/mobile-ingredient-picker.png)
 
 ## Meal plans
 
-The Meal Plans screen shows the household's plans; opening one lets you adjust slots — add, swap, or remove recipes per meal. The dashboard's **Today's meals** card and its **Plan it →** link land here.
+The Meal Plans screen shows the household's plans — each row is a card with the plan's name and its localized week. Opening a plan lets you adjust slots: **Add Slot** picks a weekday from a dropdown (no day numbers), a meal type, and an optional recipe with a category filter.
+
+![Mobile meal plans](images/mobile-meal-plans.png)
+
+The dashboard's **Today's meals** card and its **Plan it →** link land here too.
 
 ## Wine
 
-Bottle counts live on mobile too — view your cellar and adjust counts when you pull a bottle. See [Wine Cellar](Wine-Cellar) for the full feature.
+Bottle counts live on mobile too. The cellar screen has one labeled **Adjust** button for holdings, and the wine-glass icon in the top bar opens the shared bottle catalog. See [Wine Cellar](Wine-Cellar) for the full feature.
+
+![Mobile wine cellar](images/mobile-wine.png)
 
 ← Back to [Using the Mobile App](Mobile-App)

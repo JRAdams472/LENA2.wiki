@@ -18,7 +18,7 @@ Whenever `LENA_OLLAMA_URL` is set, LENA also enables **semantic recipe search**:
 
 The model can only read — it cannot change anything directly. Anything actionable is suggested, never applied silently.
 
-Dot's recipe tools include **semantic search** (`search_recipes_semantic`): ask "something cozy for a rainy night" and it searches by meaning, not just names. Because embeddings can't express exclusions, Dot verifies "no eggs"-style requests by reading each candidate's ingredient list before recommending.
+Dot's recipe tools include **semantic search** (`search_recipes_semantic`): ask "something cozy for a rainy night" and it matches on meaning — a recipe called "Creamy Tomato Soup" surfaces even though you never typed "soup". Because embeddings can't express exclusions, Dot verifies "no eggs"-style requests by reading each candidate's ingredient list before recommending.
 
 ## On-device inference
 

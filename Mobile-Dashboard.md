@@ -1,6 +1,6 @@
 # Mobile Dashboard
 
-The **Dashboard** tab is the first thing you see — a greeting header with today's date and your name, then two zones covering "what am I eating" and "what could I make."
+The **Home** tab is the first thing you see — a greeting header with today's date and your name, then two zones covering "what am I eating" and "what could I make."
 
 ![Mobile dashboard](images/mobile-dashboard.png)
 

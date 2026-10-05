@@ -45,7 +45,7 @@ If you're both shopping at once, keep the list open — checks sync in real time
 
 ## Ingredients and usual brands
 
-Lines that came from [ingredient-keyed recipe lines](Ingredients) display the ingredient name rather than a product — *garlic* instead of *Ahold Garlic Salt*. Lines with a remembered brand show a `usual:` caption so you know which product to grab.
+Lines that came from [ingredient-keyed recipe lines](Ingredients) display the ingredient name rather than a product — *garlic* instead of *Ahold Garlic Salt*. Lines with a remembered brand show a "usually buys …" caption so you know which product to grab.
 
 The first time you check off an ingredient-only line, LENA asks **which brand you bought** — pick it and the pantry is credited with that item, and it becomes your household's usual brand for that ingredient. After that, the line checks straight off. You can also check off without a brand to stay generic.
 

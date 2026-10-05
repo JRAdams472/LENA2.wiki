@@ -20,7 +20,7 @@
 **People & devices**
 - [[Households & Members|Households]]
 - [[Mobile App|Mobile-App]]
-  - [[Dashboard|Mobile-Dashboard]]
+  - [[Home|Mobile-Dashboard]]
   - [[Grocery Lists|Mobile-Grocery-Lists]]
   - [[Barcode Scanning|Mobile-Scanning]]
   - [[Pantry|Mobile-Pantry]]

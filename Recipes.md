@@ -12,6 +12,8 @@ Open **Recipes → Recipes** to see the household's collection. You can:
 - **Filter to favorites** with the Favorite toggle
 - Open any recipe to see its full ingredients, steps, and ratings
 
+![The recipe collection — search, filters, and the recipe table](images/recipes.png)
+
 ![The recipe collection, with category filters](images/recipe-category-filter.png)
 
 ![Semantic search in action](images/recipes-semantic.png)
@@ -40,6 +42,8 @@ Groups marked *pick one* are exclusive — a recipe can't be both Mexican and It
 ![Assigning categories on a recipe](images/recipe-detail.png)
 
 **Curating the taxonomy (admins):** **Recipes → Categories** lists every group with its exclusivity and display order, and lets you add, rename, reorder, or delete groups and categories.
+
+![The admin Recipe Categories page — groups with exclusivity and counts](images/recipe-categories-admin.png)
 
 ## Allergy warnings
 

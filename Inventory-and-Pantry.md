@@ -22,6 +22,8 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 
 ![The item catalog — searchable, filterable by brand, stock, and favorites](images/inventory-items.png)
 
+![Item categories — the Protein flag drives defrost reminders](images/inventory-categories.png)
+
 Recipes reference catalog items as ingredients, which is why the catalog matters — the richer it is, the better your grocery lists and recommendations get.
 
 The **Items** grid shows each product's linked ingredient, and the item edit dialog carries two ingredient fields — **Catalog ingredient** (admin, shared) and **Household ingredient** (your household's private override). See [Ingredients](Ingredients) for how generic ingredients, usual brands, and overrides fit together.
