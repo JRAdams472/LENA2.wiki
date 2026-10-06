@@ -14,6 +14,8 @@ On a recipe page, scroll to **Categories** to assign them with the same tap-to-a
 
 The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient** picker searches generic ingredients (with inline create), and **Preferred brand** underneath is optional. Existing lines display the ingredient name with the brand after a dash. If the recipe conflicts with a member's allergy records, a warning banner and allergen chips sit at the top of the editor.
 
+The recipe page shows your household's [tweaks](Recipes#household-tweaks) by default — swapped, adjusted, removed, or added lines and steps carry badges, and a **Household / Original** switch flips to the untouched recipe. A **Household tweaks** card lists the pending changes; per-line and per-step tweak sheets cover swap, adjust, remove, and add, then **Save** writes the whole set at once. When the original recipe changes underneath, a banner offers **Mark reviewed** to acknowledge the drift.
+
 ![The mobile recipe editor — floating labels, allergen banner, and ingredient rows](images/mobile-recipe-editor.png)
 
 ![The mobile recipe editor's ingredient picker](images/mobile-ingredient-picker.png)

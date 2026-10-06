@@ -50,5 +50,6 @@ Ingredients also carry **allergen flags** (`contains` / `may contain`, set in th
 - **Grocery lists** — ingredient-primary labels with "usually buys …" brand captions; the [brand picker](Grocery-Lists) on first check-off
 - **Allergy warnings** — ingredient flags roll up into recipe, meal-plan, and grocery warnings ([Allergy Tracking](Allergy-Tracking))
 - **Meal plans & events** — recipe lines display the ingredient name with the preferred brand after a dash
+- **Household tweaks** — a [tweak](Recipes#household-tweaks) can swap a line to a different ingredient or add an ingredient-keyed line without touching the shared recipe
 - **Barcode scanning** — a scanned item shows its resolved ingredient, and unlinked items offer to map one
 - **Mobile** — the same pickers and flows as the web ([Grocery Lists](Mobile-Grocery-Lists), [Recipes](Mobile-Recipes-and-Meal-Plans))

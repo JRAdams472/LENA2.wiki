@@ -76,6 +76,25 @@ Open a recipe to edit it, or create a new one. A recipe has:
 
 > You only need timing metadata if you want the [event timeline](Food-Events) to schedule that recipe. Plain recipes work fine without it — LENA estimates a single-slot duration for unscheduled steps.
 
+## Household tweaks
+
+Recipes are shared, but tastes aren't. Any household member can **tweak** a recipe for the household — the original recipe stays untouched, and every view that household sees (the recipe page, meal plans, grocery lists, servings scaling, event snapshots, and Ask Dot's suggestions) uses the tweaked version.
+
+![The Household tweaks panel — swap, adjust, remove, and add for lines and steps](images/recipe-tweaks.png)
+
+On a recipe page, each ingredient line and step has a **Tweak** button:
+
+- **Swap** — replace a line's ingredient or preferred brand (e.g. garlic → shallot)
+- **Adjust** — change the quantity or unit
+- **Remove** — drop the line or step entirely
+- **Add** — new lines and steps are drafted in the tweaks panel itself
+
+Tweaked rows carry small badges (**Swapped**, **Adjusted**, **Added**, **Replaced**) so it's always clear what isn't original, and the panel lists every pending change until you save or discard it. **Household version** / **Original recipe** at the top of the page flips between the tweaked and untouched recipe.
+
+If the original recipe is edited after your household made tweaks, a banner flags the drift — **Mark reviewed** dismisses it once you've checked the changes still make sense. Tweaks whose original lines were deleted don't vanish silently; they show as "no longer applies" chips you can remove at your leisure.
+
+> Canonical recipe editing (the underlying ingredients and steps everyone shares) stays admin-only — tweaks are the member-level editing path.
+
 ## Importing a recipe from a photo (OCR)
 
 Have a handwritten card, a cookbook page, or a photo of a recipe? On the web Recipes page, use **Upload Recipe Scan**:
@@ -91,4 +110,4 @@ Status chips tell you where each import stands: **Processing** (working), **Read
 
 ## Recipes belong to the household
 
-Everyone in the household sees the same recipe collection — a favorite for one person is visible to all. If a recipe is attached to a [food event](Food-Events), the event keeps its own copy, so editing the shared recipe never surprises a planned dinner.
+Everyone in the household sees the same recipe collection — a favorite for one person is visible to all, and [household tweaks](#household-tweaks) apply to every member's view, plans, and lists. If a recipe is attached to a [food event](Food-Events), the event keeps its own copy, so editing the shared recipe never surprises a planned dinner.
