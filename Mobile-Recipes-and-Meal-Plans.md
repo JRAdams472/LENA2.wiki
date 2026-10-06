@@ -16,6 +16,16 @@ The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient
 
 The recipe page shows your household's [tweaks](Recipes#household-tweaks) by default — swapped, adjusted, removed, or added lines and steps carry badges, and a **Household / Original** switch flips to the untouched recipe. A **Household tweaks** card lists the pending changes; per-line and per-step tweak sheets cover swap, adjust, remove, and add, then **Save** writes the whole set at once. When the original recipe changes underneath, a banner offers **Mark reviewed** to acknowledge the drift.
 
+![The stale-tweaks banner over the household view — delta badges on Adjusted, Swapped, Added, and Replaced lines](images/mobile-recipe-tweaks-stale.png)
+
+![The same recipe after tapping Mark reviewed — the banner clears and the tweaked household view stays](images/mobile-recipe-tweaks-reviewed.png)
+
+![The Original view — canonical lines without badges, with the household tweaks listed below](images/mobile-recipe-tweaks-original.png)
+
+![The per-line tweak sheet — swap, adjust, or remove an ingredient row](images/mobile-recipe-tweak-sheet.png)
+
+![The Household tweaks card — every pending change with add ingredient and add step actions](images/mobile-recipe-tweaks-card.png)
+
 ![The mobile recipe editor — floating labels, allergen banner, and ingredient rows](images/mobile-recipe-editor.png)
 
 ![The mobile recipe editor's ingredient picker](images/mobile-ingredient-picker.png)
