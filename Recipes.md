@@ -93,6 +93,10 @@ Tweaked rows carry small badges (**Swapped**, **Adjusted**, **Added**, **Replace
 
 If the original recipe is edited after your household made tweaks, a banner flags the drift — **Mark reviewed** dismisses it once you've checked the changes still make sense. Tweaks whose original lines were deleted don't vanish silently; they show as "no longer applies" chips you can remove at your leisure.
 
+Every tweak action is recorded in **Tweak history** at the bottom of the panel — who saved the tweak set (and how many lines and steps it contained), who cleared the tweaks, and who marked them reviewed, newest first:
+
+![The Tweak history section — actor, action, and timestamp for every tweak change](images/recipe-tweak-history.png)
+
 > Canonical recipe editing (the underlying ingredients and steps everyone shares) stays admin-only — tweaks are the member-level editing path.
 
 ## Importing a recipe from a photo (OCR)
