@@ -8,6 +8,8 @@ If you have an active weekly meal plan (one whose week contains today), the Dash
 
 ![The Dashboard — today's meal slots and suggestions](images/dashboard.png)
 
+![The Dashboard in dark mode](images/dashboard-dark.png)
+
 If nothing is planned for today, each empty slot says so and offers a **Plan it →** shortcut — or open **Meal Planning → Weekly Plan** and fill in the week.
 
 ## Household invitations

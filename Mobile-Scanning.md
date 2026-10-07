@@ -4,6 +4,8 @@ The **Scan** tab is the mobile app's superpower — it turns the phone's camera 
 
 The camera permission prompt waits until you open this tab for the first time — it never fires at app launch.
 
+![The scan screen](images/mobile-scan.png)
+
 1. Point the camera at a product barcode.
 2. LENA looks the item up by UPC.
 3. **Found?** Enter a quantity and tap add or remove — the pantry count updates instantly. The result card shows the item's resolved [ingredient](Ingredients) when one is linked.

@@ -10,6 +10,8 @@ The header card names your **active household** — the one whose pantry, plans,
 
 ![Switching households](images/mobile-household-switcher.png)
 
+![The household switcher in dark mode](images/mobile-household-dark.png)
+
 ![Creating another household](images/mobile-household-create.png)
 
 Accepting an invite always joins the sender's household and makes it active. If you're the sole owner of another household you'll get the same choice as on the web — **Join and merge** (folds your pantry, cellar, plans, lists, and events in, then deletes the empty household) or **Just join** (keep both).

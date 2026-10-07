@@ -13,6 +13,8 @@ Open **Household** in the sidebar (web) or tap the **People** tab (mobile) to se
 
 ![The Household page — your households, members, and invites](images/household.png)
 
+![The Household page in dark mode](images/household-dark.png)
+
 ## Belonging to more than one household
 
 One account can be a member of several households — your own home, a shared vacation place, a partner's family. At any moment one of them is your **active household**: it's the one your pantry, meal plans, grocery lists, events, cellar, and notification feed show.

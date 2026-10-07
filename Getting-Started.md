@@ -9,6 +9,10 @@ LENA offers **Sign in with Google** plus OAuth sign-in with **Discord**, **Micro
 - **Web:** open the app URL and click your provider's sign-in button (OAuth buttons appear when the instance admin has configured that provider's app).
 - **Mobile:** tap **Sign in with Google** on the login screen (Discord sign-in on mobile is planned).
 
+LENA follows your device's light/dark setting by default. On web, flip modes with the sun/moon button in the header or choose **Light / System / Dark** under **Profile → Appearance**; on mobile the same three options live under **More → Appearance**.
+
+![The sign-in card in dark mode](images/login-dark.png)
+
 The first time you sign in, LENA creates your account automatically.
 
 Once signed in, you stay signed in — LENA keeps your session alive for up to 30 days and refreshes it in the background, so you don't have to re-authenticate every hour. Signing out ends the session on that device.

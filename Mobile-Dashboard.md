@@ -4,6 +4,8 @@ The **Home** tab is the first thing you see — a greeting header with today's d
 
 ![Mobile dashboard](images/mobile-dashboard.png)
 
+![The Home tab in dark mode](images/mobile-dashboard-dark.png)
+
 ## Today's meals
 
 Every slot on today's meal plan shows a meal-type icon (breakfast, lunch, or dinner), the recipe name, servings and cook time, and a chevron — tap a slot to open the recipe.

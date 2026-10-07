@@ -2,9 +2,13 @@
 
 The mobile app is built for the moments you're *not* at a desk: cooking, shopping, and standing in front of the pantry. Sign in with the same Google account and you're in the same household — everything syncs.
 
-The app shares the web client's look: a sage header and navigation bar over a warm cream background, rounded white cards, and the same friendly Nunito typeface.
+The app shares the web client's look: a sage header and navigation bar over a warm cream background, rounded white cards, and the same friendly Nunito typeface. It also follows your device's light/dark setting — or pick your own under **More → Appearance** (Light / System / Dark), the same choices the web offers under **Profile → Appearance** and the header toggle.
 
 ![Mobile dashboard](images/mobile-dashboard.png)
+
+![More → Appearance, and the dashboard in dark mode](images/mobile-more-dark.png)
+
+![The dashboard in dark mode](images/mobile-dashboard-dark.png)
 
 ## The eight tabs
 

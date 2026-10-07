@@ -4,6 +4,8 @@ Recipes, meal plans, the wine cellar, and the item catalog live under the **More
 
 ## Finding recipes
 
+![The recipes list with search and filters](images/mobile-recipes.png)
+
 The Recipes screen has the same search + filter powers as the web:
 
 - **Search** by name in the field at the top — results narrow as you type (pausing records the search, which helps rank future results)
