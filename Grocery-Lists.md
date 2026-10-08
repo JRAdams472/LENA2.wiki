@@ -43,6 +43,18 @@ Open the list and check items off as you go — each check saves immediately, so
 
 If you're both shopping at once, keep the list open — checks sync in real time.
 
+## Shop with Instacart
+
+When the server has a shopping provider configured, a **Shop with Instacart** button appears in the list header. Tap it and LENA pushes the list's *unchecked* lines to Instacart, then shows you a shareable link — open it in a new tab to pick a store and check out on Instacart's site, or copy it to send to whoever's doing the shop. Nothing is silently added to a cart: the link opens a shopping list on the provider's side, and the purchase decision stays yours.
+
+![A grocery list with the Shop with Instacart button in the header](images/grocery-list-shop.png)
+
+Lines named by a catalog item or remembered usual brand carry UPCs and a brand filter, so the link lands on the right product more often than not. Checked lines are left off the link by default — if your list had any when you pressed the button, the dialog says so.
+
+![The shopping-link dialog with copy and open actions](images/grocery-shop-link.png)
+
+The button only renders when `shopperProviders` reports a configured provider (server-side `LENA_INSTACART_API_KEY`), so deployments without a key never show a dead action.
+
 ## Ingredients and usual brands
 
 Lines that came from [ingredient-keyed recipe lines](Ingredients) display the ingredient name rather than a product — *garlic* instead of *Ahold Garlic Salt*. Lines with a remembered brand show a "usually buys …" caption so you know which product to grab.
