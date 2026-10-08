@@ -28,7 +28,9 @@ The other Wine pages are the shared vocabulary bottles are described with:
 
 ## On mobile
 
-The mobile app has a **Wine** section too: browse bottles and **adjust quantities** — handy when you pull a bottle for dinner and want to decrement the count right there in the cellar.
+The mobile app has a **Wine** section too: browse bottles and **adjust quantities** — handy when you pull a bottle for dinner and want to decrement the count right there in the cellar. The Adjust form's bottle field opens a searchable sheet instead of a long dropdown, so a large catalog stays usable.
+
+![The bottle picker — server-side search in a bottom sheet](images/mobile-bottle-picker.png)
 
 ## Pairings
 

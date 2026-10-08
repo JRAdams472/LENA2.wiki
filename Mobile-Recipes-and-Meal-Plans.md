@@ -34,9 +34,11 @@ The recipe page shows your household's [tweaks](Recipes#household-tweaks) by def
 
 ## Meal plans
 
-The Meal Plans screen shows the household's plans — each row is a card with the plan's name and its localized week. Opening a plan lets you adjust slots: **Add Slot** picks a weekday from a dropdown (no day numbers), a meal type, and an optional recipe with a category filter.
+The Meal Plans screen shows the household's plans — each row is a card with the plan's name and its localized week. Opening a plan lets you adjust slots: **Add Slot** picks a weekday from a dropdown (no day numbers), a meal type, and an optional recipe with a category filter. The recipe field opens a searchable sheet — type to search the catalog, or pick **None** for a free-form slot; picks are narrowed by the slot's meal type and the category filter.
 
 ![Mobile meal plans](images/mobile-meal-plans.png)
+
+![The meal-plan recipe picker — server-side search with a None row](images/mobile-recipe-picker.png)
 
 The dashboard's **Today's meals** card and its **Plan it →** link land here too.
 
