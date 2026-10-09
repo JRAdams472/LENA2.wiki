@@ -16,6 +16,8 @@ Whenever `LENA_OLLAMA_URL` is set, LENA also enables **semantic recipe search**:
 
 ![Assistant answer with tool attribution](images/assistant-answer.png)
 
+![An answered question in dark mode — engine badge and provenance](images/assistant-answer-dark.png)
+
 The model can only read — it cannot change anything directly. Anything actionable is suggested, never applied silently.
 
 Dot's recipe tools include **semantic search** (`search_recipes_semantic`): ask "something cozy for a rainy night" and it matches on meaning — a recipe called "Creamy Tomato Soup" surfaces even though you never typed "soup". Because embeddings can't express exclusions, Dot verifies "no eggs"-style requests by reading each candidate's ingredient list before recommending.

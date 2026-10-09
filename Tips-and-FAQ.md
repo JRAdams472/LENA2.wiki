@@ -22,7 +22,13 @@ It came with you. Meal plans, grocery lists, and events move into the shared hou
 No. Events take a private copy of recipe steps and ingredients when the dish is added. To pull in your new edits, open the event slot and hit **Sync from recipe**. Editing inside the event likewise never touches the shared recipe.
 
 **My event timeline shows red rows.**
-Two steps want the same appliance at the same time. Adjust serve times or step timing — the timeline flags conflicts but leaves the resolution to you.
+Two steps want the same appliance at the same time. Adjust serve times or step timing yourself — or, with an [AI provider configured](AI-Assistant), tap **Suggest Fixes** and review the proposed changes one at a time.
+
+**Where did the Wine pairing / Cocktail ideas buttons go?**
+Those need a birthdate on your **Profile** showing 21+ — the check is server-side. Until it's set, the buttons hide (and the API declines politely). See [Privacy & Local AI](Privacy-and-Local-AI#age-gate-for-alcohol-features).
+
+**Where's the Ask Dot link / Suggest buttons?**
+If no AI provider is configured on the server (`LENA_AI_PROVIDER`), every AI surface stays hidden — nothing is broken, there's just no model to call. See [AI Assistant](AI-Assistant).
 
 **Why does the timeline say "Est."?**
 That step has no duration, so LENA estimated one time slot. Give the step a real duration (in the event's step editor, or on the recipe for future events) for a sharper schedule.
@@ -43,5 +49,4 @@ Those pages are admin-only — on the web they live under the **Administration**
 
 Roadmap items that aren't in the app yet (don't go looking for them!):
 
-- **AI-assisted scheduling** — advice for resolving appliance conflicts in event timelines
-- **Sommelier pairing suggestions**, social-video recipe imports, nutrition tracking, and more — see the project's feature notes for the full list
+- **Social-video recipe imports**, nutrition tracking, and more — see the project's feature notes for the full list

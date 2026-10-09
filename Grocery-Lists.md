@@ -25,6 +25,12 @@ Pick a **store** in the header and the list groups itself into that store's aisl
 - **Rearrange** — web: drag the handle on the left of a row; mobile: drag within an aisle, or use the row's menu to move between aisles. Dropping an item into a different aisle's group assigns it there. Your arrangement is saved on the server and survives list regeneration — the phone shows the same order as the web.
 - **Learning** — the order you check items off is remembered per store, so over time the generated order converges on your real route. Items the system has only *guessed* an aisle for show a "suggested aisle" hint; dragging or assigning them makes it permanent.
 
+![The store picker — which layout to route through](images/grocery-store-picker.png)
+
+![The aisle layout editor — rename, reorder, add, delete](images/grocery-edit-aisles.png)
+
+![Moving an item to a different aisle from its row menu](images/grocery-move-aisle.png)
+
 New lists inherit the store your household used most recently — set it once and routing just applies.
 
 ## Time to restock

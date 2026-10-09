@@ -27,6 +27,9 @@ Go to **Profile** (web) and fill in:
 
 - **First name / Last name** — shown to your household members.
 - **Backup email** — only used if your sign-in email ever fails.
+- **Birthdate** — optional; unlocks the [wine pairing and cocktail suggestions](AI-Assistant#age-gate-for-alcohol-features) (the server checks 21+).
+- **Appearance** — Light / System / Dark for the web app (see [Themes](Themes)).
+- **Allergies & dietary restrictions** — your records, which drive the cooking warnings (see [Allergy Tracking](Allergy-Tracking)); each household member keeps their own.
 - **"Let other users find me by name or email"** — turn this **on** if you want family members to be able to search for you and send you a household invite. If it's off, nobody can invite you.
 
 > **Tip:** everyone who will share a household needs this toggle on to be found — at least until they've been invited.

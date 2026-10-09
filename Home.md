@@ -29,6 +29,10 @@ Everything you do syncs to your household instantly — check an item off a groc
 - **[Ingredients](Ingredients)** — generic ingredients vs branded products, usual brands, and household overrides
 - **[Allergy Tracking](Allergy-Tracking)** — member allergy/dietary records, cooking warnings, and the AI flag-review queue
 - **[Wine Cellar](Wine-Cellar)** — tracking bottles and cellar details
+- **[Analytics & Recommendations](Analytics-and-Recommendations)** — how LENA learns your household's tastes
+- **[AI Assistant](AI-Assistant)** — Ask Dot, suggest-meals/fixes, pairings, and the review queues
+- **[Privacy & Local AI](Privacy-and-Local-AI)** — what the model can see, what stays on your device, and where the authority lives
+- **[Themes](Themes)** — light/dark on web and mobile, with a dark-mode gallery
 - **[Using the Mobile App](Mobile-App)** — scanning barcodes, pantry counts, and cooking on the go
 - **[Tips & FAQ](Tips-and-FAQ)** — answers to common questions
 

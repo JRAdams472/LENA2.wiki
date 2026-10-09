@@ -51,6 +51,10 @@ Merge is only offered when they alone own the source household — a shared hous
 
 Members carry roles (shown as chips next to their names), and a role is per household — you can be the owner of one household and a regular member of another. Regular members can plan, cook, shop, and edit shared data. Some admin-only surfaces exist — managing users and reviewing pending items/recipe imports — for the accounts designated as admins.
 
+Admins get a **Users** page under **Administration**: per-user role assignment (member ↔ admin), account status, last sign-in, and ban controls — an admin's own row can't be banned.
+
+![The Users admin page — roles, status, and bans](images/users-admin.png)
+
 ## Allergies are per member
 
 Each member records their own [allergies and dietary restrictions](Allergy-Tracking) on the Household page — warnings name the person they protect, so a flag on dinner is never anonymous. Records follow the *person*: if someone belongs to two households, their allergies warn in both.

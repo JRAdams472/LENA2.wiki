@@ -4,6 +4,8 @@ The **Pantry** tab lists your stock with current quantity and the minimum you've
 
 ![Pantry list](images/mobile-pantry.png)
 
+![The pantry in dark mode](images/mobile-pantry-dark.png)
+
 - **Search** the field at the top to narrow the list.
 - **Tap an item** to edit its quantity, minimum, or notes.
 - **Pull down** to refresh.

@@ -91,11 +91,23 @@ On a recipe page, each ingredient line and step has a **Tweak** button:
 
 Tweaked rows carry small badges (**Swapped**, **Adjusted**, **Added**, **Replaced**) so it's always clear what isn't original, and the panel lists every pending change until you save or discard it. **Household version** / **Original recipe** at the top of the page flips between the tweaked and untouched recipe.
 
+![The household (tweaked) view with delta badges](images/recipe-delta-household.png)
+
+![The original view — canonical lines with no badges](images/recipe-delta-original.png)
+
+![The tweak editor on a line](images/recipe-delta-tweak-editor.png)
+
 If the original recipe is edited after your household made tweaks, a banner flags the drift — **Mark reviewed** dismisses it once you've checked the changes still make sense. Tweaks whose original lines were deleted don't vanish silently; they show as "no longer applies" chips you can remove at your leisure.
+
+![The stale-tweaks drift banner](images/recipe-delta-stale.png)
 
 Every tweak action is recorded in **Tweak history** at the bottom of the panel — who saved the tweak set (and how many lines and steps it contained), who cleared the tweaks, and who marked them reviewed, newest first:
 
 ![The Tweak history section — actor, action, and timestamp for every tweak change](images/recipe-tweak-history.png)
+
+![The recipe detail page in dark mode](images/recipe-detail-dark.png)
+
+![The tweaked view on mobile](images/recipe-delta-mobile.png)
 
 > Canonical recipe editing (the underlying ingredients and steps everyone shares) stays admin-only — tweaks are the member-level editing path.
 
@@ -111,6 +123,12 @@ Have a handwritten card, a cookbook page, or a photo of a recipe? On the web Rec
 Status chips tell you where each import stands: **Processing** (working), **Ready** (waiting for you), **Reviewing**, **Failed**, or **Profanity** (flagged by the content filter — edit and resubmit).
 
 > Tip: clear, straight-on photos with good light import best. One recipe per image.
+
+## Reviewing submitted recipes (admins)
+
+Recipes submitted by members land on **Pending Recipes** (admin-only, under **Administration**) for review before joining the shared collection — same review-queue pattern as [pending items](Inventory-and-Pantry#approving-new-items-admins).
+
+![The Pending Recipes review queue](images/recipes-pending.png)
 
 ## Recipes belong to the household
 

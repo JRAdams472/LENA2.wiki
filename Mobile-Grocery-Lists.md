@@ -4,6 +4,8 @@ The **Grocery** tab lists your household's grocery lists — tap one to open it 
 
 ![Grocery lists](images/mobile-grocery.png)
 
+![An opened list grouped by store aisle](images/mobile-grocery-list.png)
+
 ## Shopping with a list
 
 - Items are grouped into **store route groups** — the same aisle order the web shows, computed server-side from your household's store layout and learned check-off order. The phone renders the server's groups verbatim, so web and mobile always agree.
@@ -19,6 +21,8 @@ The **Grocery** tab lists your household's grocery lists — tap one to open it 
 ![Generating a list from the meal plan](images/mobile-generate-grocery.png)
 
 ![The aisle-grouped list in dark mode](images/mobile-grocery-list-dark.png)
+
+![The lists index in dark mode](images/mobile-grocery-dark.png)
 
 ## Ingredients and usual brands
 

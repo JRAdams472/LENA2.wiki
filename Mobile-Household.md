@@ -18,6 +18,8 @@ Accepting an invite always joins the sender's household and makes it active. If 
 
 ![Merge or just join](images/mobile-household-merge.png)
 
+![Pending invitations on mobile](images/mobile-household-invitations.png)
+
 See [Households & Members](Households) for roles and the invite flow.
 
 ## Notifications

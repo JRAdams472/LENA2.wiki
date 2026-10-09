@@ -22,7 +22,21 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 
 ![The item catalog — searchable, filterable by brand, stock, and favorites](images/inventory-items.png)
 
+![The catalog in dark mode](images/inventory-items-dark.png)
+
 ![Item categories — the Protein flag drives defrost reminders](images/inventory-categories.png)
+
+The supporting catalogs are admin-managed too:
+
+![Brands — the names items come in](images/inventory-brands.png)
+
+![Nutrient types — the units nutrition is expressed in](images/inventory-nutrient-types.png)
+
+![Food nutrients attached to an item](images/inventory-food-nutrients.png)
+
+![Flavor profiles — taste descriptors for pairing](images/inventory-flavor-profiles.png)
+
+![Food flavors on an item or ingredient](images/inventory-food-flavors.png)
 
 Recipes reference catalog items as ingredients, which is why the catalog matters — the richer it is, the better your grocery lists and recommendations get.
 
@@ -50,7 +64,9 @@ If the barcode is unknown, LENA offers to **submit the item** — fill in its na
 
 ## Approving new items (admins)
 
-Submitted items land on **Pending Items** where an admin approves or rejects them — this keeps the shared catalog clean while letting anyone contribute via the scanner.
+Submitted items land on **Pending Items** (admin-only, under **Administration** in the sidebar) where an admin approves or rejects them — this keeps the shared catalog clean while letting anyone contribute via the scanner.
+
+![The Pending Items review queue](images/items-pending.png)
 
 ## Why it matters
 
