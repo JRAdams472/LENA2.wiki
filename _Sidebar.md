@@ -16,6 +16,8 @@
 - [[Wine Cellar|Wine-Cellar]]
 - [[Analytics & Recommendations|Analytics-and-Recommendations]]
 - [[AI Assistant|AI-Assistant]]
+- [[Privacy & Local AI|Privacy-and-Local-AI]]
+- [[Themes]]
 
 **People & devices**
 - [[Households & Members|Households]]

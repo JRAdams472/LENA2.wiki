@@ -12,7 +12,15 @@ Dot can run **right on your phone** — a small Gemma model handles inference lo
 
 ![Opt-in card offering the on-device model download](images/mobile-assistant-optin.png)
 
-Either way, Dot uses the same read-only, household-scoped lookups as the web assistant.
+![Ask Dot in dark mode](images/mobile-assistant-dark.png)
+
+### Managing the model
+
+- **Download** — from the opt-in card; progress shows in place and can be cancelled mid-flight.
+- **Delete** — the overflow (⋮) menu offers *Delete model*, reclaiming the storage and returning Dot to server mode.
+- **Fallback** — if the model isn't installed or the engine can't start, replies still work; the badge just reads *Via server*.
+
+Either way, Dot uses the same read-only, household-scoped lookups as the web assistant — see [Privacy & Local AI](Privacy-and-Local-AI) for exactly what the model can reach and what never leaves the device.
 
 See [AI Assistant](AI-Assistant) for what Dot can do and how to enable it.
 

@@ -12,6 +12,14 @@ The **Grocery** tab lists your household's grocery lists — tap one to open it 
 - Pull down to refresh; use the store picker on the detail screen if your household has more than one store layout.
 - **Shop with Instacart** — when the server has a provider configured, a cart action in the app bar pushes the unchecked lines to Instacart and shows a link dialog: open it externally to finish on Instacart, or copy it to share. Same provider gating as the web — no configured key, no button.
 
+![Aisle-grouped list with the store picker open](images/mobile-grocery-store-picker.png)
+
+![The per-item Move to aisle menu](images/mobile-grocery-move-aisle.png)
+
+![Generating a list from the meal plan](images/mobile-generate-grocery.png)
+
+![The aisle-grouped list in dark mode](images/mobile-grocery-list-dark.png)
+
 ## Ingredients and usual brands
 
 Ingredient-keyed lines show the generic [ingredient](Ingredients) name, with a "usually buys …" caption once your household has a remembered brand. The first check-off of an ingredient-only line opens the **brand picker** — pick what you bought and it's credited to the pantry *and* remembered as the usual for next time.

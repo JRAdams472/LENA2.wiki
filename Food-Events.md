@@ -63,4 +63,6 @@ Watch for:
 - Put **serve times a little early** — it's easier to hold a dish warm than to wait on it.
 - Use **free-form slots** for anything bought ready-made so it still shows in the plan.
 - The timeline is generated fresh every time you open it — no stale schedules; it always reflects your latest edits.
-- Timeline advice for resolving appliance conflicts automatically is a planned feature; for now you juggle serve times by hand.
+- Hit **Suggest Fixes** (with an [AI provider configured](AI-Assistant)) when the timeline flags appliance conflicts — Dot proposes reschedules you review and apply one at a time; nothing moves on its own.
+
+![The event page in dark mode — dishes and generated timeline](images/event-detail-dark.png)

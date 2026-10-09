@@ -29,6 +29,10 @@ Both clients can run the model **on your own device** — keeping prompts local 
 
 It's **opt-in**: the assistant page shows an "On this device" card with download progress, and an engine badge on each reply tells you where the answer came from. You can switch to server-only mode any time. Whether Dot runs on your device or on the server, it uses the exact same tools, prompts, and household scope — the server stays the authority and suggestions still apply through the normal controls.
 
+![Ask Dot in dark mode](images/assistant-dark.png)
+
+The full privacy story — engine fallback chain, what the tools can see, what never leaves the device — lives on [Privacy & Local AI](Privacy-and-Local-AI).
+
 ## Built-in suggestions
 
 | Feature | Where | What it does |
