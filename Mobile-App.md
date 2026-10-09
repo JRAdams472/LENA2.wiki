@@ -31,6 +31,26 @@ Two small kindnesses worth knowing about: the camera permission is only asked fo
 
 Allergy warnings travel with you too — recipes, meal plans, grocery lines, and event dishes show the same member-named flags as the web, and you can edit your own records from the People tab. See [Allergy Tracking](Allergy-Tracking).
 
+## Tablets and landscape
+
+Turn the app sideways — or run it on a tablet — and it stops stretching the phone layout. Past ~600dp wide the bottom bar becomes a **NavigationRail** down the left edge with every tab labeled:
+
+![The dashboard with the navigation rail on a tablet](images/tablet-01-dashboard-rail.png)
+
+![Ask Dot on a tablet — rail on the left, chat centered with a comfortable width](images/tablet-13-assistant.png)
+
+Past ~840dp the list screens go **two-pane**: the list stays on the left (~360dp) and the detail you tap opens beside it instead of pushing over the whole screen. Grocery lists, recipes, meal plans, events, pantry items, and wine bottles all work this way:
+
+![Grocery lists in two-pane mode — the list on the left, an aisle-grouped list on the right](images/tablet-03-grocery-two-pane.png)
+
+When nothing is selected yet, the right pane shows a gentle placeholder ("Select a list"):
+
+![An unselected two-pane layout — the grocery lists pane beside a "Select a list" placeholder](images/tablet-02-grocery-lists.png)
+
+Deep links and notifications still open the detail directly, and on a phone nothing changes — taps push detail screens full-screen as before. The More tab keeps its tile layout on tablets too:
+
+![The More tab on a tablet — rail on the left, the same tile grid](images/tablet-04-more.png)
+
 ## The item catalog on mobile
 
 Under **More → Items** the whole catalog is browsable and editable — item names, brands, categories, UPCs, and the household ingredient override.
