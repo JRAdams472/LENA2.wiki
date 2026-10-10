@@ -45,29 +45,6 @@ Under **More → Items** the whole catalog is browsable and editable — item na
 
 ![Editing an item on mobile](images/mobile-edit-item.png)
 
-## The web app on a phone
-
-The web app is fully responsive — if you'd rather use a browser than install the app, every page adapts to a phone-width viewport:
-
-<table>
-<tr>
-<td><img src="images/dashboard-mobile.png" alt="Web dashboard at phone width"><br>Dashboard</td>
-<td><img src="images/recipes-mobile.png" alt="Web recipes at phone width"><br>Recipes</td>
-</tr>
-<tr>
-<td><img src="images/grocery-list-mobile.png" alt="Web grocery list at phone width"><br>Grocery list</td>
-<td><img src="images/meal-plan-week-mobile.png" alt="Web meal plan at phone width"><br>Meal plan</td>
-</tr>
-<tr>
-<td><img src="images/recipe-detail-mobile.png" alt="Web recipe detail at phone width"><br>Recipe detail</td>
-<td><img src="images/inventory-items-mobile.png" alt="Web item catalog at phone width"><br>Inventory</td>
-</tr>
-<tr>
-<td><img src="images/household-mobile.png" alt="Web household page at phone width"><br>Household</td>
-<td><img src="images/assistant-mobile.png" alt="Web Ask Dot at phone width"><br>Ask Dot</td>
-</tr>
-</table>
-
 ## What mobile doesn't do (yet)
 
 A few surfaces stay web-first:

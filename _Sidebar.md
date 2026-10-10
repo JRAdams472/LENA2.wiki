@@ -29,6 +29,7 @@
   - [[Events|Mobile-Events]]
   - [[Wine Cellar|Mobile-Wine]]
   - [[Household & Notifications|Mobile-Household]]
+  - [[Allergy Tracking|Mobile-Allergy-Tracking]]
   - [[Recipes & Meal Plans|Mobile-Recipes-and-Meal-Plans]]
   - [[Cook Mode|Mobile-Cook-Mode]]
   - [[Tablet & Landscape|Mobile-Tablet-Layouts]]

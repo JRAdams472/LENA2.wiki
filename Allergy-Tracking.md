@@ -14,9 +14,7 @@ Every member edits their own records — warnings always name the member so nobo
 
 ![Web — the profile allergy editor with tri-state toggles per allergen](images/profile-allergies.png)
 
-**On mobile**, the same tri-state editor lives under the **People** tab — handy for fixing a record without walking to a computer:
-
-![Mobile — the same allergy editor on the People tab, milk set to Allergy](images/mobile-allergies.png)
+**On mobile**, the same tri-state editor lives under the **People** tab — see [Allergy Tracking on Mobile](Mobile-Allergy-Tracking).
 
 ## Where warnings appear
 
@@ -29,9 +27,7 @@ When a recipe, meal slot, grocery line, or event dish conflicts with someone's r
 
 ![Web — a recipe flagged for a member's milk allergy, with its allergen tags](images/recipe-allergy-warning.png)
 
-**On mobile**, warning icons ride along on grocery lines, meal-plan slots, recipe pages, and event dishes — so the person standing in the kitchen sees the flag before the pan is hot:
-
-![Mobile — a grocery line flagged for a member's milk allergy](images/mobile-allergy-warning.png)
+**On mobile**, warning icons ride along on grocery lines, meal-plan slots, recipe pages, and event dishes — see [Allergy Tracking on Mobile](Mobile-Allergy-Tracking).
 
 Warnings are advisory — LENA flags the conflict and lets your household decide; nothing is blocked or hidden.
 
