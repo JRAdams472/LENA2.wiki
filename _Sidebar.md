@@ -5,7 +5,7 @@
 - [[Getting Started|Getting-Started]]
 - [[Dashboard & Notifications|Dashboard-and-Notifications]]
 
-**Everyday use**
+**Web (Recommended)**
 - [[Recipes]]
 - [[Meal Planning|Meal-Planning]]
 - [[Grocery Lists|Grocery-Lists]]
@@ -29,6 +29,8 @@
   - [[Events|Mobile-Events]]
   - [[Household & Notifications|Mobile-Household]]
   - [[Recipes & Meal Plans|Mobile-Recipes-and-Meal-Plans]]
+  - [[Cook Mode|Mobile-Cook-Mode]]
+  - [[Tablet & Landscape|Mobile-Tablet-Layouts]]
   - [[Ask Dot|Mobile-Ask-Dot]]
 
 **Help**

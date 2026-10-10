@@ -24,13 +24,9 @@ On a tablet the recipe list and the editor sit side by side:
 
 ## Cook mode
 
-The chef's-hat button in the recipe editor's top bar opens **cook mode** — a full-screen step pager built for propped-up-on-the-counter use: a big `N / total` counter, headline-sized instructions, step-type and hands-off badges, and chevrons (or swipes) to move between steps. Steps with a duration show a tap-to-start countdown chip, and the screen stays awake until you leave.
+The chef's-hat button in the recipe editor's top bar opens **cook mode** — a full-screen step pager built for propped-up-on-the-counter use, with a keep-awake display, timed-step countdowns, and ingredients in a side rail (tablet) or bottom sheet (phone). See [Cook Mode](Mobile-Cook-Mode) for the full walkthrough.
 
-![Cook mode step 1 — the ingredients rail on the left, the step pager on the right](images/tablet-11-cook-mode.png)
-
-![Cook mode step 2 — the progress bar tracks your place](images/tablet-12-cook-mode-step2.png)
-
-Ingredients ride along in a left rail on wide screens; on phones a floating button opens them as a bottom sheet.
+![Cook mode on a tablet — the ingredients rail on the left, the step pager on the right](images/tablet-11-cook-mode.png)
 
 The recipe page shows your household's [tweaks](Recipes#household-tweaks) by default — swapped, adjusted, removed, or added lines and steps carry badges, and a **Household / Original** switch flips to the untouched recipe. A **Household tweaks** card lists the pending changes; per-line and per-step tweak sheets cover swap, adjust, remove, and add, then **Save** writes the whole set at once. When the original recipe changes underneath, a banner offers **Mark reviewed** to acknowledge the drift.
 
@@ -54,7 +50,7 @@ The recipe page shows your household's [tweaks](Recipes#household-tweaks) by def
 
 ## Meal plans
 
-The Meal Plans screen shows the household's plans — each row is a card with the plan's name and its localized week. Opening a plan lands on the **week view**: a 7-day × Breakfast/Lunch/Dinner grid on wide panes, or scrolling day sections on a phone. Each occupied cell shows the recipe (and any free-form items) with its servings; tap an empty `+` to add a slot — a weekday is implied by the cell, so you only pick a meal type and an optional recipe. Tapping a filled cell offers edit (remove + re-add) or remove. Meal types outside the three standard ones group under **Other**.
+The Meal Plans screen shows the household's plans — each row is a card with the plan's name and its localized week. Opening a plan lands on the **week view**: a 7-day × Breakfast/Lunch/Dinner grid on wide panes, or scrolling day sections on a phone. The grid sizes its columns to the pane it lands in — on a tablet's two-pane detail view all seven days fit at once (columns adapt down to a 110dp floor; below that the grid scrolls horizontally). Each occupied cell shows the recipe (and any free-form items) with its servings; tap an empty `+` to add a slot — a weekday is implied by the cell, so you only pick a meal type and an optional recipe. Tapping a filled cell offers edit (remove + re-add) or remove. Meal types outside the three standard ones group under **Other**.
 
 ![The meal-plan week grid — seven days by three meal types, recipe cells with servings and allergen badges](images/tablet-06-meal-plan-week.png)
 

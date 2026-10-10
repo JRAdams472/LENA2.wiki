@@ -20,23 +20,33 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 | **Allergens** | The allergen taxonomy plus per-item/per-ingredient `contains` / `may contain` flags — drives cooking warnings (see [Allergy Tracking](Allergy-Tracking)) |
 | **Allergen Suggestions** | Admin review queue for assistant-proposed allergen flags — nothing applies until a human accepts (see [Allergy Tracking](Allergy-Tracking)) |
 
-![The item catalog — searchable, filterable by brand, stock, and favorites](images/inventory-items.png)
+**Items** is the catalog's front door — every product with its brand, stock quantity, and favorite flag. Search and the In Stock / Favorites toggles make a large catalog manageable:
 
-![The catalog in dark mode](images/inventory-items-dark.png)
+![Web — the Items catalog: search, brand filter, stock and favorite toggles](images/inventory-items.png)
 
-![Item categories — the Protein flag drives defrost reminders](images/inventory-categories.png)
+The same page in dark mode — the catalog is fully theme-aware:
 
-The supporting catalogs are admin-managed too:
+![Web — the item catalog in dark mode](images/inventory-items-dark.png)
 
-![Brands — the names items come in](images/inventory-brands.png)
+**Categories** group items (produce, dairy, spices…). The *Protein* flag on a category is what drives the freezer-defrost reminders:
 
-![Nutrient types — the units nutrition is expressed in](images/inventory-nutrient-types.png)
+![Web — Categories admin, where the Protein flag lives](images/inventory-categories.png)
 
-![Food nutrients attached to an item](images/inventory-food-nutrients.png)
+The supporting catalogs are admin-managed too. **Brands** are the names items come in:
 
-![Flavor profiles — taste descriptors for pairing](images/inventory-flavor-profiles.png)
+![Web — Brands admin, the shared brand vocabulary](images/inventory-brands.png)
 
-![Food flavors on an item or ingredient](images/inventory-food-flavors.png)
+**Nutrient Types** define the units nutrition is expressed in (calories, grams of protein…); **Food Nutrients** attach actual values to items and ingredients — together they power the meal-plan Nutrition sheet:
+
+![Web — Nutrient Types admin](images/inventory-nutrient-types.png)
+
+![Web — Food Nutrients attached to an item](images/inventory-food-nutrients.png)
+
+**Flavor Profiles** are the taste vocabulary and **Food Flavors** apply it to items and ingredients — both feed pairing and recommendation features:
+
+![Web — Flavor Profiles admin](images/inventory-flavor-profiles.png)
+
+![Web — Food Flavors on an item or ingredient](images/inventory-food-flavors.png)
 
 Recipes reference catalog items as ingredients, which is why the catalog matters — the richer it is, the better your grocery lists and recommendations get.
 
@@ -44,7 +54,9 @@ The **Items** grid shows each product's linked ingredient, and the item edit dia
 
 ## Your pantry stock
 
-The pantry (mobile **Pantry** tab, `userItems` in the data model) tracks what you actually have:
+The pantry (mobile **Pantry** tab, `userItems` in the data model) tracks what you actually have. On the phone it's a searchable list of quantities against their minimums:
+
+![Mobile — the Pantry tab: current quantity vs. minimum per item](images/mobile-pantry.png)
 
 - **Current quantity** — the number your grocery lists subtract from recipe needs
 - **Minimum quantity** — your "don't run out" threshold on staples (flour, oil, coffee). Set it on the web Items page; when stock falls to or below it, the item surfaces under **Time to restock** on the Dashboard and on your grocery list (see [Analytics & Recommendations](Analytics-and-Recommendations))
@@ -55,18 +67,18 @@ Keeping counts honest matters more than the exact numbers: a grocery list genera
 
 ## Scanning: the fast way to keep counts honest
 
-The mobile app's **Scan** tab is built for this:
+The mobile app's **Scan** tab is built for this — see [Barcode Scanning](Mobile-Scanning) for the full flow:
 
 - **Scan a barcode of something you bought** → LENA finds the catalog item by UPC → add quantity to pantry.
 - **Scan it again when you use it up** → subtract from pantry.
 
 If the barcode is unknown, LENA offers to **submit the item** — fill in its name and details, and it enters a review queue (**Pending Items**, admin-only on the web) before joining the catalog.
 
-## Approving new items (admins)
+## Approving new items (web, admins)
 
 Submitted items land on **Pending Items** (admin-only, under **Administration** in the sidebar) where an admin approves or rejects them — this keeps the shared catalog clean while letting anyone contribute via the scanner.
 
-![The Pending Items review queue](images/items-pending.png)
+![Web — the Pending Items review queue](images/items-pending.png)
 
 ## Why it matters
 

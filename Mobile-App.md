@@ -1,6 +1,6 @@
 # Using the Mobile App
 
-The mobile app is built for the moments you're *not* at a desk: cooking, shopping, and standing in front of the pantry. Sign in with the same Google account and you're in the same household — everything syncs.
+The **web app is the recommended way to use LENA** for everyday planning and organization — the sidebar sections under "Web (Recommended)" cover it. The mobile app is built for the moments you're *not* at a desk: cooking ([cook mode](Mobile-Cook-Mode)), shopping, scanning barcodes, and standing in front of the pantry — and on tablets it grows into a [full two-pane experience](Mobile-Tablet-Layouts). Sign in with the same Google account and you're in the same household — everything syncs.
 
 The app shares the web client's look: a sage header and navigation bar over a warm cream background, rounded white cards, and the same friendly Nunito typeface. It also follows your device's light/dark setting — or pick your own under **More → Appearance** (Light / System / Dark), the same choices the web offers under **Profile → Appearance** and the header toggle.
 
@@ -33,23 +33,9 @@ Allergy warnings travel with you too — recipes, meal plans, grocery lines, and
 
 ## Tablets and landscape
 
-Turn the app sideways — or run it on a tablet — and it stops stretching the phone layout. Past ~600dp wide the bottom bar becomes a **NavigationRail** down the left edge with every tab labeled:
-
-![The dashboard with the navigation rail on a tablet](images/tablet-01-dashboard-rail.png)
-
-![Ask Dot on a tablet — rail on the left, chat centered with a comfortable width](images/tablet-13-assistant.png)
-
-Past ~840dp the list screens go **two-pane**: the list stays on the left (~360dp) and the detail you tap opens beside it instead of pushing over the whole screen. Grocery lists, recipes, meal plans, events, pantry items, and wine bottles all work this way:
+Turn the app sideways — or run it on a tablet — and it stops stretching the phone layout. Past ~600dp wide the bottom bar becomes a **NavigationRail**; past ~840dp list screens go **two-pane** with the detail beside the list. See [Tablet & Landscape Layouts](Mobile-Tablet-Layouts) for the full tour, including the adaptive meal-plan week grid and tablet cook mode.
 
 ![Grocery lists in two-pane mode — the list on the left, an aisle-grouped list on the right](images/tablet-03-grocery-two-pane.png)
-
-When nothing is selected yet, the right pane shows a gentle placeholder ("Select a list"):
-
-![An unselected two-pane layout — the grocery lists pane beside a "Select a list" placeholder](images/tablet-02-grocery-lists.png)
-
-Deep links and notifications still open the detail directly, and on a phone nothing changes — taps push detail screens full-screen as before. The More tab keeps its tile layout on tablets too:
-
-![The More tab on a tablet — rail on the left, the same tile grid](images/tablet-04-more.png)
 
 ## The item catalog on mobile
 
