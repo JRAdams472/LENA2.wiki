@@ -75,8 +75,6 @@ The dashboard's **Today's meals** card and its **Plan it →** link land here to
 
 ## Wine
 
-Bottle counts live on mobile too. The cellar screen has one labeled **Adjust** button for holdings, and the wine-glass icon in the top bar opens the shared bottle catalog. See [Wine Cellar](Wine-Cellar) for the full feature.
-
-![Mobile wine cellar](images/mobile-wine.png)
+The cellar lives under **More → Wine** — browse bottles and adjust quantities from the pantry floor. See [Wine Cellar on Mobile](Mobile-Wine) for the bottles list, the searchable bottle picker, and the Adjust form.
 
 ← Back to [Using the Mobile App](Mobile-App)

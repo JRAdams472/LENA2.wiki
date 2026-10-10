@@ -27,6 +27,7 @@
   - [[Barcode Scanning|Mobile-Scanning]]
   - [[Pantry|Mobile-Pantry]]
   - [[Events|Mobile-Events]]
+  - [[Wine Cellar|Mobile-Wine]]
   - [[Household & Notifications|Mobile-Household]]
   - [[Recipes & Meal Plans|Mobile-Recipes-and-Meal-Plans]]
   - [[Cook Mode|Mobile-Cook-Mode]]

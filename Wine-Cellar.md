@@ -38,21 +38,9 @@ The other Wine pages are the shared vocabulary bottles are described with — ad
 
 ![Web — wine flavor profiles used for pairing](images/wine-flavor-profiles.png)
 
-## Bottles on mobile
+## On mobile
 
-The mobile app's **More → Wine** cellar covers the day-to-day: browse your bottles and **adjust quantities** — handy when you pull a bottle for dinner and want to decrement the count right there in the cellar.
-
-![Mobile — the wine cellar entry and bottle list](images/mobile-wine.png)
-
-![Mobile — the bottles list with quantities](images/mobile-bottles.png)
-
-The **Adjust** form's bottle field opens a searchable sheet instead of a long dropdown, so a large catalog stays usable:
-
-![Mobile — the bottle picker: server-side search in a bottom sheet](images/mobile-bottle-picker.png)
-
-![Mobile — adjusting a bottle's on-hand count](images/mobile-adjust-bottle.png)
-
-![Mobile — editing a bottle's details](images/mobile-edit-bottle.png)
+The mobile app's **More → Wine** cellar covers the day-to-day: browsing bottles and adjusting quantities right there in the cellar. See [Wine Cellar on Mobile](Mobile-Wine).
 
 ## Pairings
 

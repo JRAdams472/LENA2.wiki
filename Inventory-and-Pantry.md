@@ -54,9 +54,7 @@ The **Items** grid shows each product's linked ingredient, and the item edit dia
 
 ## Your pantry stock
 
-The pantry (mobile **Pantry** tab, `userItems` in the data model) tracks what you actually have. On the phone it's a searchable list of quantities against their minimums:
-
-![Mobile — the Pantry tab: current quantity vs. minimum per item](images/mobile-pantry.png)
+The pantry (`userItems` in the data model) tracks what you actually have — browsable on mobile under the [Pantry tab](Mobile-Pantry):
 
 - **Current quantity** — the number your grocery lists subtract from recipe needs
 - **Minimum quantity** — your "don't run out" threshold on staples (flour, oil, coffee). Set it on the web Items page; when stock falls to or below it, the item surfaces under **Time to restock** on the Dashboard and on your grocery list (see [Analytics & Recommendations](Analytics-and-Recommendations))
@@ -67,7 +65,7 @@ Keeping counts honest matters more than the exact numbers: a grocery list genera
 
 ## Scanning: the fast way to keep counts honest
 
-The mobile app's **Scan** tab is built for this — see [Barcode Scanning](Mobile-Scanning) for the full flow:
+The mobile app's **Scan** tab is built for this — see [Barcode Scanning](Mobile-Scanning) for the full flow, and [Pantry on Mobile](Mobile-Pantry) for the stock list:
 
 - **Scan a barcode of something you bought** → LENA finds the catalog item by UPC → add quantity to pantry.
 - **Scan it again when you use it up** → subtract from pantry.
