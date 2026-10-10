@@ -4,6 +4,8 @@
 
 This wiki is written for **people using LENA**, not for developers. It explains how the web and mobile apps work and how to get the most out of them.
 
+> **Also in the app:** the same guides ship inside LENA itself — open **`/docs`** on your deployment (linked from the landing page header) for the in-app version of this documentation.
+
 ## Two apps, one household
 
 | | **Web app** | **Mobile app** |
