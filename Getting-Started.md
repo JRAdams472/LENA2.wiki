@@ -51,7 +51,9 @@ Two paths from here:
 
 ## Where things live
 
-The web app's left sidebar is split into two zones. The top zone is your day-to-day kitchen work:
+The web app's left sidebar is split into two zones. On a phone-sized screen the sidebar collapses into a hamburger menu, tables stack into cards, and dialogs go full-screen — the web app stays usable, though the mobile app remains the better phone experience (a one-time banner suggests it; dismiss it and it never comes back on that device).
+
+The top zone is your day-to-day kitchen work:
 
 | Section | What you'll find |
 |---|---|
