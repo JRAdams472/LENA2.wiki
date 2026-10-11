@@ -15,6 +15,12 @@ LENA follows your device's light/dark setting by default. On web, flip modes wit
 
 The first time you sign in, LENA creates your account automatically.
 
+### Access approval
+
+On most deployments, a new account isn't active right away — it lands at an **approval barrier** while an administrator reviews the request. You'll see an "Access request sent" screen on both web and mobile; every active admin is notified and can approve or deny you from the Users page. Once approved, your next sign-in lands you straight in the app. If a request is denied, signing in shows an "Access not granted" screen instead. (Deployments can turn the barrier off — self-hosted instances with `LENA_REQUIRE_MEMBER_APPROVAL=false` admit everyone immediately, and the very first sign-in on a fresh install always bootstraps as admin so a new deployment can't lock itself out.)
+
+![The access-request screen](images/access-request-pending.png)
+
 Once signed in, you stay signed in — LENA keeps your session alive for up to 30 days and refreshes it in the background, so you don't have to re-authenticate every hour. Signing out ends the session on that device.
 
 ### Multiple sign-ins, one account

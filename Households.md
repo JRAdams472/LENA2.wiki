@@ -53,7 +53,9 @@ Members carry roles (shown as chips next to their names), and a role is per hous
 
 Admins get a **Users** page under **Administration**: per-user role assignment (member ↔ admin), account status, last sign-in, and ban controls — an admin's own row can't be banned.
 
-![The Users admin page — roles, status, and bans](images/users-admin.png)
+When the access-approval barrier is on, the same page opens with an **Access requests** queue: every new sign-in waits there as `pending` (a matching chip shows in the Status column) until an admin approves or denies it. Denied users can be approved later from the main table — a denial is a hold, not a deletion. Each new request also lands in the notification bell for every admin.
+
+![The Users admin page — access requests, roles, status, and bans](images/users-access-requests.png)
 
 ## Allergies are per member
 
