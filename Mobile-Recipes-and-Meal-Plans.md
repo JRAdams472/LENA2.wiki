@@ -14,7 +14,9 @@ The Recipes screen has the same search + filter powers as the web:
 - **Star toggle** in the top bar limits the list to favorites
 - **Filter icon** (with a count badge) opens a category sheet — tap chips to filter; exclusive groups like Course and Cuisine pick one, Dish Type and Dietary can pick several
 
-On a recipe page, scroll to **Categories** to assign them with the same tap-to-apply chips. You can edit a recipe in place — name, description, ingredients, steps, and times.
+Tapping a recipe opens a read-only view — its name, the ingredient list, and the numbered steps — with an **Edit** action in the app bar for the full editor. Going back lands on the list exactly as you left it: search text, filters, and scroll position are all preserved. The same view opens when you tap a recipe suggestion on the dashboard.
+
+On the recipe view or editor, scroll to **Categories** to assign them with the same tap-to-apply chips. You can edit a recipe in place — name, description, ingredients, steps, and times.
 
 The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient** picker searches generic ingredients (with inline create), and **Preferred brand** underneath is optional. Existing lines display the ingredient name with the brand after a dash. If the recipe conflicts with a member's allergy records, a warning banner and allergen chips sit at the top of the editor.
 
