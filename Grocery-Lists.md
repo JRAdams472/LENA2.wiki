@@ -1,17 +1,22 @@
 # Grocery Lists
 
-Grocery lists turn a meal plan into a shopping trip — generated automatically, checked off as you shop.
+Grocery lists turn a meal plan into a shopping trip — generated automatically, checked off as you shop. No plan? A list works on its own too.
 
-## Generating a list
+## Creating a list
 
-Two ways:
+Three ways:
 
 - From a **weekly meal plan** page — **Generate Grocery List** (web)
-- From the **Grocery Lists** page — **Generate Grocery List** and pick the plan and date (web), or the generate dialog on mobile
+- From the **Grocery Lists** page — **Create** and pick a plan from the dropdown (web and mobile both offer the same picker)
+- From the **Grocery Lists** page — **Create** and leave the default **Manual list (no meal plan)** selected
+
+A manual list starts empty — type staples, a hardware run, whatever isn't food on a plan. Manual and generated lists sit side by side on the index, labeled by their source plan's name or "Manual list".
+
+![The create dialog — pick a plan or stay on the default manual option](images/grocery-create-dialog.png)
 
 Generating for a plan that already has a list **updates that list in place** — the generated lines are recomputed against the current plan and pantry stock, and anything you added manually stays. You won't end up with two lists for the same week. Your store layout and manual ordering also survive regeneration — they live outside the list's rows.
 
-![The Grocery Lists index](images/grocery-lists.png)
+![The Grocery Lists index — manual and plan-sourced lists side by side](images/grocery-lists.png)
 
 Each line keeps a *source* note — whether it came from the meal plan, a restock suggestion you tapped **Add** on, or something you typed in yourself — but the list's grouping comes from store routing (below), not the source.
 
