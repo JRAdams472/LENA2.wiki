@@ -60,8 +60,8 @@ The top zone is your day-to-day kitchen work:
 | **Dashboard** | Today's meals, recipe recommendations, incoming invites |
 | **Meal Planning** | Weekly Plan, Events, Grocery Lists |
 | **Recipes** | Your recipe collection and (admins) categories + pending reviews |
-| **Inventory** | The item catalog: items, brands, categories, nutrition, flavor profiles |
-| **Wine** | Bottles plus the wine reference catalogs |
+| **Inventory** | The item catalog: items — plus (admins) brands, categories, ingredients, allergens, allergen suggestions, nutrition, and flavor profiles |
+| **Wine** | Bottles — plus (admins) the wine reference catalogs |
 
 Pinned to the bottom of the sidebar are two captioned groups:
 
@@ -70,7 +70,11 @@ Pinned to the bottom of the sidebar are two captioned groups:
 | **Administration** *(admin)* | Users, Pending Items |
 | **Account** | Household (members, invites, roles), Profile (name, backup email, discoverability) |
 
-Items marked *(admin)* — the whole Administration group plus Recipes' Categories and Pending Reviews children — only appear for household admins.
+Items marked *(admin)* — the whole Administration group, Recipes' Categories and Pending Reviews children, and every catalog entry under Inventory and Wine except Items and Bottles — only appear for household admins. Standard members who visit an admin URL directly are shown a Forbidden notice instead.
+
+![A standard member's sidebar — only member destinations under each group](images/admin-gate-member-nav.png)
+
+![The Forbidden notice a member sees on an admin-only URL](images/admin-gate-member-forbidden.png)
 
 **Ask Dot**, the free-form assistant that can look up your pantry, plans, recipes, and cellar, isn't in the sidebar — it's the ✨ link on the second row of the header (see [AI Assistant](AI-Assistant)).
 

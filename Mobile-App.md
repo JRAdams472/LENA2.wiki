@@ -49,8 +49,7 @@ Under **More → Items** the whole catalog is browsable and editable — item na
 
 A few surfaces stay web-first:
 
-- **Admin reviews** — pending items and recipe-import reviews are on the web.
-- **Reference catalogs** — brands, categories, nutrient types, and the wine reference tables are web-managed; mobile edits individual items and bottles.
+- **All administration** — mobile has no admin screens at all. User management, pending-item and recipe-import reviews, and every reference catalog (brands, categories, nutrient types, allergens, the wine tables, and the rest) are admin-only on the web; mobile edits individual items and bottles.
 - **Event snapshot editing** — per-step and per-ingredient edits to event copies are on the web event page.
 
 > The plan is to keep mobile focused on fast, in-the-moment tasks while the web stays the home for planning and organization — with the gaps filled in over time.

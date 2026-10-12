@@ -49,7 +49,7 @@ Merge is only offered when they alone own the source household — a shared hous
 
 ## Roles
 
-Members carry roles (shown as chips next to their names), and a role is per household — you can be the owner of one household and a regular member of another. Regular members can plan, cook, shop, and edit shared data. Some admin-only surfaces exist — managing users and reviewing pending items/recipe imports — for the accounts designated as admins.
+Members carry roles (shown as chips next to their names), and a role is per household — you can be the owner of one household and a regular member of another. Regular members can plan, cook, shop, and edit shared data. Admin-only surfaces exist for the accounts designated as admins — managing users, reviewing pending items and recipe imports, and curating every shared reference catalog (brands, categories, ingredients, allergens, nutrition and flavor data, recipe taxonomy, and the wine tables). Those pages are web-only, hidden from members' navigation, and return a Forbidden notice on direct access.
 
 Admins get a **Users** page under **Administration**: per-user role assignment (member ↔ admin), account status, last sign-in, and ban controls — an admin's own row can't be banned.
 
