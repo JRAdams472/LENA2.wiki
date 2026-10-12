@@ -84,6 +84,16 @@ The **bell icon** in the web header shows an unread count. You'll be notified wh
 
 On mobile, the unread count rides on the **Household** tab badge.
 
+## Delete your account
+
+If you ever want out, **Profile → Danger zone** holds **Delete my account** — and the mobile app carries the same control at the bottom of the **Household** tab. Deletion is permanent: your profile, sign-ins, notifications, memberships, and allergy records go with it, and so does every household only you belong to (with its pantry, cellar, plans, lists, and events). Households you share keep their content and members — your seat just empties. Approved recipes and catalog items you contributed stay public, no longer tied to you.
+
+Because there's no undo, the button only works after you type **DELETE** into the confirmation dialog.
+
+![The danger zone at the bottom of the Profile page](images/profile-danger-zone.png)
+
+![The typed confirmation for a permanent delete](images/profile-delete-dialog.png)
+
 ## First five things to do
 
 1. Fill in your profile and turn on discoverability.

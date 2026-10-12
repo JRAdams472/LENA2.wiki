@@ -42,4 +42,8 @@ The **Allergies & dietary restrictions** card on this tab holds your tri-state t
 
 ![The mobile allergy editor](images/mobile-allergies.png)
 
+## Delete your account
+
+The bottom of this tab holds the same **Danger zone** as the web Profile page — **Delete my account** permanently removes your account and everything personally tied to it, after typing **DELETE** into the confirmation dialog. Shared households keep their content and members; a household only you belong to is dissolved with it. See [Getting Started — Delete your account](Getting-Started#delete-your-account).
+
 ← Back to [Using the Mobile App](Mobile-App)
