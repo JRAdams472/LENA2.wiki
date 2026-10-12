@@ -2,12 +2,12 @@
 
 ## Signing in
 
-LENA offers **Sign in with Google** plus OAuth sign-in with **Discord**, **Microsoft**, or **Facebook** — there's no separate password to remember.
+LENA offers **Sign in with Google** plus OAuth sign-in with **Discord**, **Microsoft**, or **Facebook** — there's no separate password to remember. **Apple** arrives with the mobile-store release.
 
 ![Web sign-in](images/login.png)
 
 - **Web:** open the app URL and click your provider's sign-in button (OAuth buttons appear when the instance admin has configured that provider's app).
-- **Mobile:** tap **Sign in with Google** on the login screen (Discord sign-in on mobile is planned).
+- **Mobile:** the companion app's login screen offers the same providers stacked vertically — Google completes sign-in today, and the others light up as their flows land with the store release. The app is login-only: accounts are created on the website, and its footer says exactly that.
 
 LENA follows your device's light/dark setting by default. On web, flip modes with the sun/moon button in the header or choose **Light / System / Dark** under **Profile → Appearance**; on mobile the same three options live under **More → Appearance**.
 

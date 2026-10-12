@@ -1,6 +1,6 @@
 # Using the Mobile App
 
-The **web app is the recommended way to use LENA** for everyday planning and organization — the sidebar sections under "Web (Recommended)" cover it. The mobile app is built for the moments you're *not* at a desk: cooking ([cook mode](Mobile-Cook-Mode)), shopping, scanning barcodes, and standing in front of the pantry — and on tablets it grows into a [full two-pane experience](Mobile-Tablet-Layouts). Sign in with the same Google account and you're in the same household — everything syncs.
+The **web app is the recommended way to use LENA** for everyday planning and organization — the sidebar sections under "Web (Recommended)" cover it. The mobile app is built for the moments you're *not* at a desk: cooking ([cook mode](Mobile-Cook-Mode)), shopping, scanning barcodes, and standing in front of the pantry — and on tablets it grows into a [full two-pane experience](Mobile-Tablet-Layouts). Sign in on the companion login screen — Google works today, and the Apple, Discord, and Facebook buttons light up as their flows land with the store release. Accounts are created on the website, never in the app — the same sign-in then shares your household on both.
 
 The app shares the web client's look: a sage header and navigation bar over a warm cream background, rounded white cards, and the same friendly Nunito typeface. It also follows your device's light/dark setting — or pick your own under **More → Appearance** (Light / System / Dark), the same choices the web offers under **Profile → Appearance** and the header toggle.
 
@@ -27,7 +27,7 @@ Eight tabs is a lot for a phone's bottom bar, so only the tab you're on shows it
 
 ![The More tab](images/mobile-more.png)
 
-Two small kindnesses worth knowing about: the camera permission is only asked for when you first open **Scan**, never at launch, and forms you didn't type in (like an edit screen that loads a bottle's details) always float their labels above the values instead of drawing through them.
+Two small kindnesses worth knowing about: the camera permission is only asked for when you first open **Scan**, never at launch, and notifications get a one-time explainer sheet — why they're needed — before the OS permission prompt appears. Forms you didn't type in (like an edit screen that loads a bottle's details) always float their labels above the values instead of drawing through them.
 
 Allergy warnings travel with you too — recipes, meal plans, grocery lines, and event dishes show the same member-named flags as the web, and you can edit your own records from the People tab. See [Allergy Tracking](Allergy-Tracking).
 
