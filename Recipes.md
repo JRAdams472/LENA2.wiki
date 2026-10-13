@@ -109,8 +109,6 @@ Every tweak action is recorded in **Tweak history** at the bottom of the panel â
 
 ![The recipe detail page in dark mode](images/recipe-detail-dark.png)
 
-![The tweaked view on mobile](images/recipe-delta-mobile.png)
-
 > Canonical recipe editing (the underlying ingredients and steps everyone shares) stays admin-only â€” tweaks are the member-level editing path.
 
 ## Importing a recipe from a photo (OCR)
