@@ -14,6 +14,18 @@ Every member edits their own records — warnings always name the member so nobo
 
 ![Web — the profile allergy editor with tri-state toggles per allergen](images/profile-allergies.png)
 
+### The medical & allergen disclaimer
+
+The first time you record an allergy or dietary restriction — on web or mobile — LENA asks you to accept the **medical & allergen disclaimer** once. It states plainly that allergen flags are a convenience, not medical advice, that records can be incomplete or out of date, and that the product's physical label is always authoritative. Acceptance is stored once per user and covers every device.
+
+- **Recording requires acceptance.** Setting a record to *Dietary* or *Allergy* without the disclaimer on file opens the consent prompt; accepting writes your record right away. The server enforces the same rule, so no client can skip it.
+- **Clearing never requires it.** Switching back to *None* is always allowed, disclaimer or not.
+- **Warnings keep working either way.** Flags you've already recorded — and warnings other members see — are never gated.
+
+![Web — the one-time disclaimer consent prompt on the profile page](images/disclaimer-consent.png)
+
+The full text lives on the public [disclaimer page](https://lenaskitchen.app/disclaimer) (linked from the site footer and the mobile caption lines). Recipe pages and mobile cook mode also carry a short *"always check the product's label"* caption near the allergen flags — see [Mobile Allergy Tracking](Mobile-Allergy-Tracking) for the phone version.
+
 **On mobile**, the same tri-state editor lives under the **People** tab — see [Allergy Tracking on Mobile](Mobile-Allergy-Tracking).
 
 ## Where warnings appear

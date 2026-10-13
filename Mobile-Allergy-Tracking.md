@@ -8,6 +8,20 @@ Open the **People** tab — the same tri-state toggles the web Profile page show
 
 ![Mobile — the allergy editor on the People tab, milk set to Allergy](images/mobile-allergies.png)
 
+The first time you record an allergy or dietary restriction, a **consent sheet** slides up with the [medical & allergen disclaimer](https://lenaskitchen.app/disclaimer) summary — tap **I understand and accept** and your record writes immediately. **Not now** leaves the toggle untouched. Acceptance is once per user across devices; switching back to *None* never asks. If the server thinks your acceptance is stale, the sheet re-opens once and retries the write automatically.
+
+![Mobile — the disclaimer consent sheet over the People-tab allergy editor](images/mobile-disclaimer-consent.png)
+
+The consent sheet links out to the full disclaimer — the same text as the public web page:
+
+![Mobile — the full medical & allergen disclaimer screen](images/mobile-disclaimer-screen.png)
+
+Recipe detail and **cook mode** also carry a tappable *"always check the product's label"* caption that opens the full disclaimer — warnings stay advisory and nothing is blocked.
+
+![Mobile — the disclaimer caption at the foot of a recipe page](images/mobile-recipe-disclaimer.png)
+
+![Mobile — the disclaimer caption pinned under a cook-mode step](images/mobile-cook-disclaimer.png)
+
 ## Where warnings show up
 
 Warning icons ride along on the surfaces you touch while cooking and shopping — grocery lines, meal-plan slots, recipe pages, and event dishes. Tap a warning chip for the member-by-member breakdown (who's affected, which allergen, contains vs. may-contain).
