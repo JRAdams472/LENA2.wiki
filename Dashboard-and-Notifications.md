@@ -77,6 +77,6 @@ Opting out affects only you — other household members keep receiving their own
 
 ### Push notifications (mobile)
 
-Each category also carries an independent **Push** switch — off by default — so a category can reach your phone's notification shade even when its feed row is hidden (or vice versa). The **All notifications** row's Push switch is the master opt-in; muting still silences push and feed together. The mobile app asks for the Android notification permission the first time you sign in, and tapping a push opens the same place a feed tap would — the recipe, the pantry, or the event.
+Each category also carries an independent **Push** switch — off by default — so a category can reach your phone's notification shade even when its feed row is hidden (or vice versa). The **All notifications** row's Push switch is the master opt-in; muting still silences push and feed together. **Push is Android-only for now** — the iOS app hides the Push switches and never asks for notification permission. On Android the app asks for the OS notification permission the first time you sign in, and tapping a push opens the same place a feed tap would — the recipe, the pantry, or the event.
 
 > Push delivery needs a Firebase-backed server deployment (`LENA_PUSH_PROVIDER=fcm`); without credentials the server logs deliveries instead and nothing reaches the phone.

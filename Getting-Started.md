@@ -7,7 +7,7 @@ LENA offers **Sign in with Google** plus OAuth sign-in with **Apple**, **Discord
 ![Web sign-in](images/login.png)
 
 - **Web:** open the app URL and click your provider's sign-in button (each button appears when the instance admin has configured that provider's app).
-- **Mobile:** the companion app's login screen offers the same providers stacked vertically. Google uses the system sign-in; on iOS, **Sign in with Apple** runs the native sheet; Discord, Microsoft, and Facebook open the provider's page in a secure browser and return to the app automatically. The app is login-only: accounts are created on the website, and its footer says exactly that. (Buttons for providers the server hasn't configured explain instead of dead-ending.)
+- **Mobile:** the companion app's login screen offers the same providers stacked vertically. Google uses the system sign-in; on iOS, **Sign in with Apple** runs the native sheet (Apple doesn't appear on Android); Discord, Microsoft, and Facebook open the provider's page in a secure browser and return to the app automatically. The app is login-only: accounts are created on the website, and its footer says exactly that. Buttons only render for providers the app was built with — an unconfigured provider simply doesn't appear.
 
 LENA follows your device's light/dark setting by default. On web, flip modes with the sun/moon button in the header or choose **Light / System / Dark** under **Profile → Appearance**; on mobile the same three options live under **More → Appearance**.
 

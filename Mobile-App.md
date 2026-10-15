@@ -27,7 +27,7 @@ Eight tabs is a lot for a phone's bottom bar, so only the tab you're on shows it
 
 ![The More tab](images/mobile-more.png)
 
-Two small kindnesses worth knowing about: the camera permission is only asked for when you first open **Scan**, never at launch, and notifications get a one-time explainer sheet — why they're needed — before the OS permission prompt appears. Forms you didn't type in (like an edit screen that loads a bottle's details) always float their labels above the values instead of drawing through them.
+Two small kindnesses worth knowing about: the camera permission is only asked for when you first open **Scan**, never at launch, and on Android notifications get a one-time explainer sheet — why they're needed — before the OS permission prompt appears (push is Android-only for v1). Forms you didn't type in (like an edit screen that loads a bottle's details) always float their labels above the values instead of drawing through them.
 
 Allergy warnings travel with you too — recipes, meal plans, grocery lines, and event dishes show the same member-named flags as the web, and you can edit your own records from the People tab. See [Allergy Tracking](Allergy-Tracking).
 
