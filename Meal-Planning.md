@@ -19,6 +19,8 @@ Each day has slots for **Breakfast, Lunch, and Dinner**. For each slot you can:
 - Pick a **recipe** from your household collection, or leave it blank
 - Set **servings** — how many people the meal needs to feed. Servings matter: they're used to scale ingredient quantities on your grocery list
 
+Slot edits apply **in place** — changing the recipe or servings updates the slot rather than rebuilding it, so manually adjusted items on the slot survive the save.
+
 You don't have to fill every slot — plan just dinners, or the whole week, whatever suits you.
 
 > If a planned recipe conflicts with someone's [allergy records](Allergy-Tracking), the slot shows a warning chip — hover or tap for which member and which allergen.

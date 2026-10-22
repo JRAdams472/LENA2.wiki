@@ -4,13 +4,15 @@ The **Wine** section tracks your cellar: what bottles you have, how many of each
 
 ## Bottles (web)
 
-**Wine → Bottles** lists your cellar. Each bottle entry records:
+**Wine → Bottles** lists the shared bottle catalog overlaid with your household's cellar holdings — the **Qty** and **Location** columns show what's actually on your rack, not just what exists in the catalog.
+
+Each bottle entry records:
 
 - **Identity** — type, country, region, vintage year, vineyard
 - **Character** — ABV, acidity, tannin level, body, sweetness, oak integration
-- **Logistics** — bottle size, **quantity** on hand, purchase date, bottle number
+- **Logistics** — bottle size, **quantity** on hand, storage location, purchase date, bottle number
 
-Adding a bottle ties it to the reference catalogs below — so pick (or create) the region, vintage, and grape varieties it belongs to.
+**Members** add catalog bottles to their cellar and adjust quantity, location, and purchase details; favorites are per-user. **Admins** additionally manage the catalog entries themselves — type, country, region, and vintage are chosen from pickers rather than typed as raw IDs.
 
 ![Web — the Bottles page with catalog filters and quantity on hand](images/wine-bottles.png)
 

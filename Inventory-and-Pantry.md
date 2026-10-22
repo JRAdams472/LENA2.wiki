@@ -52,6 +52,10 @@ Recipes reference catalog items as ingredients, which is why the catalog matters
 
 The **Items** grid shows each product's linked ingredient, and the item edit dialog carries two ingredient fields — **Catalog ingredient** (admin, shared) and **Household ingredient** (your household's private override). See [Ingredients](Ingredients) for how generic ingredients, usual brands, and overrides fit together.
 
+The dialog picks **Brand** and **Category** from the catalogs rather than raw IDs, and pantry fields use preserve-or-clear semantics: fields you don't touch keep their values, so a quantity-only edit never wipes a purchase date, expiry, minimum, or notes:
+
+![Web — the item edit dialog with brand and category pickers](images/inventory-item-edit.png)
+
 ## Your pantry stock
 
 The pantry (`userItems` in the data model) tracks what you actually have — browsable on mobile under the [Pantry tab](Mobile-Pantry):
