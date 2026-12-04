@@ -98,6 +98,6 @@ Because there's no undo, the button only works after you type **DELETE** into th
 
 1. Fill in your profile and turn on discoverability.
 2. Invite your household (or accept their invite).
-3. Add a few recipes — or snap a photo of a recipe card and let the importer do the typing.
+3. Add a few recipes — or, when your deployment enables OCR import, snap a photo of a recipe card and let the importer do the typing.
 4. Create this week's meal plan and generate a grocery list.
 5. Open the mobile app on your phone and try scanning a barcode in your pantry.

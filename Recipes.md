@@ -113,6 +113,8 @@ Every tweak action is recorded in **Tweak history** at the bottom of the panel â
 
 ## Importing a recipe from a photo (OCR)
 
+Recipe photo import is an optional deployment capability. **Upload Recipe Scan** appears only when the server enables the OCR import pipeline; deployments with OCR disabled hide the button and reject scan uploads as unavailable. If you do not see the button, ask the deployment owner whether OCR import is intentionally enabled.
+
 Have a handwritten card, a cookbook page, or a photo of a recipe? On the web Recipes page, use **Upload Recipe Scan**:
 
 1. Choose the image file.
