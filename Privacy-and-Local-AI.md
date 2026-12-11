@@ -54,8 +54,8 @@ Local inference changes *where the model runs*, not *what it's allowed to do*. E
 
 Wine pairing and cocktail suggestions require a **birthdate on your profile showing 21+**. The check runs server-side in the suggestion resolvers — it can't be bypassed by a client. Without a birthdate the buttons stay hidden and the API returns an error explaining what's needed. Set it under **Profile** (web) — it's labeled "Optional — unlocks wine pairing and cocktail suggestions (21+)".
 
-## When AI is entirely off
+## When the server provider is off
 
-With no provider configured (`LENA_AI_PROVIDER` unset), every AI surface hides — no Ask Dot link, no suggestion buttons — and the app is otherwise identical. `LENA_AI_PROVIDER=mock` returns a deterministic canned answer for demos and tests, so screenshots and e2e runs never touch a real model.
+Deployments can run with no server provider (`LENA_AI_PROVIDER` unset — lenaskitchen.app runs this way). AI is **not** off in that mode: on a capable browser or phone, Dot and the suggestion features still work entirely on-device — the server simply never sees a prompt. When neither a server provider nor a local engine is available, the suggestion buttons hide themselves and Ask Dot explains why it can't run — the app is otherwise identical either way. `LENA_AI_PROVIDER=mock` returns a deterministic canned answer for demos and tests, so screenshots and e2e runs never touch a real model.
 
 See also: [AI Assistant](AI-Assistant) for features, [Getting Started](Getting-Started) for provider configuration.
