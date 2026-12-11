@@ -1,10 +1,10 @@
 # AI Assistant (Dot)
 
-LENA can run a **local LLM** (Ollama by default) as an optional assistant that answers questions about your household's data and makes reviewable suggestions. When no AI provider is configured, every AI surface stays hidden — the app works exactly the same without it.
+LENA can run a **local LLM** (Ollama by default) as an optional assistant that answers questions about your household's data and makes reviewable suggestions. AI surfaces appear when **either** a server provider is configured **or** your browser can run the on-device model — a deployment with no server provider (like lenaskitchen.app) still offers the full assistant on capable browsers, generated entirely on-device. When neither is available the surfaces stay hidden and the app works exactly the same without them.
 
-## Enabling the assistant
+## Enabling the server provider
 
-Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL`, `LENA_AI_MODEL`), or start the bundled service with `docker compose --profile ai up`. For tests and demos, `LENA_AI_PROVIDER=mock` returns a canned deterministic answer.
+Set `LENA_AI_PROVIDER=ollama` and point it at a running Ollama (`LENA_OLLAMA_URL`, `LENA_AI_MODEL`), or start the bundled service with `docker compose --profile ai up`. For tests and demos, `LENA_AI_PROVIDER=mock` returns a canned deterministic answer. This step is optional — skip it and the assistant simply runs on users' devices instead of your server.
 
 Whenever `LENA_OLLAMA_URL` is set, LENA also enables **semantic recipe search**: a small embedding model (`LENA_AI_EMBED_MODEL`, default `nomic-embed-text`) turns each recipe's name, description, ingredients, and categories into a vector, and a background sweep keeps embeddings fresh as recipes change. The `ai` compose profile pulls the embedding model alongside the chat model.
 
