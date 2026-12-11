@@ -24,6 +24,13 @@ The Adjust form's bottle field opens a **searchable bottom sheet** instead of a 
 
 ![Mobile — the bottle picker: server-side search in a bottom sheet](images/mobile-bottle-picker.png)
 
+## Adding a bottle that isn't in the catalog
+
+The **+** action on the Bottles screen creates a catalog entry right from the phone. What happens next depends on your role:
+
+- **Admins** create the bottle directly — it joins the shared catalog immediately.
+- **Members** submit it for review instead: the bottle enters the pending queue with a "pending admin review" confirmation, and it shows a **Pending** badge in the bottle list until an admin approves it on the web. Anyone can contribute a find from a shop or tasting without waiting for a computer, while the shared catalog stays curated.
+
 ## Web-only
 
 The **reference catalogs** (types, countries, regions, vintages, grape varieties, flavor profiles) are admin-managed on the web — see [Wine Cellar](Wine-Cellar). Mobile edits individual bottles against that shared vocabulary.

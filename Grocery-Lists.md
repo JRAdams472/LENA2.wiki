@@ -6,7 +6,7 @@ Grocery lists turn a meal plan into a shopping trip — generated automatically,
 
 Three ways:
 
-- From a **weekly meal plan** page — **Generate Grocery List** (web)
+- From a **weekly meal plan** page — **Create Grocery List** (web)
 - From the **Grocery Lists** page — **Create** and pick a plan from the dropdown (web and mobile both offer the same picker)
 - From the **Grocery Lists** page — **Create** and leave the default **Manual list (no meal plan)** selected
 

@@ -10,7 +10,8 @@ Open **Recipes → Recipes** to see the household's collection. You can:
 - **Semantic search** (✨ **Semantic** switch, shown when the server has embeddings configured) — describe what you're in the mood for instead of matching names: "cozy comfort dinner", "something fresh with citrus", "quick weeknight pasta"
 - **Filter by category** — one dropdown per group (Course, Dish Type, Dietary, Difficulty, Main Ingredient, Cuisine). Picks combine across groups, so "Italian" + "Easy" finds easy Italian recipes; picking two options in one group matches either
 - **Filter to favorites** with the Favorite toggle
-- **Peek at a recipe** — click its name or description to open a read-only preview: the ingredient list (grouped by section, optional lines marked) and the numbered steps with their durations, without leaving the table. Use the row's edit pencil or **Manage** link for the full recipe page with ratings, categories, and tweaks
+- **Peek at a recipe** — click its name or description to open a read-only preview: the ingredient list (grouped by section, optional lines marked) and the numbered steps with their durations, without leaving the table. Each row then offers two clearly-named actions: **Details** edits the metadata only (name, times, servings) while **Manage** opens the full recipe page with ratings, categories, ingredients, steps, and tweaks — there's no ambiguous pencil to guess at
+- **Favorite with one tap** — the star on each row toggles the recipe's favorite flag in place, the same control as on items and wine bottles
 
 ![A recipe preview — ingredients and steps without opening the editor](images/recipe-preview.png)
 

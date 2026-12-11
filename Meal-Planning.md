@@ -31,10 +31,22 @@ When today's date falls inside a plan's week, that plan becomes "active" and its
 
 ## Generating a grocery list
 
-From the plan page, hit **Generate Grocery List**. LENA walks the week's recipes and writes a grocery list with every ingredient across all planned recipes — **scaled by each slot's servings, minus what your pantry already has** (needs your stock fully covers are dropped).
+From the plan page, hit **Create Grocery List**. LENA walks the week's recipes and writes a grocery list with every ingredient across all planned recipes — **scaled by each slot's servings, minus what your pantry already has** (needs your stock fully covers are dropped). Run it again after adjusting the plan and it **refreshes the same list in place** — generated lines are recomputed, anything you added by hand survives, and you never end up with two lists for the same week.
 
 See [Grocery Lists](Grocery-Lists) for how to shop with it.
 
-## Editing and sharing
+## Printing the week
+
+The plan page has a **Print** button in the week toolbar. It produces a one-page-per-week fridge-door sheet: the day/meal grid in flat black and white, blank cells left open for handwritten notes, and the nutrition summary row included — no navigation, banners, or buttons. Print it and stick it on the fridge so the household can see the week without opening the app.
+
+## Copying last week
+
+**Copy last week** in the week toolbar fills the current plan from the plan exactly one week earlier. If the current week is still empty the copy just runs; when you have meals already planned, LENA asks first — copying **replaces** every existing slot, and the confirmation dialog names exactly how many entries would be replaced. Nothing is ever silently overwritten. Copying needs a plan to exist for the previous week with at least one meal in it; otherwise the toolbar shows a notice explaining why there is nothing to copy.
+
+## Editing and managing plans
+
+From the meal plans list, each row offers **Details** (open the week grid) and **Manage** (rename, adjust the week, or delete). Destructive actions always ask first through a confirmation dialog.
+
+## Sharing
 
 Weekly plans are household-shared: anyone in your household can open the plan and adjust it. Changes notify the other members, so nobody plans dinner on stale information.

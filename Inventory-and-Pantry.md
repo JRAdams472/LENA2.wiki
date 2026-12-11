@@ -20,7 +20,7 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 | **Allergens** | The allergen taxonomy plus per-item/per-ingredient `contains` / `may contain` flags — drives cooking warnings (see [Allergy Tracking](Allergy-Tracking)) |
 | **Allergen Suggestions** | Admin review queue for assistant-proposed allergen flags — nothing applies until a human accepts (see [Allergy Tracking](Allergy-Tracking)) |
 
-**Items** is the catalog's front door — every product with its brand, stock quantity, and favorite flag. Search and the In Stock / Favorites toggles make a large catalog manageable:
+**Items** is the catalog's front door — every product with its brand, stock quantity, and favorite flag. Search and the labeled **In stock** / **Favorites** filter switches make a large catalog manageable. Favorites are a one-tap **star** on each row — the same star control used on recipes and wine bottles, so the gesture means the same thing everywhere:
 
 ![Web — the Items catalog: search, brand filter, stock and favorite toggles](images/inventory-items.png)
 
@@ -60,7 +60,7 @@ The dialog picks **Brand** and **Category** from the catalogs rather than raw ID
 
 The pantry (`userItems` in the data model) tracks what you actually have — browsable on mobile under the [Pantry tab](Mobile-Pantry):
 
-- **Current quantity** — the number your grocery lists subtract from recipe needs
+- **Current quantity** — the number your grocery lists subtract from recipe needs. On the web each row carries **− / + steppers**, so the everyday adjustment is one click instead of opening the edit dialog
 - **Minimum quantity** — your "don't run out" threshold on staples (flour, oil, coffee). Set it on the web Items page; when stock falls to or below it, the item surfaces under **Time to restock** on the Dashboard and on your grocery list (see [Analytics & Recommendations](Analytics-and-Recommendations))
 - **Expiry date** — set it on the web Items page and LENA sends an *expiring soon* reminder a few days ahead, with an **Add to list** action to restock (see [Notifications](Dashboard-and-Notifications))
 - **Notes**

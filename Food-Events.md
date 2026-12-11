@@ -23,7 +23,7 @@ Each slot gets:
 
 - **Meal type** (breakfast, lunch, dinner, etc.)
 - **Servings** — how many people this dish must feed; ingredient quantities **scale automatically** (the slot shows a badge like `×2 of 4` when you're cooking double the recipe's base servings)
-- **Serve time** — when the dish should be done. The time picker snaps to the event's granularity, so a 30-minute event offers 6:00, 6:30, 7:00…
+- **Serve time** — when the dish should be done. Type it directly (a plain time field, not a dropdown); whatever you enter **snaps to the event's granularity**, so on a 30-minute event 6:20 becomes 6:30 — the timeline stays on clean half-hour boundaries without you doing the rounding.
 - **Notes** — anything worth remembering ("use the good casserole dish")
 
 Dishes that conflict with a guest's [allergy records](Allergy-Tracking) surface a warning on the slot — worth checking before you lock the menu for a crowd.

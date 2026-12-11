@@ -12,7 +12,7 @@ Each bottle entry records:
 - **Character** — ABV, acidity, tannin level, body, sweetness, oak integration
 - **Logistics** — bottle size, **quantity** on hand, storage location, purchase date, bottle number
 
-**Members** add catalog bottles to their cellar and adjust quantity, location, and purchase details; favorites are per-user. **Admins** additionally manage the catalog entries themselves — type, country, region, and vintage are chosen from pickers rather than typed as raw IDs.
+**Members** add catalog bottles to their cellar and adjust quantity, location, and purchase details; favorites are per-user and toggled with the same **star** control used on items and recipes. Each row's **− / + steppers** adjust the quantity on hand inline — the everyday "drank a bottle" update is one click. **Admins** additionally manage the catalog entries themselves — type, country, region, and vintage are chosen from pickers rather than typed as raw IDs.
 
 ![Web — the Bottles page with catalog filters and quantity on hand](images/wine-bottles.png)
 

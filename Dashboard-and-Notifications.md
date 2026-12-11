@@ -32,7 +32,7 @@ Suggestions get better the more you use LENA — ratings, meal plans, and recipe
 
 ## Time to restock
 
-Next to the suggestions, the **Time to restock** card lists pantry items that are at or under the [minimum quantity](Inventory-and-Pantry) you set — ranked by how often your household actually uses them, so the staples you reach for daily surface first. It links straight to your grocery lists, where the same items appear under a **Time to restock** section with one-tap **Add** buttons.
+Next to the suggestions, the **Time to restock** card lists pantry items that are at or under the [minimum quantity](Inventory-and-Pantry) you set — ranked by how often your household actually uses them, so the staples you reach for daily surface first. Each row has its own **Add** action that drops the item straight onto your most recent grocery list with a confirmation — no navigation needed — and the card also links to your grocery lists, where the same items appear under a **Time to restock** section with one-tap **Add** buttons.
 
 Items already on your latest list don't get suggested again — LENA knows you're already planning to buy them.
 
