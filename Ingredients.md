@@ -43,7 +43,23 @@ A catalog item can carry a *canonical* ingredient (admins set it under **Invento
 
 ![The ingredients admin page](images/ingredients-admin.png)
 
+## USDA nutrition mapping
+
+Most staples in the ingredient catalog are mapped to canonical **USDA FoodData Central** rows (Foundation and SR Legacy datasets). A mapped ingredient carries:
+
+- a **nutrient panel** — calories, macros, and micronutrients per 100 g, so recipe and meal-plan nutrition resolves real numbers for ingredient lines even before any brand is chosen
+- a **portion table** — the USDA's household measures for that food ("large egg" = 50 g, "cup, shredded" for cheese), which is how quantity text like "2 large eggs" resolves to grams
+- **generated aliases** — alternate names like `large eggs`, `unsalted butter`, or `sharp cheddar cheese` that make typed and scanned input hit the right ingredient more often
+
+Mapping is curated by operators with a deterministic suggestion engine; uncertain matches land in a review queue rather than guessing. Recipes and meal plans resolve nutrition ingredient-first and fall back to the preferred brand's panel when a line has one.
+
 Ingredients also carry **allergen flags** (`contains` / `may contain`, set in the ingredient edit dialog) — flagging an ingredient protects every recipe that references it. See [Allergy Tracking](Allergy-Tracking).
+
+## Product-to-ingredient links
+
+Catalog items link to ingredients automatically where the evidence is strong — a deterministic linker matches name structure, FDC category, and aliases, and only writes rows no human has ever decided (links carry provenance; curated and admin links are untouchable). Rows the linker can't decide with high confidence land in **Inventory → Item link review** (admin-only): accept the suggested ingredient, correct to any other ingredient, or dismiss. The queue is the curated path for genuinely ambiguous products — nothing is ever auto-guessed into place.
+
+Enriched branded products also carry their **ingredient statements** from the USDA archive, and allergen evidence parsed from those statements flows into the allergen-suggestion review queue with clause-level rationale — see [Allergy Tracking](Allergy-Tracking).
 
 ## Where ingredients show up
 

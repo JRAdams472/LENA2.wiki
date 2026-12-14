@@ -56,6 +56,17 @@ The dialog picks **Brand** and **Category** from the catalogs rather than raw ID
 
 ![Web — the item edit dialog with brand and category pickers](images/inventory-item-edit.png)
 
+## USDA enrichment
+
+The catalog is enriched from the USDA FoodData Central archive. Products the archive covers carry real reference data instead of bare names:
+
+- **nutrient panels** — calories, macros, and micronutrients, shown on the item detail and used wherever nutrition rolls up
+- **serving sizes** — both the labeled serving and household measures ("1 slice", "1 cup")
+- **ingredient statements** — the printed INGREDIENTS text, which also feeds allergen-suggestion proposals (see [Allergy Tracking](Allergy-Tracking))
+- **categories** — the USDA's own product categorization
+
+Scanning a barcode reaches beyond the visible catalog: hundreds of thousands of additional archived products are staged for lookup, and when you pick one — scanning it into your pantry or approving a submission — it materializes into the catalog with its full panel already attached. Noise rows (products the archive doesn't cover, non-food items misfiled as food) are classified out of search but never deleted, and anything a user created is structurally untouchable by the enrichment pipeline.
+
 ## Your pantry stock
 
 The pantry (`userItems` in the data model) tracks what you actually have — browsable on mobile under the [Pantry tab](Mobile-Pantry):

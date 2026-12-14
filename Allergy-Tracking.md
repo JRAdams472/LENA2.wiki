@@ -66,4 +66,8 @@ Flagging a whole catalog by hand is tedious, so the assistant can propose flags 
 
 Because every proposal needs a human accept, a wrong guess (and small local models do guess) never becomes a false warning — it just sits in the queue until you dismiss it.
 
+### Proposals from ingredient statements
+
+The assistant isn't the only source. Branded products enriched from the USDA archive carry their **ingredient statements** — the printed "INGREDIENTS: …" text plus the allergen callouts like *Contains: Milk, Wheat* and *May contain traces of…*. A deterministic parser reads those clauses and proposes flags with the exact clause as its rationale. Statement-sourced rows land in the same review queue with their provenance visible, and follow the same rule: nothing applies without a human accept. The parser is deliberately conservative about look-alike ingredients — coconut milk does not count as dairy, cocoa butter is not butter — but the queue is the final say.
+
 ← Back to [Home](Home)
