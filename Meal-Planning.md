@@ -29,6 +29,19 @@ You don't have to fill every slot — plan just dinners, or the whole week, what
 
 When today's date falls inside a plan's week, that plan becomes "active" and its meals show up on your [Dashboard](Dashboard-and-Notifications) under today's Breakfast / Lunch / Dinner.
 
+## Nutrition at a glance
+
+Every filled slot carries a small **flame button**, and each day header carries one too. They open nutrition popups built on the same nutrition-label panel you see on recipe cards and items:
+
+- **Per meal** — totals for that one slot's recipe, scaled to the slot's servings.
+- **Per day** — everything planned that day rolled together.
+
+![A meal's nutrition popup](images/meal-plan-meal-nutrition.png)
+
+Nutrition is honest about coverage: when some ingredients in a recipe have no nutrient data, the panel says so with a partial-coverage banner rather than presenting the totals as exact. Staples resolve through their ingredient's USDA nutrient panel first, so coverage is usually good for whole-food cooking.
+
+![A full day's nutrition popup](images/meal-plan-day-nutrition.png)
+
 ## Generating a grocery list
 
 From the plan page, hit **Create Grocery List**. LENA walks the week's recipes and writes a grocery list with every ingredient across all planned recipes — **scaled by each slot's servings, minus what your pantry already has** (needs your stock fully covers are dropped). Run it again after adjusting the plan and it **refreshes the same list in place** — generated lines are recomputed, anything you added by hand survives, and you never end up with two lists for the same week.
@@ -37,7 +50,7 @@ See [Grocery Lists](Grocery-Lists) for how to shop with it.
 
 ## Printing the week
 
-The plan page has a **Print** button in the week toolbar. It produces a one-page-per-week fridge-door sheet: the day/meal grid in flat black and white, blank cells left open for handwritten notes, and the nutrition summary row included — no navigation, banners, or buttons. Print it and stick it on the fridge so the household can see the week without opening the app.
+The plan page has a **Print** button in the week toolbar. It produces a one-page-per-week fridge-door sheet: the day/meal grid in flat black and white and blank cells left open for handwritten notes — no navigation, banners, or buttons. Print it and stick it on the fridge so the household can see the week without opening the app.
 
 ## Copying last week
 

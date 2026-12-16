@@ -25,6 +25,14 @@ Open **Recipes → Recipes** to see the household's collection. You can:
 >
 > Semantic mode runs on a small local embedding model (Ollama's `nomic-embed-text` by default). If your server doesn't have it configured, the switch simply doesn't appear and everything else works the same. One honest limitation: embeddings don't understand *negation* — "pasta with no cheese" may still surface cheesy recipes, so double-check the ingredients.
 
+## Recipe cards
+
+Everywhere a recipe is referenced — an autocomplete picker, a meal-plan slot, the dashboard, an event dish — a small **info button** opens its **recipe card**: a popup with everything you'd want to check without navigating away. Ingredients (grouped, optional lines marked), numbered steps with durations, allergy warnings, and a per-serving **nutrition label**:
+
+![A recipe card — ingredients, steps, and the nutrition label](images/recipe-card.png)
+
+The nutrition panel is the same label-style surface used by the meal planner's popups and the item catalog, and it's honest about coverage: if some ingredients have no nutrient data, a banner tells you the totals are partial rather than letting them pass as exact.
+
 ## Categories
 
 Categories are how you organize the collection. They come in **groups**, each with its own rules:

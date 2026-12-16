@@ -15,7 +15,7 @@ Under **Inventory** (web) you'll find the catalog's building blocks:
 | **Ingredients** | Generic foods recipes can name without a brand — *corn*, not *Green Giant corn* (see [Ingredients](Ingredients)) |
 | **Brands** | The brands items come in |
 | **Categories** | How items are grouped (produce, dairy, spices…) — the *Protein* flag drives defrost reminders |
-| **Food Nutrients / Nutrient Types** | Nutrition info attached to items |
+| **Nutrient Types** | The nutrient reference data (names + units) nutrition is expressed in |
 | **Food Flavors / Flavor Profiles** | Taste descriptors used for pairing and recommendations |
 | **Allergens** | The allergen taxonomy plus per-item/per-ingredient `contains` / `may contain` flags — drives cooking warnings (see [Allergy Tracking](Allergy-Tracking)) |
 | **Allergen Suggestions** | Admin review queue for assistant-proposed allergen flags — nothing applies until a human accepts (see [Allergy Tracking](Allergy-Tracking)) |
@@ -36,11 +36,11 @@ The supporting catalogs are admin-managed too. **Brands** are the names items co
 
 ![Web — Brands admin, the shared brand vocabulary](images/inventory-brands.png)
 
-**Nutrient Types** define the units nutrition is expressed in (calories, grams of protein…); **Food Nutrients** attach actual values to items and ingredients — together they power the meal-plan Nutrition sheet:
+**Nutrient Types** define the nutrients and units nutrition is expressed in (calories, grams of protein…). Nutrient values themselves live on the items and ingredients — every row on the Items page carries a **flame button** that opens the item's nutrition label, the same panel used by recipe cards and the meal planner:
+
+![Web — an item's nutrition panel](images/item-nutrition-panel.png)
 
 ![Web — Nutrient Types admin](images/inventory-nutrient-types.png)
-
-![Web — Food Nutrients attached to an item](images/inventory-food-nutrients.png)
 
 **Flavor Profiles** are the taste vocabulary and **Food Flavors** apply it to items and ingredients — both feed pairing and recommendation features:
 
