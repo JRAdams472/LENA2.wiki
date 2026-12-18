@@ -39,19 +39,39 @@ A catalog item can carry a *canonical* ingredient (admins set it under **Invento
 
 ## Managing ingredients (admins)
 
-**Inventory → Ingredients** lists every ingredient with search, create, edit, deactivate — and **Merge into…**, which repoints every recipe line, grocery line, usual-brand memory, and household override from a duplicate into the canonical ingredient. Use it when "carrot" and "carrots" both got created.
+**Inventory → Ingredients** lists every ingredient with search, create, edit, deactivate, per-ingredient nutrient panel entry — and **Merge into…**, which repoints every recipe line, grocery line, usual-brand memory, and household override from a duplicate into the canonical ingredient. Use it when "carrot" and "carrots" both got created.
 
 ![The ingredients admin page](images/ingredients-admin.png)
 
 ## USDA nutrition mapping
 
-Most staples in the ingredient catalog are mapped to canonical **USDA FoodData Central** rows (Foundation and SR Legacy datasets). A mapped ingredient carries:
+The ingredient catalog covers the canonical **USDA FoodData Central** foods (Foundation and SR Legacy datasets) — a one-time mint pass created an ingredient for every canonical food that lacked one, and the deterministic mapping engine attaches the rest. A mapped ingredient carries:
 
 - a **nutrient panel** — calories, macros, and micronutrients per 100 g, so recipe and meal-plan nutrition resolves real numbers for ingredient lines even before any brand is chosen
 - a **portion table** — the USDA's household measures for that food ("large egg" = 50 g, "cup, shredded" for cheese), which is how quantity text like "2 large eggs" resolves to grams
 - **generated aliases** — alternate names like `large eggs`, `unsalted butter`, or `sharp cheddar cheese` that make typed and scanned input hit the right ingredient more often
 
-Mapping is curated by operators with a deterministic suggestion engine; uncertain matches land in a review queue rather than guessing. Recipes and meal plans resolve nutrition ingredient-first and fall back to the preferred brand's panel when a line has one.
+Recipes and meal plans resolve nutrition ingredient-first and fall back to the preferred brand's panel when a line has one.
+
+## Nutrition when you create an ingredient
+
+Typing a new ingredient into the recipe editor doesn't just mint a bare row — LENA runs **canonical matching** behind the scenes:
+
+- **Variant spellings fold.** "Amaranth grains" returns the canonical *amaranth grain* instead of minting a duplicate — the same canonicalization the USDA engine uses, so the catalog stays deduplicated as it grows.
+- **USDA-backed foods self-nutrition.** If the new ingredient genuinely is new but matches canonical USDA rows (say you type a food the catalog simply hadn't needed yet), the nutrient panel, portion table, and aliases attach immediately — no popup, no extra work.
+- **Anything still nutrientless opens a guided popup.** LENA searches your product catalog for matching branded items and offers to copy one product's nutrition facts onto the ingredient — after which *every* recipe using the ingredient counts them, not just lines with that brand picked.
+
+![The popup offering real branded products for a freshly created ingredient](images/ingredient-nutrition-popup.png)
+
+![The confirmation after picking a product — the values now count everywhere](images/ingredient-nutrition-popup-picked.png)
+
+- **No matching product? Enter it manually.** When the search comes up empty — spice blends, homemade staples, anything without a branded twin — the popup offers a manual entry window: per-100 g nutrient rows straight off a package label or trusted reference.
+
+![The no-match state offering manual entry](images/ingredient-nutrition-no-match.png)
+
+![The manual nutrient entry window — per-100 g rows with add and remove](images/ingredient-nutrition-manual.png)
+
+Skipping is always fine and honest: the ingredient simply reports as unmeasured mass in nutrition totals until data arrives. The same entry window lives on the **ingredients admin page** for after-the-fact corrections.
 
 Ingredients also carry **allergen flags** (`contains` / `may contain`, set in the ingredient edit dialog) — flagging an ingredient protects every recipe that references it. See [Allergy Tracking](Allergy-Tracking).
 

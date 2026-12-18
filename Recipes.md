@@ -76,8 +76,8 @@ Open a recipe to edit it, or create a new one. A recipe has:
 
 ![The ingredients section — ingredient picker, preferred brand, and mixed lines](images/recipe-detail-ingredients.png)
 
-- **Name**, description, and **servings**
-- **Ingredients** — each with a generic [ingredient](Ingredients) (search or create inline), an optional **preferred brand**, quantity, and unit of measure. Classic item-only lines still work; ingredient-keyed lines let recipes say "corn" without pinning a brand
+- **Name**, description, and **servings** — the **Nutrition** button beside the servings line opens the same per-serving label as the recipe card without leaving the editor, and it always reflects the recipe's current state
+- **Ingredients** — each with a generic [ingredient](Ingredients) (search or create inline), an optional **preferred brand**, quantity, and unit of measure. Classic item-only lines still work; ingredient-keyed lines let recipes say "corn" without pinning a brand. Creating an ingredient inline runs [canonical matching and the guided nutrition flow](Ingredients#nutrition-when-you-create-an-ingredient) — variant spellings fold onto the canonical row, USDA-backed foods self-nutrition, and anything else offers a branded product to copy from or a manual entry window
 - **Steps** — numbered instructions, plus optional **timing metadata** per step:
   - **Duration** (minutes)
   - **Step type** (e.g. prep, cook)
