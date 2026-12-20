@@ -18,6 +18,14 @@ Tapping a recipe opens a read-only view — its name, the ingredient list, and t
 
 On the recipe view or editor, scroll to **Categories** to assign them with the same tap-to-apply chips. You can edit a recipe in place — name, description, ingredients, steps, and times.
 
+## Household recipes and submission
+
+![The mobile recipe list — Private, Pending, and Rejected chips](images/mobile-recipe-badges.png)
+
+![A pending recipe on mobile — locked, with rescind](images/mobile-recipe-pending-lock.png)
+
+Recipes your household added itself carry a small **Private**, **Pending**, or **Rejected** chip in the list. Open one and the detail view shows the same submission workflow as the web: **Submit for public review** sends it to the admin's queue (the edit action disappears while it's pending — submissions are locked during review, and **Rescind submission** pulls it back), and a rejected recipe shows the reviewer's note with editing re-enabled so you can fix and resubmit. Members don't see an edit action on public recipes at all — [tweaks](Recipes#household-tweaks) are the customization path there.
+
 The recipe editor's add-row is [ingredient-first](Ingredients): the **Ingredient** picker searches generic ingredients (with inline create), and **Preferred brand** underneath is optional. Existing lines display the ingredient name with the brand after a dash. If the recipe conflicts with a member's allergy records, a warning banner and allergen chips sit at the top of the editor.
 
 On a tablet the recipe list and the editor sit side by side:

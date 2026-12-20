@@ -15,7 +15,7 @@ Open **Recipes → Recipes** to see the household's collection. You can:
 
 ![A recipe preview — ingredients and steps without opening the editor](images/recipe-preview.png)
 
-![The recipe collection — search, filters, and the recipe table](images/recipes.png)
+![The recipe collection — search, filters, household-recipe badges, and the recipe table](images/recipes.png)
 
 ![The recipe collection, with category filters](images/recipe-category-filter.png)
 
@@ -70,7 +70,12 @@ On a recipe's page, tap the stars under **Your rating**. LENA shows the househol
 
 ## Creating and editing a recipe
 
-Open a recipe to edit it, or create a new one. A recipe has:
+Open a recipe to edit it, or create a new one with **Create recipe**. Who you are decides where the recipe lands:
+
+- **Household members** create recipes **private to their household**. A private recipe is a first-class citizen from the moment it's saved — you can plan it, shop for it, cook it in events, and see it in nutrition totals — but no other household ever sees it. It carries a **Private** badge in the list.
+- **Admins** create directly into the shared public catalog.
+
+A recipe has:
 
 ![A recipe page — servings, rating, and the ingredient table](images/recipe-detail.png)
 
@@ -118,7 +123,17 @@ Every tweak action is recorded in **Tweak history** at the bottom of the panel �
 
 ![The recipe detail page in dark mode](images/recipe-detail-dark.png)
 
-> Canonical recipe editing (the underlying ingredients and steps everyone shares) stays admin-only — tweaks are the member-level editing path.
+## Submitting a recipe for public review
+
+Proud of a household recipe? Open it and use **Submit for public review** — the recipe goes into the admin's review queue and its badge flips to **Pending**. While it's pending the recipe is locked for editing (admins can still adjust it during review); change your mind with **Rescind submission** and it's plain private again.
+
+![A private household recipe with the submit action](images/recipe-detail-private.png)
+
+![A pending recipe — locked, with the rescind action](images/recipe-detail-pending.png)
+
+If the admin approves it, the recipe joins the public catalog **as the same recipe** — your meal plans, event dishes, and grocery lists keep pointing at it, now shared with every household. If the admin returns it, the recipe comes back editable with a **Rejected** badge and the reviewer's note explaining what to fix; fix it and resubmit whenever you're ready.
+
+![A rejected recipe showing the reviewer's reason](images/recipe-detail-rejected.png)
 
 ## Importing a recipe from a photo (OCR)
 
@@ -137,10 +152,12 @@ Status chips tell you where each import stands: **Processing** (working), **Read
 
 ## Reviewing submitted recipes (admins)
 
-Recipes submitted by members land on **Pending Recipes** (admin-only, under **Administration**) for review before joining the shared collection — same review-queue pattern as [pending items](Inventory-and-Pantry#approving-new-items-admins).
+Member submissions land on the recipe's own page — open it and the review bar offers **Approve** or **Reject** (rejection asks for a reason, which the submitter sees). The submitter is notified either way. **Pending Recipes** (admin-only, under **Administration**) lists every submission waiting for a decision alongside scan imports working through OCR — same review-queue pattern as [pending items](Inventory-and-Pantry#approving-new-items-admins).
+
+Approving converts the recipe in place: it keeps its identity, so the submitting household's meal plans and events never break. One wrinkle — public recipe names are unique across the catalog, so if a public recipe already holds the name, approval is refused until you rename the submission (admins can edit pending recipes for exactly this).
 
 ![The Pending Recipes review queue](images/recipes-pending.png)
 
-## Recipes belong to the household
+## Who sees which recipes
 
-Everyone in the household sees the same recipe collection — a favorite for one person is visible to all, and [household tweaks](#household-tweaks) apply to every member's view, plans, and lists. If a recipe is attached to a [food event](Food-Events), the event keeps its own copy, so editing the shared recipe never surprises a planned dinner.
+The catalog has two layers. **Public recipes** are shared across every household on the server — a favorite is still personal to you, and [household tweaks](#household-tweaks) apply only to your own household's view, plans, and lists. **Household recipes** (anything a member added that isn't approved yet) are visible only inside their owning household — other households can't see them, search them, or even guess at them. If a recipe is attached to a [food event](Food-Events), the event keeps its own copy, so editing the shared recipe never surprises a planned dinner.
